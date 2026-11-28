@@ -57423,6 +57423,7 @@ es:municipio:46019,ine:municipio:dc,460193,ine
 es:municipio:46019,lau,46019,eurostat
 es:municipio:46019,dgc:municipio,46019,catastro
 es:municipio:46019,wikidata,Q2044406,wikidata
+es:municipio:46019,osm:relation,346361,wikidata
 es:municipio:46019,geonames,6361884,wikidata
 es:municipio:46019,ign:bddae,34104646019,ign
 es:municipio:46020,ine:municipio,46020,ine
@@ -57950,6 +57951,7 @@ es:municipio:46085,ine:municipio:dc,460850,ine
 es:municipio:46085,lau,46085,eurostat
 es:municipio:46085,dgc:municipio,46087,catastro
 es:municipio:46085,wikidata,Q1312654,wikidata
+es:municipio:46085,osm:relation,340506,wikidata
 es:municipio:46085,geonames,6361950,wikidata
 es:municipio:46085,ign:bddae,34104646085,ign
 es:municipio:46086,ine:municipio,46086,ine
