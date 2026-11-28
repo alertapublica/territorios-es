@@ -383,7 +383,7 @@ pais:CC,lang,ca,Illes Cocos,wikidata
 pais:CC,lang,gl,Illas Cocos,wikidata
 pais:CC,lang,eu,Cocos (Keeling) uharteak,wikidata
 pais:CC,lang,en,Cocos (Keeling) Islands,wikidata
-pais:CC,lang,ast,Islles Cocos (Keeling),wikidata
+pais:CC,lang,ast,Islles Cocos,wikidata
 pais:CC,lang,an,Islas Cocos,wikidata
 pais:CD,official,,República Democrática del Congo,wikidata
 pais:CD,display,,República Democrática del Congo,fuentes
@@ -3055,11 +3055,11 @@ es:provincia:41,display,,Sevilla,fuentes
 es:provincia:41,lang,an,Provincia de Sevilla,wikidata
 es:provincia:41,lang,ast,provincia de Sevilla,wikidata
 es:provincia:41,lang,ca,província de Sevilla,wikidata
-es:provincia:41,lang,en,Seville Province,wikidata
+es:provincia:41,lang,en,Province of Seville,wikidata
 es:provincia:41,lang,es,provincia de Sevilla,wikidata
 es:provincia:41,lang,eu,Sevillako probintzia,wikidata
-es:provincia:41,lang,gl,Provincia de Sevilla,wikidata
-es:provincia:41,lang,oc,Sevilha,wikidata
+es:provincia:41,lang,gl,provincia de Sevilla,wikidata
+es:provincia:41,lang,oc,provincia de Sevilha,wikidata
 es:provincia:42,official,,Soria,fuentes
 es:provincia:42,display,,Soria,fuentes
 es:provincia:42,lang,an,Provincia de Soria,wikidata
@@ -3212,6 +3212,7 @@ es:municipio:01008,lang,an,Arratzu Ubarrundia,wikidata
 es:municipio:01008,lang,ca,Arratzu-Ubarrundia,wikidata
 es:municipio:01008,lang,es,Arrazua-Ubarrundia,wikidata
 es:municipio:01008,lang,oc,Arratzu-Ubarrundia,wikidata
+es:municipio:01008,alias:former_official,,Arrazua-Ubarrundia,ine
 es:municipio:01009,official,,Asparrena,ine
 es:municipio:01009,display,,Asparrena,derivado
 es:municipio:01010,official,,Ayala/Aiara,ine
@@ -3266,6 +3267,7 @@ es:municipio:01028,official,,Labastida/Bastida,ine
 es:municipio:01028,display,,Labastida/Bastida,derivado
 es:municipio:01028,parts,es,Labastida,fuentes
 es:municipio:01028,parts,eu,Bastida,fuentes
+es:municipio:01028,alias:former_official,,Labastida,ine
 es:municipio:01030,official,,Lagrán,ine
 es:municipio:01030,display,,Lagrán,derivado
 es:municipio:01031,official,,Laguardia,ine
@@ -3285,6 +3287,7 @@ es:municipio:01036,official,,Laudio/Llodio,ine
 es:municipio:01036,display,,Laudio/Llodio,derivado
 es:municipio:01036,parts,eu,Laudio,fuentes
 es:municipio:01036,parts,es,Llodio,fuentes
+es:municipio:01036,alias:former_official,,Llodio,ine
 es:municipio:01037,official,,Arraia-Maeztu,ine
 es:municipio:01037,display,,Arraia-Maeztu,derivado
 es:municipio:01037,lang,es,Arraya-Maestu,wikidata
@@ -3292,6 +3295,7 @@ es:municipio:01039,official,,Moreda de Álava/Moreda Araba,ine
 es:municipio:01039,display,,Moreda de Álava/Moreda Araba,derivado
 es:municipio:01039,parts,es,Moreda de Álava,fuentes
 es:municipio:01039,parts,eu,Moreda Araba,fuentes
+es:municipio:01039,alias:former_official,,Moreda de Álava,ine
 es:municipio:01041,official,,Navaridas,ine
 es:municipio:01041,display,,Navaridas,derivado
 es:municipio:01042,official,,Okondo,ine
@@ -3306,6 +3310,7 @@ es:municipio:01043,lang,es,Oyón,wikidata
 es:municipio:01043,lang,eu,Oion,wikidata
 es:municipio:01043,lang,gl,Oion,wikidata
 es:municipio:01043,lang,oc,Oion,wikidata
+es:municipio:01043,alias:former_official,,Oyón/Oion,ine
 es:municipio:01044,official,,Peñacerrada-Urizaharra,ine
 es:municipio:01044,display,,Peñacerrada-Urizaharra,derivado
 es:municipio:01044,lang,an,Peñacerrada,wikidata
@@ -3319,6 +3324,7 @@ es:municipio:01046,display,,Erriberagoitia/Ribera Alta,derivado
 es:municipio:01046,parts,eu,Erriberagoitia,fuentes
 es:municipio:01046,parts,es,Ribera Alta,fuentes
 es:municipio:01046,lang,en,Ribera Alta/Erriberagoitia,wikidata
+es:municipio:01046,alias:former_official,,Ribera Alta,ine
 es:municipio:01047,official,,Ribera Baja/Erriberabeitia,ine
 es:municipio:01047,display,,Ribera Baja/Erriberabeitia,derivado
 es:municipio:01047,parts,es,Ribera Baja,fuentes
@@ -3326,12 +3332,16 @@ es:municipio:01047,parts,eu,Erriberabeitia,fuentes
 es:municipio:01047,lang,an,Ribera Baixa,wikidata
 es:municipio:01047,lang,en,Ribera Baja/Erribera Beitia,wikidata
 es:municipio:01047,lang,gl,Erribera Beitia,wikidata
+es:municipio:01047,alias:former_official,,Erriberabeitia,ine
+es:municipio:01047,alias:former_official,,Ribera Baja/Erribera Beitia,ine
 es:municipio:01049,official,,Añana,ine
 es:municipio:01049,display,,Añana,derivado
 es:municipio:01051,official,,Agurain/Salvatierra,ine
 es:municipio:01051,display,,Agurain/Salvatierra,derivado
 es:municipio:01051,parts,eu,Agurain,fuentes
 es:municipio:01051,parts,es,Salvatierra,fuentes
+es:municipio:01051,alias:former_official,,Salvatierra/Agurain,ine
+es:municipio:01051,alias:former_official,,Salvatierra o Agurain,ine
 es:municipio:01052,official,,Samaniego,ine
 es:municipio:01052,display,,Samaniego,derivado
 es:municipio:01053,official,,San Millán/Donemiliaga,ine
@@ -3345,6 +3355,7 @@ es:municipio:01055,official,,Valdegovía/Gaubea,ine
 es:municipio:01055,display,,Valdegovía/Gaubea,derivado
 es:municipio:01055,parts,es,Valdegovía,fuentes
 es:municipio:01055,parts,eu,Gaubea,fuentes
+es:municipio:01055,alias:former_official,,Valdegovía,ine
 es:municipio:01056,official,,Harana/Valle de Arana,ine
 es:municipio:01056,display,,Harana/Valle de Arana,derivado
 es:municipio:01056,parts,eu,Harana,fuentes
@@ -3358,6 +3369,7 @@ es:municipio:01057,lang,oc,Villabuena Araba,wikidata
 es:municipio:01058,official,,Legutio,ine
 es:municipio:01058,display,,Legutio,derivado
 es:municipio:01058,lang,es,Villarreal de Álava,wikidata
+es:municipio:01058,alias:former_official,,Legutiano,ine
 es:municipio:01059,official,,Vitoria-Gasteiz,ine
 es:municipio:01059,display,,Vitoria-Gasteiz,derivado
 es:municipio:01059,lang,an,Vitoria,wikidata
@@ -3375,6 +3387,7 @@ es:municipio:01060,parts,es,Yécora,fuentes
 es:municipio:01060,parts,eu,Iekora,fuentes
 es:municipio:01060,lang,eu,Ekora,wikidata
 es:municipio:01060,lang,oc,Ekora,wikidata
+es:municipio:01060,alias:former_official,,Yécora,ine
 es:municipio:01061,official,,Zalduondo,ine
 es:municipio:01061,display,,Zalduondo,derivado
 es:municipio:01061,lang,ast,Zalduendo d'Álava,wikidata
@@ -3595,6 +3608,7 @@ es:municipio:03001,lang,an,L'Atzúvia,wikidata
 es:municipio:03001,lang,es,Adsubia,wikidata
 es:municipio:03001,lang,eu,L'Atzúvia,wikidata
 es:municipio:03001,lang,oc,Adsubia,wikidata
+es:municipio:03001,alias:former_official,,Adsubia,ine
 es:municipio:03002,official,,Agost,ine
 es:municipio:03002,display,,Agost,derivado
 es:municipio:03003,official,,Agres,ine
@@ -3612,6 +3626,7 @@ es:municipio:03007,lang,an,Alcosser de Planes,wikidata
 es:municipio:03007,lang,ast,Alcosser de Planes,wikidata
 es:municipio:03007,lang,es,Alcocer de Planes,wikidata
 es:municipio:03007,lang,eu,Alcosser de Planes,wikidata
+es:municipio:03007,alias:former_official,,Alcocer de Planes,ine
 es:municipio:03008,official,,Alcoleja,ine
 es:municipio:03008,display,,Alcoleja,derivado
 es:municipio:03008,lang,es,Alcolecha,wikidata
@@ -3619,6 +3634,7 @@ es:municipio:03009,official,,Alcoi/Alcoy,ine
 es:municipio:03009,display,,Alcoi/Alcoy,derivado
 es:municipio:03009,parts,ca,Alcoi,fuentes
 es:municipio:03009,parts,es,Alcoy,fuentes
+es:municipio:03009,alias:former_official,,Alcoy/Alcoi,ine
 es:municipio:03010,official,,Alfafara,ine
 es:municipio:03010,display,,Alfafara,derivado
 es:municipio:03011,official,,"Alfàs del Pi, l'",ine
@@ -3637,6 +3653,7 @@ es:municipio:03014,display,,Alacant/Alicante,derivado
 es:municipio:03014,parts,ca,Alacant,fuentes
 es:municipio:03014,parts,es,Alicante,fuentes
 es:municipio:03014,lang,an,Alicant,wikidata
+es:municipio:03014,alias:former_official,,Alicante/Alacant,ine
 es:municipio:03015,official,,Almoradí,ine
 es:municipio:03015,display,,Almoradí,derivado
 es:municipio:03016,official,,Almudaina,ine
@@ -3671,12 +3688,14 @@ es:municipio:03026,official,,Beniarbeig,ine
 es:municipio:03026,display,,Beniarbeig,derivado
 es:municipio:03027,official,,Beniardà,ine
 es:municipio:03027,display,,Beniardà,derivado
+es:municipio:03027,alias:former_official,,Beniardá,ine
 es:municipio:03028,official,,Beniarrés,ine
 es:municipio:03028,display,,Beniarrés,derivado
 es:municipio:03029,official,,Benigembla,ine
 es:municipio:03029,display,,Benigembla,derivado
 es:municipio:03029,lang,ast,Benichembla,wikidata
 es:municipio:03029,lang,es,Benichembla,wikidata
+es:municipio:03029,alias:former_official,,Benichembla,ine
 es:municipio:03030,official,,Benidoleig,ine
 es:municipio:03030,display,,Benidoleig,derivado
 es:municipio:03031,official,,Benidorm,ine
@@ -3708,6 +3727,7 @@ es:municipio:03042,official,,"Poble Nou de Benitatxell, el/Benitachell",ine
 es:municipio:03042,display,,el Poble Nou de Benitatxell/Benitachell,derivado
 es:municipio:03042,parts,ca,el Poble Nou de Benitatxell,fuentes
 es:municipio:03042,parts,es,Benitachell,fuentes
+es:municipio:03042,alias:former_official,,Benitachell/el Poble Nou de Benitatxell,ine
 es:municipio:03043,official,,Biar,ine
 es:municipio:03043,display,,Biar,derivado
 es:municipio:03044,official,,Bigastro,ine
@@ -3722,10 +3742,12 @@ es:municipio:03047,official,,Calp,ine
 es:municipio:03047,display,,Calp,derivado
 es:municipio:03047,lang,ast,Calpe,wikidata
 es:municipio:03047,lang,es,Calpe,wikidata
+es:municipio:03047,alias:former_official,,Calpe/Calp,ine
 es:municipio:03048,official,,Callosa d'en Sarrià,ine
 es:municipio:03048,display,,Callosa d'en Sarrià,derivado
 es:municipio:03048,lang,ast,Callosa de Ensarriá,wikidata
 es:municipio:03048,lang,es,Callosa de Ensarriá,wikidata
+es:municipio:03048,alias:former_official,,Callosa d'En Sarrià,ine
 es:municipio:03049,official,,Callosa de Segura,ine
 es:municipio:03049,display,,Callosa de Segura,derivado
 es:municipio:03050,official,,"Campello, el",ine
@@ -3736,6 +3758,7 @@ es:municipio:03051,display,,el Camp de Mirra/Campo de Mirra,derivado
 es:municipio:03051,parts,ca,el Camp de Mirra,fuentes
 es:municipio:03051,parts,es,Campo de Mirra,fuentes
 es:municipio:03051,lang,ast,Campu de Mirra,wikidata
+es:municipio:03051,alias:former_official,,Campo de Mirra/el Camp de Mirra,ine
 es:municipio:03052,official,,Cañada,ine
 es:municipio:03052,display,,Cañada,derivado
 es:municipio:03052,lang,an,La Canyada,wikidata
@@ -3762,6 +3785,7 @@ es:municipio:03059,official,,Crevillent,ine
 es:municipio:03059,display,,Crevillent,derivado
 es:municipio:03059,lang,ast,Crevillente,wikidata
 es:municipio:03059,lang,es,Crevillente,wikidata
+es:municipio:03059,alias:former_official,,Crevillente,ine
 es:municipio:03060,official,,Quatretondeta,ine
 es:municipio:03060,display,,Quatretondeta,derivado
 es:municipio:03060,lang,es,Cuatretondeta,wikidata
@@ -3785,6 +3809,7 @@ es:municipio:03065,display,,Elx/Elche,derivado
 es:municipio:03065,parts,ca,Elx,fuentes
 es:municipio:03065,parts,es,Elche,fuentes
 es:municipio:03065,lang,an,Elch,wikidata
+es:municipio:03065,alias:former_official,,Elche/Elx,ine
 es:municipio:03066,official,,Elda,ine
 es:municipio:03066,display,,Elda,derivado
 es:municipio:03067,official,,Fageca,ine
@@ -3792,6 +3817,7 @@ es:municipio:03067,display,,Fageca,derivado
 es:municipio:03067,lang,ast,Facheca,wikidata
 es:municipio:03067,lang,es,Facheca,wikidata
 es:municipio:03067,lang,oc,Facheca,wikidata
+es:municipio:03067,alias:former_official,,Facheca,ine
 es:municipio:03068,official,,Famorca,ine
 es:municipio:03068,display,,Famorca,derivado
 es:municipio:03069,official,,Finestrat,ine
@@ -3812,12 +3838,15 @@ es:municipio:03075,official,,"Castell de Guadalest, el",ine
 es:municipio:03075,display,,el Castell de Guadalest,derivado
 es:municipio:03075,lang,es,Guadalest,wikidata
 es:municipio:03075,lang,oc,Castell de Guadalest,wikidata
+es:municipio:03075,alias:former_official,,Guadalest,ine
 es:municipio:03076,official,,Guardamar del Segura,ine
 es:municipio:03076,display,,Guardamar del Segura,derivado
 es:municipio:03077,official,,"Fondó de les Neus, el/Hondón de las Nieves",ine
 es:municipio:03077,display,,el Fondó de les Neus/Hondón de las Nieves,derivado
 es:municipio:03077,parts,ca,el Fondó de les Neus,fuentes
 es:municipio:03077,parts,es,Hondón de las Nieves,fuentes
+es:municipio:03077,alias:former_official,,el Fondó de les Neus,ine
+es:municipio:03077,alias:former_official,,Hondón de las Nieves,ine
 es:municipio:03078,official,,Hondón de los Frailes,ine
 es:municipio:03078,display,,Hondón de los Frailes,derivado
 es:municipio:03078,lang,an,El Fondó dels Frares,wikidata
@@ -3831,19 +3860,23 @@ es:municipio:03080,lang,ca,Xacarella,wikidata
 es:municipio:03081,official,,Xaló,ine
 es:municipio:03081,display,,Xaló,derivado
 es:municipio:03081,lang,es,Jalón,wikidata
+es:municipio:03081,alias:former_official,,Jalón/Xaló,ine
 es:municipio:03082,official,,Xàbia/Jávea,ine
 es:municipio:03082,display,,Xàbia/Jávea,derivado
 es:municipio:03082,parts,ca,Xàbia,fuentes
 es:municipio:03082,parts,es,Jávea,fuentes
+es:municipio:03082,alias:former_official,,Jávea/Xàbia,ine
 es:municipio:03083,official,,Xixona/Jijona,ine
 es:municipio:03083,display,,Xixona/Jijona,derivado
 es:municipio:03083,parts,ca,Xixona,fuentes
 es:municipio:03083,parts,es,Jijona,fuentes
+es:municipio:03083,alias:former_official,,Jijona/Xixona,ine
 es:municipio:03084,official,,"Orxa, l'/Lorcha",ine
 es:municipio:03084,display,,l'Orxa/Lorcha,derivado
 es:municipio:03084,parts,ca,l'Orxa,fuentes
 es:municipio:03084,parts,es,Lorcha,fuentes
 es:municipio:03084,lang,en,Lorcha/L'Orxa,wikidata
+es:municipio:03084,alias:former_official,,Lorcha/l'Orxa,ine
 es:municipio:03085,official,,Llíber,ine
 es:municipio:03085,display,,Llíber,derivado
 es:municipio:03086,official,,Millena,ine
@@ -3856,6 +3889,7 @@ es:municipio:03089,official,,Monòver/Monóvar,ine
 es:municipio:03089,display,,Monòver/Monóvar,derivado
 es:municipio:03089,parts,ca,Monòver,fuentes
 es:municipio:03089,parts,es,Monóvar,fuentes
+es:municipio:03089,alias:former_official,,Monóvar/Monòver,ine
 es:municipio:03090,official,,Mutxamel,ine
 es:municipio:03090,display,,Mutxamel,derivado
 es:municipio:03090,lang,es,Muchamiel,wikidata
@@ -3902,6 +3936,7 @@ es:municipio:03105,display,,el Pinós/Pinoso,derivado
 es:municipio:03105,parts,ca,el Pinós,fuentes
 es:municipio:03105,parts,es,Pinoso,fuentes
 es:municipio:03105,lang,oc,Pinós,wikidata
+es:municipio:03105,alias:former_official,,Pinoso,ine
 es:municipio:03106,official,,Planes,ine
 es:municipio:03106,display,,Planes,derivado
 es:municipio:03107,official,,Polop,ine
@@ -3945,6 +3980,7 @@ es:municipio:03118,lang,ca,Sant Fulgenci,wikidata
 es:municipio:03119,official,,Sant Joan d'Alacant,ine
 es:municipio:03119,display,,Sant Joan d'Alacant,derivado
 es:municipio:03119,lang,es,San Juan de Alicante,wikidata
+es:municipio:03119,alias:former_official,,San Juan de Alicante,ine
 es:municipio:03120,official,,San Miguel de Salinas,ine
 es:municipio:03120,display,,San Miguel de Salinas,derivado
 es:municipio:03120,lang,an,Sant Miquel de Salines,wikidata
@@ -3955,6 +3991,7 @@ es:municipio:03122,official,,Sant Vicent del Raspeig/San Vicente del Raspeig,ine
 es:municipio:03122,display,,Sant Vicent del Raspeig/San Vicente del Raspeig,derivado
 es:municipio:03122,parts,ca,Sant Vicent del Raspeig,fuentes
 es:municipio:03122,parts,es,San Vicente del Raspeig,fuentes
+es:municipio:03122,alias:former_official,,San Vicente del Raspeig/Sant Vicent del Raspeig,ine
 es:municipio:03123,official,,Sax,ine
 es:municipio:03123,display,,Sax,derivado
 es:municipio:03123,lang,an,Xaix,wikidata
@@ -3965,6 +4002,7 @@ es:municipio:03125,official,,Senija,ine
 es:municipio:03125,display,,Senija,derivado
 es:municipio:03127,official,,Tàrbena,ine
 es:municipio:03127,display,,Tàrbena,derivado
+es:municipio:03127,alias:former_official,,Tárbena,ine
 es:municipio:03128,official,,Teulada,ine
 es:municipio:03128,display,,Teulada,derivado
 es:municipio:03129,official,,Tibi,ine
@@ -3977,6 +4015,7 @@ es:municipio:03132,official,,"Torre de les Maçanes, la/Torremanzanas",ine
 es:municipio:03132,display,,la Torre de les Maçanes/Torremanzanas,derivado
 es:municipio:03132,parts,ca,la Torre de les Maçanes,fuentes
 es:municipio:03132,parts,es,Torremanzanas,fuentes
+es:municipio:03132,alias:former_official,,Torremanzanas/la Torre de les Maçanes,ine
 es:municipio:03133,official,,Torrevieja,ine
 es:municipio:03133,display,,Torrevieja,derivado
 es:municipio:03133,lang,an,Torrevella,wikidata
@@ -3991,15 +4030,18 @@ es:municipio:03135,display,,la Vall d'Ebo,derivado
 es:municipio:03135,lang,ast,Vall de Ebo,wikidata
 es:municipio:03135,lang,es,Vall de Ebo,wikidata
 es:municipio:03135,lang,oc,Vall d'Ebo,wikidata
+es:municipio:03135,alias:former_official,,Vall de Ebo,ine
 es:municipio:03136,official,,"Vall de Gallinera, la",ine
 es:municipio:03136,display,,la Vall de Gallinera,derivado
 es:municipio:03136,lang,ast,Vall de Gallinera,wikidata
 es:municipio:03136,lang,es,Vall de Gallinera,wikidata
 es:municipio:03136,lang,oc,Vall de Gallinera,wikidata
+es:municipio:03136,alias:former_official,,Vall de Gallinera,ine
 es:municipio:03137,official,,"Vall de Laguar, la",ine
 es:municipio:03137,display,,la Vall de Laguar,derivado
 es:municipio:03137,lang,es,Vall de Laguart,wikidata
 es:municipio:03137,lang,oc,Vall de Laguar,wikidata
+es:municipio:03137,alias:former_official,,Vall de Laguart,ine
 es:municipio:03138,official,,"Verger, el",ine
 es:municipio:03138,display,,el Verger,derivado
 es:municipio:03138,lang,es,Vergel,wikidata
@@ -4008,6 +4050,7 @@ es:municipio:03139,official,,"Vila Joiosa, la/Villajoyosa",ine
 es:municipio:03139,display,,la Vila Joiosa/Villajoyosa,derivado
 es:municipio:03139,parts,ca,la Vila Joiosa,fuentes
 es:municipio:03139,parts,es,Villajoyosa,fuentes
+es:municipio:03139,alias:former_official,,Villajoyosa/la Vila Joiosa,ine
 es:municipio:03140,official,,Villena,ine
 es:municipio:03140,display,,Villena,derivado
 es:municipio:03901,official,,"Poblets, els",ine
@@ -4033,6 +4076,7 @@ es:municipio:04003,official,,Adra,ine
 es:municipio:04003,display,,Adra,derivado
 es:municipio:04004,official,,Albanchez,ine
 es:municipio:04004,display,,Albanchez,derivado
+es:municipio:04004,alias:former_official,,Albánchez,ine
 es:municipio:04005,official,,Alboloduy,ine
 es:municipio:04005,display,,Alboloduy,derivado
 es:municipio:04006,official,,Albox,ine
@@ -4125,12 +4169,14 @@ es:municipio:04053,official,,Huércal-Overa,ine
 es:municipio:04053,display,,Huércal-Overa,derivado
 es:municipio:04054,official,,Íllar,ine
 es:municipio:04054,display,,Íllar,derivado
+es:municipio:04054,alias:former_official,,Illar,ine
 es:municipio:04055,official,,Instinción,ine
 es:municipio:04055,display,,Instinción,derivado
 es:municipio:04056,official,,Laroya,ine
 es:municipio:04056,display,,Laroya,derivado
 es:municipio:04057,official,,Laujar de Andarax,ine
 es:municipio:04057,display,,Laujar de Andarax,derivado
+es:municipio:04057,alias:former_official,,Láujar de Andarax,ine
 es:municipio:04058,official,,Líjar,ine
 es:municipio:04058,display,,Líjar,derivado
 es:municipio:04059,official,,Lubrín,ine
@@ -4318,6 +4364,7 @@ es:municipio:05052,official,,Casas del Puerto,ine
 es:municipio:05052,display,,Casas del Puerto,derivado
 es:municipio:05052,lang,en,Casas del Puerto de Villatoro,wikidata
 es:municipio:05052,lang,eu,Casas del Puerto de Villatoro,wikidata
+es:municipio:05052,alias:former_official,,Casas del Puerto de Villatoro,ine
 es:municipio:05053,official,,Casasola,ine
 es:municipio:05053,display,,Casasola,derivado
 es:municipio:05054,official,,Casavieja,ine
@@ -4445,6 +4492,7 @@ es:municipio:05119,display,,Manjabálago y Ortigosa de Rioalmar,derivado
 es:municipio:05119,lang,ast,Manjabálago,wikidata
 es:municipio:05119,lang,eu,Manjabálago,wikidata
 es:municipio:05119,lang,oc,Manjabálago,wikidata
+es:municipio:05119,alias:former_official,,Manjabálago,ine
 es:municipio:05120,official,,Marlín,ine
 es:municipio:05120,display,,Marlín,derivado
 es:municipio:05121,official,,Martiherrero,ine
@@ -5077,6 +5125,7 @@ es:municipio:06902,official,,Pueblonuevo del Guadiana,ine
 es:municipio:06902,display,,Pueblonuevo del Guadiana,derivado
 es:municipio:06903,official,,Guadiana,ine
 es:municipio:06903,display,,Guadiana,derivado
+es:municipio:06903,alias:former_official,,Guadiana del Caudillo,ine
 es:municipio:07001,official,,Alaró,ine
 es:municipio:07001,display,,Alaró,derivado
 es:municipio:07002,official,,Alaior,ine
@@ -5124,6 +5173,7 @@ es:municipio:07017,display,,Costitx,derivado
 es:municipio:07018,official,,Deià,ine
 es:municipio:07018,display,,Deià,derivado
 es:municipio:07018,lang,es,Deyá,wikidata
+es:municipio:07018,alias:former_official,,Deyá,ine
 es:municipio:07019,official,,Escorca,ine
 es:municipio:07019,display,,Escorca,derivado
 es:municipio:07020,official,,Esporles,ine
@@ -5154,6 +5204,7 @@ es:municipio:07027,display,,Inca,derivado
 es:municipio:07028,official,,Lloret de Vistalegre,ine
 es:municipio:07028,display,,Lloret de Vistalegre,derivado
 es:municipio:07028,lang,es,Lloret de Vista Alegre,wikidata
+es:municipio:07028,alias:former_official,,Lloret de Vista Alegre,ine
 es:municipio:07029,official,,Lloseta,ine
 es:municipio:07029,display,,Lloseta,derivado
 es:municipio:07030,official,,Llubí,ine
@@ -5163,6 +5214,8 @@ es:municipio:07031,display,,Llucmajor,derivado
 es:municipio:07032,official,,Maó,ine
 es:municipio:07032,display,,Maó,derivado
 es:municipio:07032,lang,es,Mahón,wikidata
+es:municipio:07032,alias:former_official,,Maó-Mahón,ine
+es:municipio:07032,alias:former_official,,Mahón,ine
 es:municipio:07033,official,,Manacor,ine
 es:municipio:07033,display,,Manacor,derivado
 es:municipio:07034,official,,Mancor de la Vall,ine
@@ -5186,6 +5239,7 @@ es:municipio:07040,display,,Palma,derivado
 es:municipio:07040,lang,an,Palma de Mallorca,wikidata
 es:municipio:07040,lang,es,Palma de Mallorca,wikidata
 es:municipio:07040,lang,eu,Palma Mallorcakoa,wikidata
+es:municipio:07040,alias:former_official,,Palma de Mallorca,ine
 es:municipio:07041,official,,Petra,ine
 es:municipio:07041,display,,Petra,derivado
 es:municipio:07042,official,,Pollença,ine
@@ -5210,6 +5264,7 @@ es:municipio:07047,display,,Sencelles,derivado
 es:municipio:07048,official,,Sant Josep de sa Talaia,ine
 es:municipio:07048,display,,Sant Josep de sa Talaia,derivado
 es:municipio:07048,lang,es,San José,wikidata
+es:municipio:07048,alias:former_official,,San José,ine
 es:municipio:07049,official,,Sant Joan,ine
 es:municipio:07049,display,,Sant Joan,derivado
 es:municipio:07049,lang,es,San Juan,wikidata
@@ -5227,6 +5282,7 @@ es:municipio:07053,display,,Santa Eugènia,derivado
 es:municipio:07054,official,,Santa Eulària des Riu,ine
 es:municipio:07054,display,,Santa Eulària des Riu,derivado
 es:municipio:07054,lang,es,Santa Eulalia del Río,wikidata
+es:municipio:07054,alias:former_official,,Santa Eulalia del Río,ine
 es:municipio:07055,official,,Santa Margalida,ine
 es:municipio:07055,display,,Santa Margalida,derivado
 es:municipio:07055,lang,es,Santa Margarita,wikidata
@@ -5312,6 +5368,7 @@ es:municipio:08022,display,,Berga,derivado
 es:municipio:08023,official,,Bigues i Riells del Fai,ine
 es:municipio:08023,display,,Bigues i Riells del Fai,derivado
 es:municipio:08023,lang,es,Bigas,wikidata
+es:municipio:08023,alias:former_official,,Bigues i Riells,ine
 es:municipio:08024,official,,Borredà,ine
 es:municipio:08024,display,,Borredà,derivado
 es:municipio:08025,official,,"Bruc, El",ine
@@ -5324,6 +5381,7 @@ es:municipio:08027,display,,Les Cabanyes,derivado
 es:municipio:08028,official,,Cabrera d'Anoia,ine
 es:municipio:08028,display,,Cabrera d'Anoia,derivado
 es:municipio:08028,lang,es,Cabrera de Igualada,wikidata
+es:municipio:08028,alias:former_official,,Cabrera d'Igualada,ine
 es:municipio:08029,official,,Cabrera de Mar,ine
 es:municipio:08029,display,,Cabrera de Mar,derivado
 es:municipio:08030,official,,Cabrils,ine
@@ -5617,6 +5675,7 @@ es:municipio:08155,display,,Palafolls,derivado
 es:municipio:08156,official,,Palau-solità i Plegamans,ine
 es:municipio:08156,display,,Palau-solità i Plegamans,derivado
 es:municipio:08156,lang,es,Paláu Solitar y Plegamans,wikidata
+es:municipio:08156,alias:former_official,,Palau de Plegamans,ine
 es:municipio:08157,official,,Pallejà,ine
 es:municipio:08157,display,,Pallejà,derivado
 es:municipio:08158,official,,"Papiol, El",ine
@@ -5869,6 +5928,7 @@ es:municipio:08253,official,,Santa Maria de Besora,ine
 es:municipio:08253,display,,Santa Maria de Besora,derivado
 es:municipio:08254,official,,"Esquirol, L'",ine
 es:municipio:08254,display,,L'Esquirol,derivado
+es:municipio:08254,alias:former_official,,Santa Maria de Corcó,ine
 es:municipio:08255,official,,Santa Maria de Merlès,ine
 es:municipio:08255,display,,Santa Maria de Merlès,derivado
 es:municipio:08255,lang,es,Santa María de Marlés,wikidata
@@ -5978,6 +6038,7 @@ es:municipio:08297,display,,Veciana,derivado
 es:municipio:08298,official,,Vic,ine
 es:municipio:08298,display,,Vic,derivado
 es:municipio:08298,lang,oc,Vic d'Ausona,wikidata
+es:municipio:08298,alias:former_official,es,Vich,ine
 es:municipio:08299,official,,Vilada,ine
 es:municipio:08299,display,,Vilada,derivado
 es:municipio:08300,official,,Viladecavalls,ine
@@ -6127,6 +6188,7 @@ es:municipio:09062,official,,Cabezón de la Sierra,ine
 es:municipio:09062,display,,Cabezón de la Sierra,derivado
 es:municipio:09063,official,,Cavia,ine
 es:municipio:09063,display,,Cavia,derivado
+es:municipio:09063,alias:former_official,,Cabia,ine
 es:municipio:09064,official,,Caleruega,ine
 es:municipio:09064,display,,Caleruega,derivado
 es:municipio:09065,official,,Campillo de Aranda,ine
@@ -6171,6 +6233,7 @@ es:municipio:09088,official,,Castrillo de Riopisuerga,ine
 es:municipio:09088,display,,Castrillo de Riopisuerga,derivado
 es:municipio:09090,official,,Castrillo Mota de Judíos,ine
 es:municipio:09090,display,,Castrillo Mota de Judíos,derivado
+es:municipio:09090,alias:former_official,,Castrillo Matajudíos,ine
 es:municipio:09091,official,,Castrojeriz,ine
 es:municipio:09091,display,,Castrojeriz,derivado
 es:municipio:09093,official,,Cayuela,ine
@@ -6573,6 +6636,7 @@ es:municipio:09353,lang,en,Santa María Rivarredonda,wikidata
 es:municipio:09353,lang,eu,Santa María Rivarredonda,wikidata
 es:municipio:09353,lang,gl,Santa María Rivarredonda,wikidata
 es:municipio:09353,lang,oc,Santa María Rivarredonda,wikidata
+es:municipio:09353,alias:former_official,,Santa María Rivarredonda,ine
 es:municipio:09354,official,,Santa Olalla de Bureba,ine
 es:municipio:09354,display,,Santa Olalla de Bureba,derivado
 es:municipio:09355,official,,Santibáñez de Esgueva,ine
@@ -6792,12 +6856,14 @@ es:municipio:10003,official,,Acebo,ine
 es:municipio:10003,display,,Acebo,derivado
 es:municipio:10004,official,,Acehúche,ine
 es:municipio:10004,display,,Acehúche,derivado
+es:municipio:10004,alias:former_official,,Acehuche,ine
 es:municipio:10005,official,,Aceituna,ine
 es:municipio:10005,display,,Aceituna,derivado
 es:municipio:10006,official,,Ahigal,ine
 es:municipio:10006,display,,Ahigal,derivado
 es:municipio:10007,official,,Albalá,ine
 es:municipio:10007,display,,Albalá,derivado
+es:municipio:10007,alias:former_official,,Albalá del Caudillo,ine
 es:municipio:10008,official,,Alcántara,ine
 es:municipio:10008,display,,Alcántara,derivado
 es:municipio:10009,official,,Alcollarín,ine
@@ -6822,6 +6888,7 @@ es:municipio:10016,lang,en,Aldehuela de Jerte,wikidata
 es:municipio:10016,lang,eu,Aldehuela de Jerte,wikidata
 es:municipio:10016,lang,gl,Aldehuela de Jerte,wikidata
 es:municipio:10016,lang,oc,Aldehuela de Jerte,wikidata
+es:municipio:10016,alias:former_official,,Aldehuela de Jerte,ine
 es:municipio:10017,official,,Alía,ine
 es:municipio:10017,display,,Alía,derivado
 es:municipio:10018,official,,Aliseda,ine
@@ -6926,6 +6993,7 @@ es:municipio:10065,lang,en,Collado,wikidata
 es:municipio:10065,lang,eu,Collado,wikidata
 es:municipio:10065,lang,gl,Collado,wikidata
 es:municipio:10065,lang,oc,Collado,wikidata
+es:municipio:10065,alias:former_official,,Collado,ine
 es:municipio:10066,official,,Conquista de la Sierra,ine
 es:municipio:10066,display,,Conquista de la Sierra,derivado
 es:municipio:10067,official,,Coria,ine
@@ -6963,6 +7031,7 @@ es:municipio:10081,lang,es,Gargüera de la Vera,wikidata
 es:municipio:10081,lang,gl,Gargüera de la Vera,wikidata
 es:municipio:10082,official,,Garrovillas de Alconétar,ine
 es:municipio:10082,display,,Garrovillas de Alconétar,derivado
+es:municipio:10082,alias:former_official,,Garrovillas,ine
 es:municipio:10083,official,,Garvín,ine
 es:municipio:10083,display,,Garvín,derivado
 es:municipio:10084,official,,Gata,ine
@@ -6995,6 +7064,7 @@ es:municipio:10097,official,,Higuera de Albalat,ine
 es:municipio:10097,display,,Higuera de Albalat,derivado
 es:municipio:10097,lang,an,Higuera,wikidata
 es:municipio:10097,lang,oc,Higuera,wikidata
+es:municipio:10097,alias:former_official,,Higuera,ine
 es:municipio:10098,official,,Hinojal,ine
 es:municipio:10098,display,,Hinojal,derivado
 es:municipio:10099,official,,Holguera,ine
@@ -7312,6 +7382,7 @@ es:municipio:11022,official,,"Línea de la Concepción, La",ine
 es:municipio:11022,display,,La Línea de la Concepción,derivado
 es:municipio:11023,official,,Medina Sidonia,ine
 es:municipio:11023,display,,Medina Sidonia,derivado
+es:municipio:11023,alias:former_official,,Medina-Sidonia,ine
 es:municipio:11024,official,,Olvera,ine
 es:municipio:11024,display,,Olvera,derivado
 es:municipio:11025,official,,Paterna de Rivera,ine
@@ -7400,6 +7471,7 @@ es:municipio:12009,display,,Almassora,derivado
 es:municipio:12009,lang,an,Almazora,wikidata
 es:municipio:12009,lang,es,Almazora,wikidata
 es:municipio:12009,lang,oc,Almazora,wikidata
+es:municipio:12009,alias:former_official,,Almazora/Almassora,ine
 es:municipio:12010,official,,Almedíjar,ine
 es:municipio:12010,display,,Almedíjar,derivado
 es:municipio:12010,lang,an,Almedíxar,wikidata
@@ -7415,6 +7487,7 @@ es:municipio:12014,official,,Ares del Maestrat,ine
 es:municipio:12014,display,,Ares del Maestrat,derivado
 es:municipio:12014,lang,an,Aras,wikidata
 es:municipio:12014,lang,es,Ares del Maestre,wikidata
+es:municipio:12014,alias:former_official,,Ares del Maestre,ine
 es:municipio:12015,official,,Argelita,ine
 es:municipio:12015,display,,Argelita,derivado
 es:municipio:12015,lang,an,Archelita,wikidata
@@ -7446,23 +7519,28 @@ es:municipio:12026,official,,Benassal,ine
 es:municipio:12026,display,,Benassal,derivado
 es:municipio:12026,lang,an,Benazal,wikidata
 es:municipio:12026,lang,es,Benasal,wikidata
+es:municipio:12026,alias:former_official,,Benasal,ine
 es:municipio:12027,official,,Benicarló,ine
 es:municipio:12027,display,,Benicarló,derivado
 es:municipio:12028,official,,Benicàssim/Benicasim,ine
 es:municipio:12028,display,,Benicàssim/Benicasim,derivado
 es:municipio:12028,parts,ca,Benicàssim,fuentes
 es:municipio:12028,parts,es,Benicasim,fuentes
+es:municipio:12028,alias:former_official,,Benicàssim/Benicassim,ine
+es:municipio:12028,alias:former_official,,Benicasim/Benicàssim,ine
 es:municipio:12029,official,,Benlloc,ine
 es:municipio:12029,display,,Benlloc,derivado
 es:municipio:12029,lang,an,Bell-lloc,wikidata
 es:municipio:12029,lang,eu,Bell-lloc,wikidata
 es:municipio:12029,lang,oc,Benlloch,wikidata
+es:municipio:12029,alias:former_official,,Benlloch,ine
 es:municipio:12031,official,,Borriol,ine
 es:municipio:12031,display,,Borriol,derivado
 es:municipio:12032,official,,Borriana/Burriana,ine
 es:municipio:12032,display,,Borriana/Burriana,derivado
 es:municipio:12032,parts,ca,Borriana,fuentes
 es:municipio:12032,parts,es,Burriana,fuentes
+es:municipio:12032,alias:former_official,,Burriana,ine
 es:municipio:12033,official,,Cabanes,ine
 es:municipio:12033,display,,Cabanes,derivado
 es:municipio:12034,official,,Càlig,ine
@@ -7484,6 +7562,8 @@ es:municipio:12040,official,,Castelló de la Plana/Castellón de la Plana,ine
 es:municipio:12040,display,,Castelló de la Plana/Castellón de la Plana,derivado
 es:municipio:12040,parts,ca,Castelló de la Plana,fuentes
 es:municipio:12040,parts,es,Castellón de la Plana,fuentes
+es:municipio:12040,alias:former_official,,Castelló de la Plana,ine
+es:municipio:12040,alias:former_official,,Castellón de la Plana/Castelló de la Plana,ine
 es:municipio:12041,official,,Castillo de Villamalefa,ine
 es:municipio:12041,display,,Castillo de Villamalefa,derivado
 es:municipio:12041,lang,an,Castiello de Villamalefa,wikidata
@@ -7520,14 +7600,17 @@ es:municipio:12052,display,,Xert,derivado
 es:municipio:12052,lang,an,Chert,wikidata
 es:municipio:12052,lang,es,Chert,wikidata
 es:municipio:12052,lang,oc,Chert,wikidata
+es:municipio:12052,alias:former_official,,Chert/Xert,ine
 es:municipio:12053,official,,Chilches/Xilxes,ine
 es:municipio:12053,display,,Chilches/Xilxes,derivado
 es:municipio:12053,parts,es,Chilches,fuentes
 es:municipio:12053,parts,ca,Xilxes,fuentes
+es:municipio:12053,alias:former_official,,Chilches,ine
 es:municipio:12055,official,,Xodos/Chodos,ine
 es:municipio:12055,display,,Xodos/Chodos,derivado
 es:municipio:12055,parts,ca,Xodos,fuentes
 es:municipio:12055,parts,es,Chodos,fuentes
+es:municipio:12055,alias:former_official,,Chodos/Xodos,ine
 es:municipio:12056,official,,Chóvar,ine
 es:municipio:12056,display,,Chóvar,derivado
 es:municipio:12056,lang,ca,Xóvar,wikidata
@@ -7562,6 +7645,7 @@ es:municipio:12067,lang,an,Xeldo,wikidata
 es:municipio:12068,official,,Herbers,ine
 es:municipio:12068,display,,Herbers,derivado
 es:municipio:12068,lang,es,Herbés,wikidata
+es:municipio:12068,alias:former_official,,Herbés,ine
 es:municipio:12069,official,,Higueras,ine
 es:municipio:12069,display,,Higueras,derivado
 es:municipio:12069,lang,an,Figueras,wikidata
@@ -7578,6 +7662,7 @@ es:municipio:12072,display,,Llucena/Lucena del Cid,derivado
 es:municipio:12072,parts,ca,Llucena,fuentes
 es:municipio:12072,parts,es,Lucena del Cid,fuentes
 es:municipio:12072,lang,an,Lucena,wikidata
+es:municipio:12072,alias:former_official,,Lucena del Cid,ine
 es:municipio:12073,official,,Ludiente,ine
 es:municipio:12073,display,,Ludiente,derivado
 es:municipio:12073,lang,an,Ludient,wikidata
@@ -7619,6 +7704,7 @@ es:municipio:12085,display,,Orpesa/Oropesa del Mar,derivado
 es:municipio:12085,parts,ca,Orpesa,fuentes
 es:municipio:12085,parts,es,Oropesa del Mar,fuentes
 es:municipio:12085,lang,en,Oropesa,wikidata
+es:municipio:12085,alias:former_official,,Oropesa del Mar/Orpesa,ine
 es:municipio:12087,official,,Palanques,ine
 es:municipio:12087,display,,Palanques,derivado
 es:municipio:12088,official,,Pavías,ine
@@ -7629,6 +7715,7 @@ es:municipio:12089,official,,Peníscola/Peñíscola,ine
 es:municipio:12089,display,,Peníscola/Peñíscola,derivado
 es:municipio:12089,parts,ca,Peníscola,fuentes
 es:municipio:12089,parts,es,Peñíscola,fuentes
+es:municipio:12089,alias:former_official,,Peñíscola,ine
 es:municipio:12090,official,,Pina de Montalgrao,ine
 es:municipio:12090,display,,Pina de Montalgrao,derivado
 es:municipio:12090,lang,an,Pina,wikidata
@@ -7665,6 +7752,7 @@ es:municipio:12099,official,,Sant Jordi/San Jorge,ine
 es:municipio:12099,display,,Sant Jordi/San Jorge,derivado
 es:municipio:12099,parts,ca,Sant Jordi,fuentes
 es:municipio:12099,parts,es,San Jorge,fuentes
+es:municipio:12099,alias:former_official,,San Jorge,ine
 es:municipio:12100,official,,Sant Mateu,ine
 es:municipio:12100,display,,Sant Mateu,derivado
 es:municipio:12100,lang,es,San Mateo,wikidata
@@ -7684,6 +7772,7 @@ es:municipio:12103,official,,"Serratella, la",ine
 es:municipio:12103,display,,la Serratella,derivado
 es:municipio:12103,lang,es,Sarratella,wikidata
 es:municipio:12103,lang,oc,Sarratella,wikidata
+es:municipio:12103,alias:former_official,,Sarratella,ine
 es:municipio:12104,official,,Segorbe,ine
 es:municipio:12104,display,,Segorbe,derivado
 es:municipio:12104,lang,an,Segorb,wikidata
@@ -7702,6 +7791,7 @@ es:municipio:12108,display,,Suera/Sueras,derivado
 es:municipio:12108,parts,ca,Suera,fuentes
 es:municipio:12108,parts,es,Sueras,fuentes
 es:municipio:12108,lang,an,Zuera,wikidata
+es:municipio:12108,alias:former_official,,Sueras/Suera,ine
 es:municipio:12109,official,,Tales,ine
 es:municipio:12109,display,,Tales,derivado
 es:municipio:12109,lang,an,Talas,wikidata
@@ -7736,9 +7826,11 @@ es:municipio:12118,lang,ca,Torre-xiva,wikidata
 es:municipio:12119,official,,"Torre d'en Besora, la",ine
 es:municipio:12119,display,,la Torre d'en Besora,derivado
 es:municipio:12119,lang,es,Torre Embesora,wikidata
+es:municipio:12119,alias:former_official,,la Torre d'En Besora,ine
 es:municipio:12120,official,,"Torre d'en Doménec, la",ine
 es:municipio:12120,display,,la Torre d'en Doménec,derivado
 es:municipio:12120,lang,es,Torre Endoménech,wikidata
+es:municipio:12120,alias:former_official,,Torre Endoménech,ine
 es:municipio:12121,official,,Traiguera,ine
 es:municipio:12121,display,,Traiguera,derivado
 es:municipio:12122,official,,"Useres, les/Useras",ine
@@ -7747,6 +7839,7 @@ es:municipio:12122,parts,ca,les Useres,fuentes
 es:municipio:12122,parts,es,Useras,fuentes
 es:municipio:12122,lang,an,Las Useras,wikidata
 es:municipio:12122,lang,ca,Useres,wikidata
+es:municipio:12122,alias:former_official,,Useras/les Useres,ine
 es:municipio:12123,official,,Vallat,ine
 es:municipio:12123,display,,Vallat,derivado
 es:municipio:12124,official,,Vall d'Alba,ine
@@ -7774,6 +7867,8 @@ es:municipio:12129,display,,Vilafranca/Villafranca del Cid,derivado
 es:municipio:12129,parts,ca,Vilafranca,fuentes
 es:municipio:12129,parts,es,Villafranca del Cid,fuentes
 es:municipio:12129,lang,an,Villafranca,wikidata
+es:municipio:12129,alias:former_official,,Villafranca del Cid/Vilafranca,ine
+es:municipio:12129,alias:former_official,,Villafranca del Cid,ine
 es:municipio:12130,official,,Villahermosa del Río,ine
 es:municipio:12130,display,,Villahermosa del Río,derivado
 es:municipio:12130,lang,an,Villafermosa,wikidata
@@ -7795,11 +7890,12 @@ es:municipio:12134,lang,es,Villar de Canes,wikidata
 es:municipio:12135,official,,Vila-real,ine
 es:municipio:12135,display,,Vila-real,derivado
 es:municipio:12135,lang,an,Villa-reyal,wikidata
-es:municipio:12135,lang,en,Villarreal,wikidata
 es:municipio:12135,lang,es,Villarreal,wikidata
+es:municipio:12135,alias:former_official,,Villareal/Vila-real,ine
 es:municipio:12136,official,,"Vilavella, la",ine
 es:municipio:12136,display,,la Vilavella,derivado
 es:municipio:12136,lang,es,Villavieja,wikidata
+es:municipio:12136,alias:former_official,,Villavieja,ine
 es:municipio:12137,official,,Villores,ine
 es:municipio:12137,display,,Villores,derivado
 es:municipio:12138,official,,Vinaròs,ine
@@ -7810,6 +7906,7 @@ es:municipio:12139,official,,Vistabella del Maestrat,ine
 es:municipio:12139,display,,Vistabella del Maestrat,derivado
 es:municipio:12139,lang,an,Vistabella,wikidata
 es:municipio:12139,lang,es,Vistabella del Maestrazgo,wikidata
+es:municipio:12139,alias:former_official,,Vistabella del Maestrazgo,ine
 es:municipio:12140,official,,Viver,ine
 es:municipio:12140,display,,Viver,derivado
 es:municipio:12140,lang,an,Vivel,wikidata
@@ -7825,6 +7922,7 @@ es:municipio:12901,official,,"Alqueries, les/Alquerías del Niño Perdido",ine
 es:municipio:12901,display,,les Alqueries/Alquerías del Niño Perdido,derivado
 es:municipio:12901,parts,ca,les Alqueries,fuentes
 es:municipio:12901,parts,es,Alquerías del Niño Perdido,fuentes
+es:municipio:12901,alias:former_official,,Alquerías del Niño Perdido,ine
 es:municipio:12902,official,,Sant Joan de Moró,ine
 es:municipio:12902,display,,Sant Joan de Moró,derivado
 es:municipio:12902,lang,ast,San Juan de Moró,wikidata
@@ -7916,6 +8014,7 @@ es:municipio:13039,official,,Daimiel,ine
 es:municipio:13039,display,,Daimiel,derivado
 es:municipio:13040,official,,Fernán Caballero,ine
 es:municipio:13040,display,,Fernán Caballero,derivado
+es:municipio:13040,alias:former_official,,Fernancaballero,ine
 es:municipio:13041,official,,Fontanarejo,ine
 es:municipio:13041,display,,Fontanarejo,derivado
 es:municipio:13042,official,,Fuencaliente,ine
@@ -8292,6 +8391,7 @@ es:municipio:15040,lang,es,Lage,wikidata
 es:municipio:15041,official,,"Laracha, A",ine
 es:municipio:15041,display,,A Laracha,derivado
 es:municipio:15041,lang,es,Laracha,wikidata
+es:municipio:15041,alias:former_official,,Laracha,ine
 es:municipio:15042,official,,Lousame,ine
 es:municipio:15042,display,,Lousame,derivado
 es:municipio:15043,official,,Malpica de Bergantiños,ine
@@ -8732,6 +8832,7 @@ es:municipio:16167,lang,en,Pozorrubio,wikidata
 es:municipio:16167,lang,eu,Pozorrubio,wikidata
 es:municipio:16167,lang,gl,Pozorrubio,wikidata
 es:municipio:16167,lang,oc,Pozorrubio,wikidata
+es:municipio:16167,alias:former_official,,Pozorrubio,ine
 es:municipio:16169,official,,"Pozuelo, El",ine
 es:municipio:16169,display,,El Pozuelo,derivado
 es:municipio:16170,official,,Priego,ine
@@ -8742,6 +8843,7 @@ es:municipio:16172,official,,Puebla de Almenara,ine
 es:municipio:16172,display,,Puebla de Almenara,derivado
 es:municipio:16173,official,,"Valle de Altomira, El",ine
 es:municipio:16173,display,,El Valle de Altomira,derivado
+es:municipio:16173,alias:former_official,,Puebla de Don Francisco,ine
 es:municipio:16174,official,,Puebla del Salvador,ine
 es:municipio:16174,display,,Puebla del Salvador,derivado
 es:municipio:16175,official,,Quintanar del Rey,ine
@@ -8916,6 +9018,7 @@ es:municipio:16905,lang,ast,Arcas del Villar,wikidata
 es:municipio:16905,lang,ca,Arcas del Villar,wikidata
 es:municipio:16905,lang,eu,Arcas del Villar,wikidata
 es:municipio:16905,lang,oc,Arcas del Villar,wikidata
+es:municipio:16905,alias:former_official,,Arcas del Villar,ine
 es:municipio:16906,official,,"Valdecolmenas, Los",ine
 es:municipio:16906,display,,Los Valdecolmenas,derivado
 es:municipio:16908,official,,Pozorrubielos de la Mancha,ine
@@ -8995,9 +9098,11 @@ es:municipio:17028,lang,es,Bruñola,wikidata
 es:municipio:17028,lang,eu,Brunyola,wikidata
 es:municipio:17028,lang,gl,Brunyola,wikidata
 es:municipio:17028,lang,oc,Brunyola,wikidata
+es:municipio:17028,alias:former_official,,Brunyola,ine
 es:municipio:17029,official,,Boadella i les Escaules,ine
 es:municipio:17029,display,,Boadella i les Escaules,derivado
 es:municipio:17029,lang,es,Boadella,wikidata
+es:municipio:17029,alias:former_official,,Boadella d'Empordà,ine
 es:municipio:17030,official,,Cabanes,ine
 es:municipio:17030,display,,Cabanes,derivado
 es:municipio:17030,lang,es,Cabanas,wikidata
@@ -9015,6 +9120,7 @@ es:municipio:17034,lang,an,Calonge,wikidata
 es:municipio:17034,lang,es,Calonge,wikidata
 es:municipio:17034,lang,eu,Calonge,wikidata
 es:municipio:17034,lang,oc,Calonge,wikidata
+es:municipio:17034,alias:former_official,,Calonge,ine
 es:municipio:17035,official,,Camós,ine
 es:municipio:17035,display,,Camós,derivado
 es:municipio:17036,official,,Campdevànol,ine
@@ -9048,6 +9154,7 @@ es:municipio:17047,lang,es,Castellón de Ampurias,wikidata
 es:municipio:17048,official,,"Castell d'Aro, Platja d'Aro i s'Agaró",ine
 es:municipio:17048,display,,"Castell d'Aro, Platja d'Aro i s'Agaró",derivado
 es:municipio:17048,lang,es,"Castillo de Aro, Playa de Aro y S'Agaró",wikidata
+es:municipio:17048,alias:former_official,,Castell-Platja d'Aro,ine
 es:municipio:17049,official,,Celrà,ine
 es:municipio:17049,display,,Celrà,derivado
 es:municipio:17050,official,,Cervià de Ter,ine
@@ -9180,6 +9287,7 @@ es:municipio:17100,lang,es,Masarach,wikidata
 es:municipio:17100,lang,eu,Masarac,wikidata
 es:municipio:17100,lang,gl,Masarac,wikidata
 es:municipio:17100,lang,oc,Masarac,wikidata
+es:municipio:17100,alias:former_official,,Masarac,ine
 es:municipio:17101,official,,Massanes,ine
 es:municipio:17101,display,,Massanes,derivado
 es:municipio:17101,lang,ca,Maçanes,wikidata
@@ -9200,6 +9308,7 @@ es:municipio:17107,display,,Molló,derivado
 es:municipio:17109,official,,Montagut i Oix,ine
 es:municipio:17109,display,,Montagut i Oix,derivado
 es:municipio:17109,lang,es,Montagut y Oix,wikidata
+es:municipio:17109,alias:former_official,,Montagut,ine
 es:municipio:17110,official,,Mont-ras,ine
 es:municipio:17110,display,,Mont-ras,derivado
 es:municipio:17110,lang,es,Montrás,wikidata
@@ -9393,6 +9502,7 @@ es:municipio:17186,official,,Sarrià de Ter,ine
 es:municipio:17186,display,,Sarrià de Ter,derivado
 es:municipio:17187,official,,"Saus, Camallera i Llampaies",ine
 es:municipio:17187,display,,"Saus, Camallera i Llampaies",derivado
+es:municipio:17187,alias:former_official,,Saus,ine
 es:municipio:17188,official,,"Selva de Mar, La",ine
 es:municipio:17188,display,,La Selva de Mar,derivado
 es:municipio:17189,official,,"Cellera de Ter, La",ine
@@ -9664,6 +9774,7 @@ es:municipio:18093,official,,Gualchos,ine
 es:municipio:18093,display,,Gualchos,derivado
 es:municipio:18094,official,,Güéjar Sierra,ine
 es:municipio:18094,display,,Güéjar Sierra,derivado
+es:municipio:18094,alias:former_official,,Güejar Sierra,ine
 es:municipio:18095,official,,Güevéjar,ine
 es:municipio:18095,display,,Güevéjar,derivado
 es:municipio:18096,official,,Huélago,ine
@@ -9687,8 +9798,10 @@ es:municipio:18101,official,,Huétor Vega,ine
 es:municipio:18101,display,,Huétor Vega,derivado
 es:municipio:18102,official,,Íllora,ine
 es:municipio:18102,display,,Íllora,derivado
+es:municipio:18102,alias:former_official,,Illora,ine
 es:municipio:18103,official,,Ítrabo,ine
 es:municipio:18103,display,,Ítrabo,derivado
+es:municipio:18103,alias:former_official,,Itrabo,ine
 es:municipio:18105,official,,Iznalloz,ine
 es:municipio:18105,display,,Iznalloz,derivado
 es:municipio:18106,official,,Játar,ine
@@ -9697,6 +9810,7 @@ es:municipio:18107,official,,Jayena,ine
 es:municipio:18107,display,,Jayena,derivado
 es:municipio:18108,official,,Jérez del Marquesado,ine
 es:municipio:18108,display,,Jérez del Marquesado,derivado
+es:municipio:18108,alias:former_official,,Jerez del Marquesado,ine
 es:municipio:18109,official,,Jete,ine
 es:municipio:18109,display,,Jete,derivado
 es:municipio:18111,official,,Jun,ine
@@ -9763,6 +9877,7 @@ es:municipio:18149,official,,Villa de Otura,ine
 es:municipio:18149,display,,Villa de Otura,derivado
 es:municipio:18149,lang,eu,Otura,wikidata
 es:municipio:18149,lang,oc,Otura,wikidata
+es:municipio:18149,alias:former_official,,Otura,ine
 es:municipio:18150,official,,Padul,ine
 es:municipio:18150,display,,Padul,derivado
 es:municipio:18151,official,,Pampaneira,ine
@@ -9848,6 +9963,7 @@ es:municipio:18905,official,,"Gabias, Las",ine
 es:municipio:18905,display,,Las Gabias,derivado
 es:municipio:18906,official,,"Guájares, Los",ine
 es:municipio:18906,display,,Los Guájares,derivado
+es:municipio:18906,alias:former_official,,Los Guajares,ine
 es:municipio:18907,official,,Valle del Zalabí,ine
 es:municipio:18907,display,,Valle del Zalabí,derivado
 es:municipio:18908,official,,Villamena,ine
@@ -10511,6 +10627,8 @@ es:municipio:20024,official,,Bidania-Goiatz,ine
 es:municipio:20024,display,,Bidania-Goiatz,derivado
 es:municipio:20024,lang,an,Bidegoian,wikidata
 es:municipio:20024,lang,es,Bidegoyan,wikidata
+es:municipio:20024,alias:former_official,,Bidegoian,ine
+es:municipio:20024,alias:former_official,,Bidegoyan,ine
 es:municipio:20025,official,,Zegama,ine
 es:municipio:20025,display,,Zegama,derivado
 es:municipio:20025,lang,es,Cegama,wikidata
@@ -10596,6 +10714,7 @@ es:municipio:20055,official,,Arrasate/Mondragón,ine
 es:municipio:20055,display,,Arrasate/Mondragón,derivado
 es:municipio:20055,parts,eu,Arrasate,fuentes
 es:municipio:20055,parts,es,Mondragón,fuentes
+es:municipio:20055,alias:former_official,,Arrasate o Mondragón,ine
 es:municipio:20056,official,,Mutriku,ine
 es:municipio:20056,display,,Mutriku,derivado
 es:municipio:20056,lang,es,Motrico,wikidata
@@ -10632,6 +10751,7 @@ es:municipio:20065,lang,es,Placencia de las Armas,wikidata
 es:municipio:20065,lang,eu,Soraluze,wikidata
 es:municipio:20065,lang,gl,Soraluze,wikidata
 es:municipio:20065,lang,oc,Soraluze,wikidata
+es:municipio:20065,alias:former_official,,Soraluze/Placencia de las Armas,ine
 es:municipio:20066,official,,Errezil,ine
 es:municipio:20066,display,,Errezil,derivado
 es:municipio:20066,lang,es,Régil,wikidata
@@ -10649,6 +10769,7 @@ es:municipio:20069,parts,es,San Sebastián,fuentes
 es:municipio:20069,lang,an,Sant Sabastián,wikidata
 es:municipio:20069,lang,ca,Sant Sebastià,wikidata
 es:municipio:20069,lang,oc,Sent Sebastian,wikidata
+es:municipio:20069,alias:former_official,,Donostia-San Sebastián,ine
 es:municipio:20070,official,,Segura,ine
 es:municipio:20070,display,,Segura,derivado
 es:municipio:20071,official,,Tolosa,ine
@@ -11423,6 +11544,7 @@ es:municipio:22229,lang,eu,Tolva-Tolba,wikidata
 es:municipio:22229,lang,oc,Tolba,wikidata
 es:municipio:22230,official,,Torla-Ordesa,ine
 es:municipio:22230,display,,Torla-Ordesa,derivado
+es:municipio:22230,alias:former_official,,Torla,ine
 es:municipio:22232,official,,Torralba de Aragón,ine
 es:municipio:22232,display,,Torralba de Aragón,derivado
 es:municipio:22232,lang,an,Torralba d'Aragón,wikidata
@@ -11465,6 +11587,7 @@ es:municipio:22246,official,,Beranuy,ine
 es:municipio:22246,display,,Beranuy,derivado
 es:municipio:22246,lang,an,Beranui,wikidata
 es:municipio:22246,lang,ca,Beranui,wikidata
+es:municipio:22246,alias:former_official,,Veracruz,ine
 es:municipio:22247,official,,Viacamp y Litera,ine
 es:municipio:22247,display,,Viacamp y Litera,derivado
 es:municipio:22247,lang,an,Viacamp i Lliterà,wikidata
@@ -11529,6 +11652,7 @@ es:municipio:22909,lang,ca,Vensilló,wikidata
 es:municipio:22909,lang,eu,Vencillón-Vensilló,wikidata
 es:municipio:23001,official,,Albanchez de Mágina,ine
 es:municipio:23001,display,,Albanchez de Mágina,derivado
+es:municipio:23001,alias:former_official,,Albánchez de Úbeda,ine
 es:municipio:23002,official,,Alcalá la Real,ine
 es:municipio:23002,display,,Alcalá la Real,derivado
 es:municipio:23003,official,,Alcaudete,ine
@@ -11586,6 +11710,7 @@ es:municipio:23031,official,,Escañuela,ine
 es:municipio:23031,display,,Escañuela,derivado
 es:municipio:23032,official,,Espeluy,ine
 es:municipio:23032,display,,Espeluy,derivado
+es:municipio:23032,alias:former_official,,Espelúy,ine
 es:municipio:23033,official,,Frailes,ine
 es:municipio:23033,display,,Frailes,derivado
 es:municipio:23034,official,,Fuensanta de Martos,ine
@@ -11690,6 +11815,7 @@ es:municipio:23085,display,,Torreblascopedro,derivado
 es:municipio:23086,official,,Torredelcampo,ine
 es:municipio:23086,display,,Torredelcampo,derivado
 es:municipio:23086,lang,oc,Torre del Campo,wikidata
+es:municipio:23086,alias:former_official,,Torre del Campo,ine
 es:municipio:23087,official,,Torredonjimeno,ine
 es:municipio:23087,display,,Torredonjimeno,derivado
 es:municipio:23088,official,,Torreperogil,ine
@@ -11827,6 +11953,7 @@ es:municipio:24036,lang,ca,Candín,wikidata
 es:municipio:24036,lang,eu,Ancares,wikidata
 es:municipio:24036,lang,gl,Val de Ancares,wikidata
 es:municipio:24036,lang,oc,Candín,wikidata
+es:municipio:24036,alias:former_official,,Candín,ine
 es:municipio:24037,official,,Cármenes,ine
 es:municipio:24037,display,,Cármenes,derivado
 es:municipio:24038,official,,Carracedelo,ine
@@ -11981,6 +12108,7 @@ es:municipio:24101,official,,Murias de Paredes,ine
 es:municipio:24101,display,,Murias de Paredes,derivado
 es:municipio:24102,official,,Noceda del Bierzo,ine
 es:municipio:24102,display,,Noceda del Bierzo,derivado
+es:municipio:24102,alias:former_official,,Noceda,ine
 es:municipio:24103,official,,Oencia,ine
 es:municipio:24103,display,,Oencia,derivado
 es:municipio:24104,official,,"Omañas, Las",ine
@@ -12212,6 +12340,7 @@ es:municipio:24206,display,,Toral de los Vados,derivado
 es:municipio:24206,lang,an,Toural dos Vados,wikidata
 es:municipio:24206,lang,eu,Toural dos Vaos,wikidata
 es:municipio:24206,lang,gl,Toural dos Vaos,wikidata
+es:municipio:24206,alias:former_official,,Villadecanes,ine
 es:municipio:24207,official,,Villademor de la Vega,ine
 es:municipio:24207,display,,Villademor de la Vega,derivado
 es:municipio:24209,official,,Villafranca del Bierzo,ine
@@ -12392,6 +12521,7 @@ es:municipio:25057,display,,Es Bòrdes,derivado
 es:municipio:25057,lang,es,Las Bordas,wikidata
 es:municipio:25058,official,,"Borges Blanques, Les",ine
 es:municipio:25058,display,,Les Borges Blanques,derivado
+es:municipio:25058,lang,es,Borjas Blancas,wikidata
 es:municipio:25059,official,,Bossòst,ine
 es:municipio:25059,display,,Bossòst,derivado
 es:municipio:25059,lang,es,Bosost,wikidata
@@ -12833,6 +12963,7 @@ es:municipio:26004,official,,Ajamil de Cameros,ine
 es:municipio:26004,display,,Ajamil de Cameros,derivado
 es:municipio:26004,lang,an,Ajamil,wikidata
 es:municipio:26004,lang,en,Ajamil,wikidata
+es:municipio:26004,alias:former_official,,Ajamil,ine
 es:municipio:26005,official,,Albelda de Iregua,ine
 es:municipio:26005,display,,Albelda de Iregua,derivado
 es:municipio:26006,official,,Alberite,ine
@@ -13018,6 +13149,7 @@ es:municipio:26089,lang,ca,Logronyo,wikidata
 es:municipio:26089,lang,oc,Logronh,wikidata
 es:municipio:26091,official,,Lumbreras de Cameros,ine
 es:municipio:26091,display,,Lumbreras de Cameros,derivado
+es:municipio:26091,alias:former_official,,Lumbreras,ine
 es:municipio:26092,official,,Manjarrés,ine
 es:municipio:26092,display,,Manjarrés,derivado
 es:municipio:26093,official,,Mansilla de la Sierra,ine
@@ -13497,6 +13629,7 @@ es:municipio:28062,official,,Garganta de los Montes,ine
 es:municipio:28062,display,,Garganta de los Montes,derivado
 es:municipio:28063,official,,Gargantilla del Lozoya y Pinilla de Buitrago,ine
 es:municipio:28063,display,,Gargantilla del Lozoya y Pinilla de Buitrago,derivado
+es:municipio:28063,alias:former_official,,Gargantilla del Lozoya,ine
 es:municipio:28064,official,,Gascones,ine
 es:municipio:28064,display,,Gascones,derivado
 es:municipio:28065,official,,Getafe,ine
@@ -13512,6 +13645,7 @@ es:municipio:28069,official,,"Hiruela, La",ine
 es:municipio:28069,display,,La Hiruela,derivado
 es:municipio:28070,official,,Horcajo de la Sierra-Aoslos,ine
 es:municipio:28070,display,,Horcajo de la Sierra-Aoslos,derivado
+es:municipio:28070,alias:former_official,,Horcajo de la Sierra,ine
 es:municipio:28071,official,,Horcajuelo de la Sierra,ine
 es:municipio:28071,display,,Horcajuelo de la Sierra,derivado
 es:municipio:28072,official,,Hoyo de Manzanares,ine
@@ -14062,6 +14196,7 @@ es:municipio:31002,official,,Abárzuza/Abartzuza,ine
 es:municipio:31002,display,,Abárzuza/Abartzuza,derivado
 es:municipio:31002,parts,es,Abárzuza,fuentes
 es:municipio:31002,parts,eu,Abartzuza,fuentes
+es:municipio:31002,alias:former_official,,Abárzuza,ine
 es:municipio:31003,official,,Abaurregaina/Abaurrea Alta,ine
 es:municipio:31003,display,,Abaurregaina/Abaurrea Alta,derivado
 es:municipio:31003,parts,eu,Abaurregaina,fuentes
@@ -14093,6 +14228,7 @@ es:municipio:31011,official,,Allín/Allin,ine
 es:municipio:31011,display,,Allín/Allin,derivado
 es:municipio:31011,parts,es,Allín,fuentes
 es:municipio:31011,parts,eu,Allin,fuentes
+es:municipio:31011,alias:former_official,,Allín,ine
 es:municipio:31012,official,,Allo,ine
 es:municipio:31012,display,,Allo,derivado
 es:municipio:31013,official,,Améscoa Baja,ine
@@ -14106,6 +14242,7 @@ es:municipio:31014,official,,Ancín/Antzin,ine
 es:municipio:31014,display,,Ancín/Antzin,derivado
 es:municipio:31014,parts,es,Ancín,fuentes
 es:municipio:31014,parts,eu,Antzin,fuentes
+es:municipio:31014,alias:former_official,,Ancín,ine
 es:municipio:31015,official,,Andosilla,ine
 es:municipio:31015,display,,Andosilla,derivado
 es:municipio:31015,lang,an,Andosiella,wikidata
@@ -14113,6 +14250,7 @@ es:municipio:31016,official,,Ansoáin/Antsoain,ine
 es:municipio:31016,display,,Ansoáin/Antsoain,derivado
 es:municipio:31016,parts,es,Ansoáin,fuentes
 es:municipio:31016,parts,eu,Antsoain,fuentes
+es:municipio:31016,alias:former_official,,Ansoáin,ine
 es:municipio:31017,official,,Anue,ine
 es:municipio:31017,display,,Anue,derivado
 es:municipio:31018,official,,Añorbe,ine
@@ -14129,6 +14267,7 @@ es:municipio:31021,display,,Aranarache/Aranaratxe,derivado
 es:municipio:31021,parts,es,Aranarache,fuentes
 es:municipio:31021,parts,eu,Aranaratxe,fuentes
 es:municipio:31021,lang,an,Aranarach,wikidata
+es:municipio:31021,alias:former_official,,Aranarache,ine
 es:municipio:31022,official,,Arantza,ine
 es:municipio:31022,display,,Arantza,derivado
 es:municipio:31022,lang,es,Aranaz,wikidata
@@ -14187,10 +14326,13 @@ es:municipio:31040,official,,Atetz,ine
 es:municipio:31040,display,,Atetz,derivado
 es:municipio:31040,lang,an,Atez,wikidata
 es:municipio:31040,lang,es,Atez,wikidata
+es:municipio:31040,alias:former_official,,Atez/Atetz,ine
+es:municipio:31040,alias:former_official,,Atez,ine
 es:municipio:31041,official,,Ayegui/Aiegi,ine
 es:municipio:31041,display,,Ayegui/Aiegi,derivado
 es:municipio:31041,parts,es,Ayegui,fuentes
 es:municipio:31041,parts,eu,Aiegi,fuentes
+es:municipio:31041,alias:former_official,,Ayegui,ine
 es:municipio:31042,official,,Azagra,ine
 es:municipio:31042,display,,Azagra,derivado
 es:municipio:31043,official,,Azuelo,ine
@@ -14245,6 +14387,7 @@ es:municipio:31059,official,,Burgui/Burgi,ine
 es:municipio:31059,display,,Burgui/Burgi,derivado
 es:municipio:31059,parts,es,Burgui,fuentes
 es:municipio:31059,parts,eu,Burgi,fuentes
+es:municipio:31059,alias:former_official,,Burgui,ine
 es:municipio:31060,official,,Burlada/Burlata,ine
 es:municipio:31060,display,,Burlada/Burlata,derivado
 es:municipio:31060,parts,es,Burlada,fuentes
@@ -14281,6 +14424,7 @@ es:municipio:31071,display,,Castillonuevo/Gazteluberri,derivado
 es:municipio:31071,parts,es,Castillonuevo,fuentes
 es:municipio:31071,parts,eu,Gazteluberri,fuentes
 es:municipio:31071,lang,an,Castiello Nuevo,wikidata
+es:municipio:31071,alias:former_official,,Castillonuevo,ine
 es:municipio:31072,official,,Cintruénigo,ine
 es:municipio:31072,display,,Cintruénigo,derivado
 es:municipio:31073,official,,Ziordia,ine
@@ -14291,11 +14435,13 @@ es:municipio:31074,official,,Cirauqui/Zirauki,ine
 es:municipio:31074,display,,Cirauqui/Zirauki,derivado
 es:municipio:31074,parts,es,Cirauqui,fuentes
 es:municipio:31074,parts,eu,Zirauki,fuentes
+es:municipio:31074,alias:former_official,,Cirauqui,ine
 es:municipio:31075,official,,Ciriza/Ziritza,ine
 es:municipio:31075,display,,Ciriza/Ziritza,derivado
 es:municipio:31075,parts,es,Ciriza,fuentes
 es:municipio:31075,parts,eu,Ziritza,fuentes
 es:municipio:31075,lang,an,Ziriza,wikidata
+es:municipio:31075,alias:former_official,,Ciriza,ine
 es:municipio:31076,official,,Cizur,ine
 es:municipio:31076,display,,Cizur,derivado
 es:municipio:31076,lang,an,Zendea de Zizur,wikidata
@@ -14330,10 +14476,12 @@ es:municipio:31083,official,,Echarri/Etxarri,ine
 es:municipio:31083,display,,Echarri/Etxarri,derivado
 es:municipio:31083,parts,es,Echarri,fuentes
 es:municipio:31083,parts,eu,Etxarri,fuentes
+es:municipio:31083,alias:former_official,,Echarri,ine
 es:municipio:31084,official,,Etxarri Aranatz,ine
 es:municipio:31084,display,,Etxarri Aranatz,derivado
 es:municipio:31084,lang,an,Echarri-Aranaz,wikidata
 es:municipio:31084,lang,es,Echarri Aranaz,wikidata
+es:municipio:31084,alias:former_official,,Etxarri-Aranatz,ine
 es:municipio:31085,official,,Etxauri,ine
 es:municipio:31085,display,,Etxauri,derivado
 es:municipio:31085,lang,es,Echauri,wikidata
@@ -14344,6 +14492,8 @@ es:municipio:31086,parts,eu,Eguesibar,fuentes
 es:municipio:31086,lang,an,Egüés,wikidata
 es:municipio:31086,lang,en,Valley of Egüés,wikidata
 es:municipio:31086,lang,gl,Egüés,wikidata
+es:municipio:31086,alias:former_official,,Valle de Egüés,ine
+es:municipio:31086,alias:former_official,,Egüés,ine
 es:municipio:31087,official,,Elgorriaga,ine
 es:municipio:31087,display,,Elgorriaga,derivado
 es:municipio:31088,official,,Valle de Elorz/Elortzibar,ine
@@ -14351,10 +14501,12 @@ es:municipio:31088,display,,Valle de Elorz/Elortzibar,derivado
 es:municipio:31088,parts,es,Valle de Elorz,fuentes
 es:municipio:31088,parts,eu,Elortzibar,fuentes
 es:municipio:31088,lang,ca,lortzibar,wikidata
+es:municipio:31088,alias:former_official,,Noáin (Valle de Elorz)/Noain (Elortzibar),ine
 es:municipio:31089,official,,Enériz/Eneritz,ine
 es:municipio:31089,display,,Enériz/Eneritz,derivado
 es:municipio:31089,parts,es,Enériz,fuentes
 es:municipio:31089,parts,eu,Eneritz,fuentes
+es:municipio:31089,alias:former_official,,Enériz,ine
 es:municipio:31090,official,,Eratsun,ine
 es:municipio:31090,display,,Eratsun,derivado
 es:municipio:31090,lang,es,Erasun,wikidata
@@ -14373,6 +14525,7 @@ es:municipio:31093,official,,Ezcároz/Ezkaroze,ine
 es:municipio:31093,display,,Ezcároz/Ezkaroze,derivado
 es:municipio:31093,parts,es,Ezcároz,fuentes
 es:municipio:31093,parts,eu,Ezkaroze,fuentes
+es:municipio:31093,alias:former_official,,Ezcároz,ine
 es:municipio:31094,official,,Eslava,ine
 es:municipio:31094,display,,Eslava,derivado
 es:municipio:31094,lang,eu,Eslaba,wikidata
@@ -14383,6 +14536,7 @@ es:municipio:31095,parts,es,Esparza de Salazar,fuentes
 es:municipio:31095,parts,eu,Espartza Zaraitzu,fuentes
 es:municipio:31095,lang,an,Esparza,wikidata
 es:municipio:31095,lang,eu,Espartza,wikidata
+es:municipio:31095,alias:former_official,,Esparza de Salazar,ine
 es:municipio:31096,official,,Espronceda,ine
 es:municipio:31096,display,,Espronceda,derivado
 es:municipio:31096,lang,eu,Esprontzeda,wikidata
@@ -14395,6 +14549,7 @@ es:municipio:31097,lang,es,Estella,wikidata
 es:municipio:31097,lang,eu,Lizarra,wikidata
 es:municipio:31097,lang,gl,Lizarra,wikidata
 es:municipio:31097,lang,oc,Estela,wikidata
+es:municipio:31097,alias:former_official,,Estella/Lizarra,ine
 es:municipio:31098,official,,Esteribar,ine
 es:municipio:31098,display,,Esteribar,derivado
 es:municipio:31099,official,,Etayo,ine
@@ -14439,10 +14594,12 @@ es:municipio:31110,official,,Gallipienzo/Galipentzu,ine
 es:municipio:31110,display,,Gallipienzo/Galipentzu,derivado
 es:municipio:31110,parts,es,Gallipienzo,fuentes
 es:municipio:31110,parts,eu,Galipentzu,fuentes
+es:municipio:31110,alias:former_official,,Gallipienzo,ine
 es:municipio:31111,official,,Gallués/Galoze,ine
 es:municipio:31111,display,,Gallués/Galoze,derivado
 es:municipio:31111,parts,es,Gallués,fuentes
 es:municipio:31111,parts,eu,Galoze,fuentes
+es:municipio:31111,alias:former_official,,Gallués,ine
 es:municipio:31112,official,,Garaioa,ine
 es:municipio:31112,display,,Garaioa,derivado
 es:municipio:31112,lang,an,Garayoa,wikidata
@@ -14466,14 +14623,17 @@ es:municipio:31118,lang,ca,Goñi,wikidata
 es:municipio:31118,lang,en,Goñi,wikidata
 es:municipio:31118,lang,es,Goñi,wikidata
 es:municipio:31118,lang,gl,Goñi,wikidata
+es:municipio:31118,alias:former_official,,Goñi,ine
 es:municipio:31119,official,,Güesa/Gorza,ine
 es:municipio:31119,display,,Güesa/Gorza,derivado
 es:municipio:31119,parts,es,Güesa,fuentes
 es:municipio:31119,parts,eu,Gorza,fuentes
+es:municipio:31119,alias:former_official,,Güesa,ine
 es:municipio:31120,official,,Guesálaz/Gesalatz,ine
 es:municipio:31120,display,,Guesálaz/Gesalatz,derivado
 es:municipio:31120,parts,es,Guesálaz,fuentes
 es:municipio:31120,parts,eu,Gesalatz,fuentes
+es:municipio:31120,alias:former_official,,Guesálaz,ine
 es:municipio:31121,official,,Guirguillano,ine
 es:municipio:31121,display,,Guirguillano,derivado
 es:municipio:31121,lang,eu,Girgillao,wikidata
@@ -14487,6 +14647,7 @@ es:municipio:31123,official,,Uharte Arakil,ine
 es:municipio:31123,display,,Uharte Arakil,derivado
 es:municipio:31123,lang,an,Uhart de Val d'Araquil,wikidata
 es:municipio:31123,lang,es,Huarte-Araquil,wikidata
+es:municipio:31123,alias:former_official,,Uharte-Arakil,ine
 es:municipio:31124,official,,Ibargoiti,ine
 es:municipio:31124,display,,Ibargoiti,derivado
 es:municipio:31125,official,,Igúzquiza,ine
@@ -14512,6 +14673,7 @@ es:municipio:31131,official,,Iza/Itza,ine
 es:municipio:31131,display,,Iza/Itza,derivado
 es:municipio:31131,parts,es,Iza,fuentes
 es:municipio:31131,parts,eu,Itza,fuentes
+es:municipio:31131,alias:former_official,,Iza,ine
 es:municipio:31132,official,,Izagaondoa,ine
 es:municipio:31132,display,,Izagaondoa,derivado
 es:municipio:31132,lang,en,Itzagaondoa,wikidata
@@ -14521,6 +14683,7 @@ es:municipio:31133,official,,Izalzu/Itzaltzu,ine
 es:municipio:31133,display,,Izalzu/Itzaltzu,derivado
 es:municipio:31133,parts,es,Izalzu,fuentes
 es:municipio:31133,parts,eu,Itzaltzu,fuentes
+es:municipio:31133,alias:former_official,,Izalzu,ine
 es:municipio:31134,official,,Jaurrieta,ine
 es:municipio:31134,display,,Jaurrieta,derivado
 es:municipio:31134,lang,an,Chaurrieta,wikidata
@@ -14536,6 +14699,7 @@ es:municipio:31136,display,,Juslapeña/Txulapain,derivado
 es:municipio:31136,parts,es,Juslapeña,fuentes
 es:municipio:31136,parts,eu,Txulapain,fuentes
 es:municipio:31136,lang,an,Chus la Penya,wikidata
+es:municipio:31136,alias:former_official,,Juslapeña,ine
 es:municipio:31137,official,,Beintza-Labaien,ine
 es:municipio:31137,display,,Beintza-Labaien,derivado
 es:municipio:31137,lang,es,Beinza-Labayen,wikidata
@@ -14570,6 +14734,7 @@ es:municipio:31146,display,,Leache/Leatxe,derivado
 es:municipio:31146,parts,es,Leache,fuentes
 es:municipio:31146,parts,eu,Leatxe,fuentes
 es:municipio:31146,lang,an,Liach,wikidata
+es:municipio:31146,alias:former_official,,Leache,ine
 es:municipio:31147,official,,Legarda,ine
 es:municipio:31147,display,,Legarda,derivado
 es:municipio:31148,official,,Legaria,ine
@@ -14581,6 +14746,7 @@ es:municipio:31150,official,,Leoz/Leotz,ine
 es:municipio:31150,display,,Leoz/Leotz,derivado
 es:municipio:31150,parts,es,Leoz,fuentes
 es:municipio:31150,parts,eu,Leotz,fuentes
+es:municipio:31150,alias:former_official,,Leoz,ine
 es:municipio:31151,official,,Lerga,ine
 es:municipio:31151,display,,Lerga,derivado
 es:municipio:31152,official,,Lerín,ine
@@ -14591,6 +14757,7 @@ es:municipio:31153,lang,an,Lesaca,wikidata
 es:municipio:31153,lang,es,Lesaca,wikidata
 es:municipio:31154,official,,Lezaun,ine
 es:municipio:31154,display,,Lezaun,derivado
+es:municipio:31154,alias:former_official,,Lezáun,ine
 es:municipio:31155,official,,Liédena,ine
 es:municipio:31155,display,,Liédena,derivado
 es:municipio:31155,lang,ast,Ledea,wikidata
@@ -14603,12 +14770,15 @@ es:municipio:31156,parts,eu,Lizoainibar-Arriasgoiti,fuentes
 es:municipio:31156,lang,an,Lizoáin,wikidata
 es:municipio:31156,lang,ca,Lintzoain,wikidata
 es:municipio:31156,lang,oc,Lizoainibar e Arriasgoiti,wikidata
+es:municipio:31156,alias:former_official,,Lizoáin-Arriasgoiti,ine
+es:municipio:31156,alias:former_official,,Lizoáin,ine
 es:municipio:31157,official,,Lodosa,ine
 es:municipio:31157,display,,Lodosa,derivado
 es:municipio:31158,official,,Lónguida/Longida,ine
 es:municipio:31158,display,,Lónguida/Longida,derivado
 es:municipio:31158,parts,es,Lónguida,fuentes
 es:municipio:31158,parts,eu,Longida,fuentes
+es:municipio:31158,alias:former_official,,Lónguida,ine
 es:municipio:31159,official,,Lumbier,ine
 es:municipio:31159,display,,Lumbier,derivado
 es:municipio:31159,lang,ast,Irunberri,wikidata
@@ -14639,6 +14809,7 @@ es:municipio:31166,official,,Mendaza,ine
 es:municipio:31166,display,,Mendaza,derivado
 es:municipio:31167,official,,Mendigorria,ine
 es:municipio:31167,display,,Mendigorria,derivado
+es:municipio:31167,alias:former_official,,Mendigorría,ine
 es:municipio:31168,official,,Metauten,ine
 es:municipio:31168,display,,Metauten,derivado
 es:municipio:31169,official,,Milagro,ine
@@ -14655,6 +14826,7 @@ es:municipio:31172,display,,Monreal/Elo,derivado
 es:municipio:31172,parts,es,Monreal,fuentes
 es:municipio:31172,parts,eu,Elo,fuentes
 es:municipio:31172,lang,an,Mont-reyal,wikidata
+es:municipio:31172,alias:former_official,,Monreal,ine
 es:municipio:31173,official,,Monteagudo,ine
 es:municipio:31173,display,,Monteagudo,derivado
 es:municipio:31173,lang,an,Mont Agut,wikidata
@@ -14682,6 +14854,7 @@ es:municipio:31181,official,,Navascués/Nabaskoze,ine
 es:municipio:31181,display,,Navascués/Nabaskoze,derivado
 es:municipio:31181,parts,es,Navascués,fuentes
 es:municipio:31181,parts,eu,Nabaskoze,fuentes
+es:municipio:31181,alias:former_official,,Navascués,ine
 es:municipio:31182,official,,Nazar,ine
 es:municipio:31182,display,,Nazar,derivado
 es:municipio:31183,official,,Obanos,ine
@@ -14696,6 +14869,7 @@ es:municipio:31185,display,,Ochagavía/Otsagabia,derivado
 es:municipio:31185,parts,es,Ochagavía,fuentes
 es:municipio:31185,parts,eu,Otsagabia,fuentes
 es:municipio:31185,lang,an,Ochogabia,wikidata
+es:municipio:31185,alias:former_official,,Ochagavía,ine
 es:municipio:31186,official,,Odieta,ine
 es:municipio:31186,display,,Odieta,derivado
 es:municipio:31187,official,,Oiz,ine
@@ -14704,6 +14878,7 @@ es:municipio:31187,lang,an,Oitz,wikidata
 es:municipio:31187,lang,ca,Oitz,wikidata
 es:municipio:31187,lang,gl,Oitz,wikidata
 es:municipio:31187,lang,oc,Oitz,wikidata
+es:municipio:31187,alias:former_official,,Oitz,ine
 es:municipio:31188,official,,Olaibar,ine
 es:municipio:31188,display,,Olaibar,derivado
 es:municipio:31189,official,,Olazti/Olazagutía,ine
@@ -14723,10 +14898,12 @@ es:municipio:31191,display,,Olite/Erriberri,derivado
 es:municipio:31191,parts,es,Olite,fuentes
 es:municipio:31191,parts,eu,Erriberri,fuentes
 es:municipio:31191,lang,an,Olit,wikidata
+es:municipio:31191,alias:former_official,,Olite,ine
 es:municipio:31192,official,,Olóriz/Oloritz,ine
 es:municipio:31192,display,,Olóriz/Oloritz,derivado
 es:municipio:31192,parts,es,Olóriz,fuentes
 es:municipio:31192,parts,eu,Oloritz,fuentes
+es:municipio:31192,alias:former_official,,Olóriz,ine
 es:municipio:31193,official,,Cendea de Olza/Oltza Zendea,ine
 es:municipio:31193,display,,Cendea de Olza/Oltza Zendea,derivado
 es:municipio:31193,parts,es,Cendea de Olza,fuentes
@@ -14734,15 +14911,18 @@ es:municipio:31193,parts,eu,Oltza Zendea,fuentes
 es:municipio:31193,lang,an,Olza,wikidata
 es:municipio:31193,lang,en,Olza,wikidata
 es:municipio:31193,lang,eu,Oltza,wikidata
+es:municipio:31193,alias:former_official,,Olza,ine
 es:municipio:31194,official,,Valle de Ollo/Ollaran,ine
 es:municipio:31194,display,,Valle de Ollo/Ollaran,derivado
 es:municipio:31194,parts,es,Valle de Ollo,fuentes
 es:municipio:31194,parts,eu,Ollaran,fuentes
 es:municipio:31194,lang,an,Val d'Ollo,wikidata
 es:municipio:31194,lang,en,Valley of Ollo,wikidata
+es:municipio:31194,alias:former_official,,Ollo,ine
 es:municipio:31195,official,,Orbaizeta,ine
 es:municipio:31195,display,,Orbaizeta,derivado
 es:municipio:31195,lang,es,Orbaiceta,wikidata
+es:municipio:31195,alias:former_official,,Orbaitzeta,ine
 es:municipio:31196,official,,Orbara,ine
 es:municipio:31196,display,,Orbara,derivado
 es:municipio:31197,official,,Orísoain,ine
@@ -14751,10 +14931,12 @@ es:municipio:31198,official,,Oronz/Orontze,ine
 es:municipio:31198,display,,Oronz/Orontze,derivado
 es:municipio:31198,parts,es,Oronz,fuentes
 es:municipio:31198,parts,eu,Orontze,fuentes
+es:municipio:31198,alias:former_official,,Oronz,ine
 es:municipio:31199,official,,Oroz-Betelu/Orotz-Betelu,ine
 es:municipio:31199,display,,Oroz-Betelu/Orotz-Betelu,derivado
 es:municipio:31199,parts,es,Oroz-Betelu,fuentes
 es:municipio:31199,parts,eu,Orotz-Betelu,fuentes
+es:municipio:31199,alias:former_official,,Oroz-Betelu,ine
 es:municipio:31200,official,,Oteiza,ine
 es:municipio:31200,display,,Oteiza,derivado
 es:municipio:31200,lang,eu,Oteitza,wikidata
@@ -14769,6 +14951,7 @@ es:municipio:31202,official,,Peralta/Azkoien,ine
 es:municipio:31202,display,,Peralta/Azkoien,derivado
 es:municipio:31202,parts,es,Peralta,fuentes
 es:municipio:31202,parts,eu,Azkoien,fuentes
+es:municipio:31202,alias:former_official,,Peralta,ine
 es:municipio:31203,official,,Petilla de Aragón,ine
 es:municipio:31203,display,,Petilla de Aragón,derivado
 es:municipio:31203,lang,an,Petiella d'Aragón,wikidata
@@ -14789,6 +14972,7 @@ es:municipio:31207,official,,Pueyo/Puiu,ine
 es:municipio:31207,display,,Pueyo/Puiu,derivado
 es:municipio:31207,parts,es,Pueyo,fuentes
 es:municipio:31207,parts,eu,Puiu,fuentes
+es:municipio:31207,alias:former_official,,Pueyo,ine
 es:municipio:31208,official,,Ribaforada,ine
 es:municipio:31208,display,,Ribaforada,derivado
 es:municipio:31208,lang,an,Riba Forada,wikidata
@@ -14796,10 +14980,12 @@ es:municipio:31209,official,,Romanzado/Erromantzatua,ine
 es:municipio:31209,display,,Romanzado/Erromantzatua,derivado
 es:municipio:31209,parts,es,Romanzado,fuentes
 es:municipio:31209,parts,eu,Erromantzatua,fuentes
+es:municipio:31209,alias:former_official,,Romanzado,ine
 es:municipio:31210,official,,Roncal/Erronkari,ine
 es:municipio:31210,display,,Roncal/Erronkari,derivado
 es:municipio:31210,parts,es,Roncal,fuentes
 es:municipio:31210,parts,eu,Erronkari,fuentes
+es:municipio:31210,alias:former_official,,Roncal,ine
 es:municipio:31211,official,,Orreaga/Roncesvalles,ine
 es:municipio:31211,display,,Orreaga/Roncesvalles,derivado
 es:municipio:31211,parts,eu,Orreaga,fuentes
@@ -14820,6 +15006,7 @@ es:municipio:31214,display,,Salinas de Oro/Jaitz,derivado
 es:municipio:31214,parts,es,Salinas de Oro,fuentes
 es:municipio:31214,parts,eu,Jaitz,fuentes
 es:municipio:31214,lang,an,Salinas d'Oro,wikidata
+es:municipio:31214,alias:former_official,,Salinas de Oro,ine
 es:municipio:31215,official,,San Adrián,ine
 es:municipio:31215,display,,San Adrián,derivado
 es:municipio:31215,lang,an,Sant Hadrián,wikidata
@@ -14847,6 +15034,7 @@ es:municipio:31222,official,,Sarriés/Sartze,ine
 es:municipio:31222,display,,Sarriés/Sartze,derivado
 es:municipio:31222,parts,es,Sarriés,fuentes
 es:municipio:31222,parts,eu,Sartze,fuentes
+es:municipio:31222,alias:former_official,,Sarriés,ine
 es:municipio:31223,official,,Sartaguda,ine
 es:municipio:31223,display,,Sartaguda,derivado
 es:municipio:31224,official,,Sesma,ine
@@ -14886,6 +15074,7 @@ es:municipio:31235,official,,Ujué/Uxue,ine
 es:municipio:31235,display,,Ujué/Uxue,derivado
 es:municipio:31235,parts,es,Ujué,fuentes
 es:municipio:31235,parts,eu,Uxue,fuentes
+es:municipio:31235,alias:former_official,,Ujué,ine
 es:municipio:31236,official,,Ultzama,ine
 es:municipio:31236,display,,Ultzama,derivado
 es:municipio:31236,lang,an,Uzama,wikidata
@@ -14900,6 +15089,7 @@ es:municipio:31238,official,,Unzué/Untzue,ine
 es:municipio:31238,display,,Unzué/Untzue,derivado
 es:municipio:31238,parts,es,Unzué,fuentes
 es:municipio:31238,parts,eu,Untzue,fuentes
+es:municipio:31238,alias:former_official,,Unzué,ine
 es:municipio:31239,official,,Urdazubi/Urdax,ine
 es:municipio:31239,display,,Urdazubi/Urdax,derivado
 es:municipio:31239,parts,eu,Urdazubi,fuentes
@@ -14923,15 +15113,18 @@ es:municipio:31243,display,,Urroz Villa/Urrotz,derivado
 es:municipio:31243,parts,es,Urroz Villa,fuentes
 es:municipio:31243,parts,eu,Urrotz,fuentes
 es:municipio:31243,alias:former_official,,Urroz-Villa,ine
+es:municipio:31243,alias:former_official,,Urroz,ine
 es:municipio:31244,official,,Urroz,ine
 es:municipio:31244,display,,Urroz,derivado
 es:municipio:31244,lang,ca,Urrotz,wikidata
 es:municipio:31244,lang,es,Urroz de Santesteban,wikidata
 es:municipio:31244,lang,oc,Urrotz,wikidata
+es:municipio:31244,alias:former_official,,Urrotz,ine
 es:municipio:31245,official,,Urzainqui/Urzainki,ine
 es:municipio:31245,display,,Urzainqui/Urzainki,derivado
 es:municipio:31245,parts,es,Urzainqui,fuentes
 es:municipio:31245,parts,eu,Urzainki,fuentes
+es:municipio:31245,alias:former_official,,Urzainqui,ine
 es:municipio:31246,official,,Uterga,ine
 es:municipio:31246,display,,Uterga,derivado
 es:municipio:31247,official,,Uztárroz/Uztarroze,ine
@@ -14950,6 +15143,7 @@ es:municipio:31250,official,,Bera,ine
 es:municipio:31250,display,,Bera,derivado
 es:municipio:31250,lang,an,Vera,wikidata
 es:municipio:31250,lang,es,Vera de Bidasoa,wikidata
+es:municipio:31250,alias:former_official,,Bera/Vera de Bidasoa,ine
 es:municipio:31251,official,,Viana,ine
 es:municipio:31251,display,,Viana,derivado
 es:municipio:31252,official,,Vidángoz/Bidankoze,ine
@@ -14957,6 +15151,7 @@ es:municipio:31252,display,,Vidángoz/Bidankoze,derivado
 es:municipio:31252,parts,es,Vidángoz,fuentes
 es:municipio:31252,parts,eu,Bidankoze,fuentes
 es:municipio:31252,lang,an,Bidángoz,wikidata
+es:municipio:31252,alias:former_official,,Vidángoz,ine
 es:municipio:31253,official,,Bidaurreta,ine
 es:municipio:31253,display,,Bidaurreta,derivado
 es:municipio:31253,lang,es,Vidaurreta,wikidata
@@ -14987,6 +15182,7 @@ es:municipio:31260,display,,Valle de Yerri/Deierri,derivado
 es:municipio:31260,parts,es,Valle de Yerri,fuentes
 es:municipio:31260,parts,eu,Deierri,fuentes
 es:municipio:31260,lang,an,Deyerri,wikidata
+es:municipio:31260,alias:former_official,,Yerri,ine
 es:municipio:31261,official,,Yesa,ine
 es:municipio:31261,display,,Yesa,derivado
 es:municipio:31261,lang,ca,Esa,wikidata
@@ -14996,6 +15192,7 @@ es:municipio:31262,official,,Zabalza/Zabaltza,ine
 es:municipio:31262,display,,Zabalza/Zabaltza,derivado
 es:municipio:31262,parts,es,Zabalza,fuentes
 es:municipio:31262,parts,eu,Zabaltza,fuentes
+es:municipio:31262,alias:former_official,,Zabalza,ine
 es:municipio:31263,official,,Zubieta,ine
 es:municipio:31263,display,,Zubieta,derivado
 es:municipio:31264,official,,Zugarramurdi,ine
@@ -15007,11 +15204,13 @@ es:municipio:31901,official,,Barañáin/Barañain,ine
 es:municipio:31901,display,,Barañáin/Barañain,derivado
 es:municipio:31901,parts,es,Barañáin,fuentes
 es:municipio:31901,parts,eu,Barañain,fuentes
+es:municipio:31901,alias:former_official,,Barañain,ine
 es:municipio:31902,official,,Berrioplano/Berriobeiti,ine
 es:municipio:31902,display,,Berrioplano/Berriobeiti,derivado
 es:municipio:31902,parts,es,Berrioplano,fuentes
 es:municipio:31902,parts,eu,Berriobeiti,fuentes
 es:municipio:31902,lang,an,Berrio Plano,wikidata
+es:municipio:31902,alias:former_official,,Berrioplano,ine
 es:municipio:31903,official,,Berriozar,ine
 es:municipio:31903,display,,Berriozar,derivado
 es:municipio:31904,official,,Irurtzun,ine
@@ -15025,6 +15224,7 @@ es:municipio:31906,official,,Orkoien,ine
 es:municipio:31906,display,,Orkoien,derivado
 es:municipio:31906,lang,an,Orcoyen,wikidata
 es:municipio:31906,lang,es,Orcoyen,wikidata
+es:municipio:31906,alias:former_official,,Orcoyen,ine
 es:municipio:31907,official,,Zizur Mayor/Zizur Nagusia,ine
 es:municipio:31907,display,,Zizur Mayor/Zizur Nagusia,derivado
 es:municipio:31907,parts,es,Zizur Mayor,fuentes
@@ -16041,6 +16241,7 @@ es:municipio:35019,official,,San Bartolomé de Tirajana,ine
 es:municipio:35019,display,,San Bartolomé de Tirajana,derivado
 es:municipio:35020,official,,"Aldea de San Nicolás, La",ine
 es:municipio:35020,display,,La Aldea de San Nicolás,derivado
+es:municipio:35020,alias:former_official,,San Nicolás de Tolentino,ine
 es:municipio:35021,official,,Santa Brígida,ine
 es:municipio:35021,display,,Santa Brígida,derivado
 es:municipio:35022,official,,Santa Lucía de Tirajana,ine
@@ -16201,6 +16402,8 @@ es:municipio:36050,lang,es,Salvatierra de Miño,wikidata
 es:municipio:36051,official,,Sanxenxo,ine
 es:municipio:36051,display,,Sanxenxo,derivado
 es:municipio:36051,lang,es,Sangenjo,wikidata
+es:municipio:36051,alias:former_official,es,Sangenjo,ine
+es:municipio:36051,alias:former_official,es,Sanjenjo,ine
 es:municipio:36052,official,,Silleda,ine
 es:municipio:36052,display,,Silleda,derivado
 es:municipio:36053,official,,Soutomaior,ine
@@ -16450,6 +16653,7 @@ es:municipio:37117,official,,Doñinos de Salamanca,ine
 es:municipio:37117,display,,Doñinos de Salamanca,derivado
 es:municipio:37118,official,,Éjeme,ine
 es:municipio:37118,display,,Éjeme,derivado
+es:municipio:37118,alias:former_official,,Ejeme,ine
 es:municipio:37119,official,,"Encina, La",ine
 es:municipio:37119,display,,La Encina,derivado
 es:municipio:37120,official,,Encina de San Silvestre,ine
@@ -17100,6 +17304,7 @@ es:municipio:38052,official,,Vilaflor de Chasna,ine
 es:municipio:38052,display,,Vilaflor de Chasna,derivado
 es:municipio:38052,lang,eu,Vilaflor,wikidata
 es:municipio:38052,lang,oc,Vilaflor,wikidata
+es:municipio:38052,alias:former_official,,Vilaflor,ine
 es:municipio:38053,official,,Villa de Mazo,ine
 es:municipio:38053,display,,Villa de Mazo,derivado
 es:municipio:38901,official,,"Pinar de El Hierro, El",ine
@@ -17309,6 +17514,7 @@ es:municipio:39100,display,,Villafufre,derivado
 es:municipio:39101,official,,Valle de Villaverde,ine
 es:municipio:39101,display,,Valle de Villaverde,derivado
 es:municipio:39101,lang,eu,Villaverde Turtzioz,wikidata
+es:municipio:39101,alias:former_official,,Villaverde de Trucíos,ine
 es:municipio:39102,official,,Voto,ine
 es:municipio:39102,display,,Voto,derivado
 es:municipio:40001,official,,Abades,ine
@@ -17591,6 +17797,7 @@ es:municipio:40160,official,,Pinarnegrillo,ine
 es:municipio:40160,display,,Pinarnegrillo,derivado
 es:municipio:40161,official,,Carabias,ine
 es:municipio:40161,display,,Carabias,derivado
+es:municipio:40161,alias:former_official,,Pradales,ine
 es:municipio:40162,official,,Prádena,ine
 es:municipio:40162,display,,Prádena,derivado
 es:municipio:40163,official,,Puebla de Pedraza,ine
@@ -17627,6 +17834,7 @@ es:municipio:40181,official,,Real Sitio de San Ildefonso,ine
 es:municipio:40181,display,,Real Sitio de San Ildefonso,derivado
 es:municipio:40181,lang,an,San Ildefonso,wikidata
 es:municipio:40181,lang,eu,San Ildefonso,wikidata
+es:municipio:40181,alias:former_official,,San Ildefonso,ine
 es:municipio:40182,official,,San Martín y Mudrián,ine
 es:municipio:40182,display,,San Martín y Mudrián,derivado
 es:municipio:40183,official,,San Miguel de Bernuy,ine
@@ -17740,6 +17948,7 @@ es:municipio:41003,official,,Albaida del Aljarafe,ine
 es:municipio:41003,display,,Albaida del Aljarafe,derivado
 es:municipio:41004,official,,Alcalá de Guadaíra,ine
 es:municipio:41004,display,,Alcalá de Guadaíra,derivado
+es:municipio:41004,alias:former_official,,Alcalá de Guadaira,ine
 es:municipio:41005,official,,Alcalá del Río,ine
 es:municipio:41005,display,,Alcalá del Río,derivado
 es:municipio:41006,official,,Alcolea del Río,ine
@@ -17840,6 +18049,7 @@ es:municipio:41052,lang,an,La Lantejuela,wikidata
 es:municipio:41052,lang,ast,La Lantejuela,wikidata
 es:municipio:41052,lang,eu,La Lantejuela,wikidata
 es:municipio:41052,lang,oc,La Lantejuela,wikidata
+es:municipio:41052,alias:former_official,,La Lantejuela,ine
 es:municipio:41053,official,,Lebrija,ine
 es:municipio:41053,display,,Lebrija,derivado
 es:municipio:41053,lang,gl,"Lebrija, Sevilla",wikidata
@@ -17947,6 +18157,7 @@ es:municipio:41901,official,,Cañada Rosal,ine
 es:municipio:41901,display,,Cañada Rosal,derivado
 es:municipio:41902,official,,Isla Mayor,ine
 es:municipio:41902,display,,Isla Mayor,derivado
+es:municipio:41902,alias:former_official,,Villafranco del Guadalquivir,ine
 es:municipio:41903,official,,"Cuervo de Sevilla, El",ine
 es:municipio:41903,display,,El Cuervo de Sevilla,derivado
 es:municipio:41904,official,,"Palmar de Troya, El",ine
@@ -18358,7 +18569,6 @@ es:municipio:43012,display,,Altafulla,derivado
 es:municipio:43013,official,,"Ametlla de Mar, L'",ine
 es:municipio:43013,display,,L'Ametlla de Mar,derivado
 es:municipio:43013,lang,es,La Ametlla de Mar,wikidata
-es:municipio:43013,lang,gl,La Ametlla de Mar,wikidata
 es:municipio:43014,official,,Amposta,ine
 es:municipio:43014,display,,Amposta,derivado
 es:municipio:43015,official,,Arbolí,ine
@@ -18394,6 +18604,7 @@ es:municipio:43026,display,,Benissanet,derivado
 es:municipio:43026,lang,es,Benisanet,wikidata
 es:municipio:43027,official,,"Bisbal de Montsant, La",ine
 es:municipio:43027,display,,La Bisbal de Montsant,derivado
+es:municipio:43027,alias:former_official,,La Bisbal de Falset,ine
 es:municipio:43028,official,,"Bisbal del Penedès, La",ine
 es:municipio:43028,display,,La Bisbal del Penedès,derivado
 es:municipio:43028,lang,es,La Bisbal del Panadés,wikidata
@@ -18573,6 +18784,7 @@ es:municipio:43100,display,,Els Pallaresos,derivado
 es:municipio:43101,official,,Passanant i Belltall,ine
 es:municipio:43101,display,,Passanant i Belltall,derivado
 es:municipio:43101,lang,es,Pasanant,wikidata
+es:municipio:43101,alias:former_official,,Passanant,ine
 es:municipio:43102,official,,Paüls,ine
 es:municipio:43102,display,,Paüls,derivado
 es:municipio:43103,official,,Perafort,ine
@@ -18650,6 +18862,7 @@ es:municipio:43130,display,,Rocafort de Queralt,derivado
 es:municipio:43131,official,,Roda de Berà,ine
 es:municipio:43131,display,,Roda de Berà,derivado
 es:municipio:43131,lang,es,Roda de Bará,wikidata
+es:municipio:43131,alias:former_official,,Roda de Barà,ine
 es:municipio:43132,official,,Rodonyà,ine
 es:municipio:43132,display,,Rodonyà,derivado
 es:municipio:43132,lang,es,Rodoñá,wikidata
@@ -18664,6 +18877,7 @@ es:municipio:43135,display,,Salomó,derivado
 es:municipio:43136,official,,"Ràpita, La",ine
 es:municipio:43136,display,,La Ràpita,derivado
 es:municipio:43136,lang,es,San Carlos de la Rápita,wikidata
+es:municipio:43136,alias:former_official,,Sant Carles de la Ràpita,ine
 es:municipio:43137,official,,Sant Jaume dels Domenys,ine
 es:municipio:43137,display,,Sant Jaume dels Domenys,derivado
 es:municipio:43137,lang,es,San Jaime dels Domenys,wikidata
@@ -18763,6 +18977,7 @@ es:municipio:43175,lang,es,Villalba de los Arcos,wikidata
 es:municipio:43176,official,,Vimbodí i Poblet,ine
 es:municipio:43176,display,,Vimbodí i Poblet,derivado
 es:municipio:43176,lang,es,Vimbodí y Poblet,wikidata
+es:municipio:43176,alias:former_official,,Vimbodí,ine
 es:municipio:43177,official,,Vinebre,ine
 es:municipio:43177,display,,Vinebre,derivado
 es:municipio:43178,official,,Vinyols i els Arcs,ine
@@ -18770,6 +18985,7 @@ es:municipio:43178,display,,Vinyols i els Arcs,derivado
 es:municipio:43178,lang,es,Viñols y Archs,wikidata
 es:municipio:43901,official,,Deltebre,ine
 es:municipio:43901,display,,Deltebre,derivado
+es:municipio:43901,lang,es,Deltebro,wikidata
 es:municipio:43902,official,,Sant Jaume d'Enveja,ine
 es:municipio:43902,display,,Sant Jaume d'Enveja,derivado
 es:municipio:43902,lang,es,San Jaime de Enveija,wikidata
@@ -19669,6 +19885,7 @@ es:municipio:45079,display,,La Iglesuela del Tiétar,derivado
 es:municipio:45079,lang,an,La Iglesuela,wikidata
 es:municipio:45079,lang,eu,La Iglesuela,wikidata
 es:municipio:45079,lang,oc,La Iglesuela,wikidata
+es:municipio:45079,alias:former_official,,La Iglesuela,ine
 es:municipio:45080,official,,Illán de Vacas,ine
 es:municipio:45080,display,,Illán de Vacas,derivado
 es:municipio:45081,official,,Illescas,ine
@@ -19741,7 +19958,6 @@ es:municipio:45114,official,,Navamorcuende,ine
 es:municipio:45114,display,,Navamorcuende,derivado
 es:municipio:45115,official,,Noblejas,ine
 es:municipio:45115,display,,Noblejas,derivado
-es:municipio:45115,lang,en,"San Fernando de Henares , Madrid",wikidata
 es:municipio:45116,official,,Noez,ine
 es:municipio:45116,display,,Noez,derivado
 es:municipio:45117,official,,Nombela,ine
@@ -19804,6 +20020,7 @@ es:municipio:45145,official,,Recas,ine
 es:municipio:45145,display,,Recas,derivado
 es:municipio:45146,official,,Retamoso de la Jara,ine
 es:municipio:45146,display,,Retamoso de la Jara,derivado
+es:municipio:45146,alias:former_official,,Retamoso,ine
 es:municipio:45147,official,,Rielves,ine
 es:municipio:45147,display,,Rielves,derivado
 es:municipio:45148,official,,Robledo del Mazo,ine
@@ -19958,6 +20175,7 @@ es:municipio:46013,official,,Alboraia/Alboraya,ine
 es:municipio:46013,display,,Alboraia/Alboraya,derivado
 es:municipio:46013,parts,ca,Alboraia,fuentes
 es:municipio:46013,parts,es,Alboraya,fuentes
+es:municipio:46013,alias:former_official,,Alboraya,ine
 es:municipio:46014,official,,Albuixech,ine
 es:municipio:46014,display,,Albuixech,derivado
 es:municipio:46014,lang,an,Albuixec,wikidata
@@ -19968,6 +20186,7 @@ es:municipio:46014,lang,gl,Albuixec,wikidata
 es:municipio:46015,official,,Alcàsser,ine
 es:municipio:46015,display,,Alcàsser,derivado
 es:municipio:46015,lang,es,Alcácer,wikidata
+es:municipio:46015,alias:former_official,,Alcácer,ine
 es:municipio:46016,official,,Alcàntera de Xúquer,ine
 es:municipio:46016,display,,Alcàntera de Xúquer,derivado
 es:municipio:46016,lang,es,Alcántara de Júcar,wikidata
@@ -19997,20 +20216,24 @@ es:municipio:46023,lang,ast,Alfahuir,wikidata
 es:municipio:46023,lang,es,Alfahuir,wikidata
 es:municipio:46024,official,,Alfara de la Baronia,ine
 es:municipio:46024,display,,Alfara de la Baronia,derivado
+es:municipio:46024,alias:former_official,,Alfara de Algimia,ine
 es:municipio:46025,official,,Alfara del Patriarca,ine
 es:municipio:46025,display,,Alfara del Patriarca,derivado
 es:municipio:46026,official,,Alfarb,ine
 es:municipio:46026,display,,Alfarb,derivado
+es:municipio:46026,alias:former_official,,Alfarp,ine
 es:municipio:46027,official,,Alfarrasí,ine
 es:municipio:46027,display,,Alfarrasí,derivado
 es:municipio:46028,official,,Algar de Palància,ine
 es:municipio:46028,display,,Algar de Palància,derivado
+es:municipio:46028,alias:former_official,,Algar de Palancia,ine
 es:municipio:46029,official,,Algemesí,ine
 es:municipio:46029,display,,Algemesí,derivado
 es:municipio:46030,official,,Algímia d'Alfara,ine
 es:municipio:46030,display,,Algímia d'Alfara,derivado
 es:municipio:46030,lang,es,Algimia de Alfara,wikidata
 es:municipio:46030,lang,oc,Algimia de Alfara,wikidata
+es:municipio:46030,alias:former_official,,Algimia de Alfara,ine
 es:municipio:46031,official,,Alginet,ine
 es:municipio:46031,display,,Alginet,derivado
 es:municipio:46032,official,,Almàssera,ine
@@ -20032,6 +20255,7 @@ es:municipio:46037,official,,"Alqueria de la Comtessa, l'",ine
 es:municipio:46037,display,,l'Alqueria de la Comtessa,derivado
 es:municipio:46037,lang,es,Alquería de la Condesa,wikidata
 es:municipio:46037,lang,oc,Alqueria de la Comtessa,wikidata
+es:municipio:46037,alias:former_official,,Alquería de la Condesa/l'Alqueria de la Comtessa,ine
 es:municipio:46038,official,,Andilla,ine
 es:municipio:46038,display,,Andilla,derivado
 es:municipio:46039,official,,Anna,ine
@@ -20041,6 +20265,7 @@ es:municipio:46040,display,,Antella,derivado
 es:municipio:46041,official,,Aras de los Olmos,ine
 es:municipio:46041,display,,Aras de los Olmos,derivado
 es:municipio:46041,lang,ca,Ares dels Oms,wikidata
+es:municipio:46041,alias:former_official,,Aras de Alpuente,ine
 es:municipio:46042,official,,Aielo de Malferit,ine
 es:municipio:46042,display,,Aielo de Malferit,derivado
 es:municipio:46042,lang,es,Ayelo de Malferit,wikidata
@@ -20048,6 +20273,7 @@ es:municipio:46043,official,,Aielo de Rugat,ine
 es:municipio:46043,display,,Aielo de Rugat,derivado
 es:municipio:46043,lang,ast,Ayelo de Rugat,wikidata
 es:municipio:46043,lang,es,Ayelo de Rugat,wikidata
+es:municipio:46043,alias:former_official,,Ayelo de Rugat,ine
 es:municipio:46044,official,,Ayora,ine
 es:municipio:46044,display,,Ayora,derivado
 es:municipio:46044,lang,ca,Aiora,wikidata
@@ -20100,6 +20326,7 @@ es:municipio:46061,official,,Beniflá,ine
 es:municipio:46061,display,,Beniflá,derivado
 es:municipio:46062,official,,Benigànim,ine
 es:municipio:46062,display,,Benigànim,derivado
+es:municipio:46062,alias:former_official,,Benigánim,ine
 es:municipio:46063,official,,Benimodo,ine
 es:municipio:46063,display,,Benimodo,derivado
 es:municipio:46064,official,,Benimuslem,ine
@@ -20112,15 +20339,18 @@ es:municipio:46067,official,,Benissanó,ine
 es:municipio:46067,display,,Benissanó,derivado
 es:municipio:46067,lang,es,Benisanó,wikidata
 es:municipio:46067,lang,oc,Benisanó,wikidata
+es:municipio:46067,alias:former_official,,Benisanó,ine
 es:municipio:46068,official,,Benissoda,ine
 es:municipio:46068,display,,Benissoda,derivado
 es:municipio:46068,lang,ast,Benisoda,wikidata
 es:municipio:46068,lang,es,Benisoda,wikidata
+es:municipio:46068,alias:former_official,,Benisoda,ine
 es:municipio:46069,official,,Benissuera,ine
 es:municipio:46069,display,,Benissuera,derivado
 es:municipio:46069,lang,ast,Benisuera,wikidata
 es:municipio:46069,lang,es,Benisuera,wikidata
 es:municipio:46069,lang,oc,Benisuera,wikidata
+es:municipio:46069,alias:former_official,,Benisuera,ine
 es:municipio:46070,official,,Bétera,ine
 es:municipio:46070,display,,Bétera,derivado
 es:municipio:46071,official,,Bicorp,ine
@@ -20164,6 +20394,7 @@ es:municipio:46083,display,,Carcaixent,derivado
 es:municipio:46083,lang,es,Carcagente,wikidata
 es:municipio:46084,official,,Càrcer,ine
 es:municipio:46084,display,,Càrcer,derivado
+es:municipio:46084,alias:former_official,,Cárcer,ine
 es:municipio:46085,official,,Carlet,ine
 es:municipio:46085,display,,Carlet,derivado
 es:municipio:46086,official,,Carrícola,ine
@@ -20272,6 +20503,7 @@ es:municipio:46119,display,,l'Énova,derivado
 es:municipio:46119,lang,ast,Énova,wikidata
 es:municipio:46119,lang,es,Énova,wikidata
 es:municipio:46119,lang,oc,Ènova,wikidata
+es:municipio:46119,alias:former_official,,l'Ènova,ine
 es:municipio:46120,official,,Estivella,ine
 es:municipio:46120,display,,Estivella,derivado
 es:municipio:46121,official,,Estubeny,ine
@@ -20294,6 +20526,7 @@ es:municipio:46126,lang,es,Foyos,wikidata
 es:municipio:46127,official,,"Font d'en Carròs, la",ine
 es:municipio:46127,display,,la Font d'en Carròs,derivado
 es:municipio:46127,lang,es,Fuente Encarroz,wikidata
+es:municipio:46127,alias:former_official,,la Font d'En Carròs,ine
 es:municipio:46128,official,,"Font de la Figuera, la",ine
 es:municipio:46128,display,,la Font de la Figuera,derivado
 es:municipio:46128,lang,es,Fuente la Higuera,wikidata
@@ -20311,6 +20544,7 @@ es:municipio:46132,lang,en,Genovés,wikidata
 es:municipio:46132,lang,es,Genovés,wikidata
 es:municipio:46132,lang,gl,Genovés,wikidata
 es:municipio:46132,lang,oc,Genovés,wikidata
+es:municipio:46132,alias:former_official,,Genovés,ine
 es:municipio:46133,official,,Gestalgar,ine
 es:municipio:46133,display,,Gestalgar,derivado
 es:municipio:46133,lang,an,Chestalgar,wikidata
@@ -20329,11 +20563,13 @@ es:municipio:46137,lang,oc,Granja de la Costera,wikidata
 es:municipio:46138,official,,Guadasséquies,ine
 es:municipio:46138,display,,Guadasséquies,derivado
 es:municipio:46138,lang,es,Guadasequies,wikidata
+es:municipio:46138,alias:former_official,,Guadasequies,ine
 es:municipio:46139,official,,Guadassuar,ine
 es:municipio:46139,display,,Guadassuar,derivado
 es:municipio:46139,lang,es,Guadasuar,wikidata
 es:municipio:46140,official,,Guardamar de la Safor,ine
 es:municipio:46140,display,,Guardamar de la Safor,derivado
+es:municipio:46140,alias:former_official,,Guardamar,ine
 es:municipio:46141,official,,Higueruelas,ine
 es:municipio:46141,display,,Higueruelas,derivado
 es:municipio:46141,lang,an,Figueruelas,wikidata
@@ -20372,10 +20608,12 @@ es:municipio:46150,lang,es,Luchente,wikidata
 es:municipio:46151,official,,Llocnou d'En Fenollet,ine
 es:municipio:46151,display,,Llocnou d'En Fenollet,derivado
 es:municipio:46151,lang,es,Lugar Nuevo de Fellonet,wikidata
+es:municipio:46151,alias:former_official,,Lugar Nuevo de Fenollet,ine
 es:municipio:46152,official,,Llocnou de la Corona,ine
 es:municipio:46152,display,,Llocnou de la Corona,derivado
 es:municipio:46152,lang,an,Lugar Nuevo de la Corona,wikidata
 es:municipio:46152,lang,es,Lugar Nuevo de la Corona,wikidata
+es:municipio:46152,alias:former_official,,Lugar Nuevo de la Corona,ine
 es:municipio:46153,official,,Llocnou de Sant Jeroni,ine
 es:municipio:46153,display,,Llocnou de Sant Jeroni,derivado
 es:municipio:46153,lang,ast,Llugar Nuevu de San Jerónimo,wikidata
@@ -20391,6 +20629,7 @@ es:municipio:46157,official,,"Llosa de Ranes, la",ine
 es:municipio:46157,display,,la Llosa de Ranes,derivado
 es:municipio:46157,lang,es,Llosa de Ranes,wikidata
 es:municipio:46157,lang,oc,Llosa de Ranes,wikidata
+es:municipio:46157,alias:former_official,,Llosa de Ranes,ine
 es:municipio:46158,official,,Macastre,ine
 es:municipio:46158,display,,Macastre,derivado
 es:municipio:46159,official,,Manises,ine
@@ -20403,6 +20642,7 @@ es:municipio:46162,official,,Massalavés,ine
 es:municipio:46162,display,,Massalavés,derivado
 es:municipio:46162,lang,ast,Masalavés,wikidata
 es:municipio:46162,lang,es,Masalavés,wikidata
+es:municipio:46162,alias:former_official,,Masalavés,ine
 es:municipio:46163,official,,Massalfassar,ine
 es:municipio:46163,display,,Massalfassar,derivado
 es:municipio:46163,lang,ast,Masalfasar,wikidata
@@ -20428,14 +20668,17 @@ es:municipio:46170,official,,Moixent/Mogente,ine
 es:municipio:46170,display,,Moixent/Mogente,derivado
 es:municipio:46170,parts,ca,Moixent,fuentes
 es:municipio:46170,parts,es,Mogente,fuentes
+es:municipio:46170,alias:former_official,,Mogente/Moixent,ine
 es:municipio:46171,official,,Montcada/Moncada,ine
 es:municipio:46171,display,,Montcada/Moncada,derivado
 es:municipio:46171,parts,ca,Montcada,fuentes
 es:municipio:46171,parts,es,Moncada,fuentes
+es:municipio:46171,alias:former_official,,Moncada,ine
 es:municipio:46172,official,,Montserrat,ine
 es:municipio:46172,display,,Montserrat,derivado
 es:municipio:46172,lang,an,Montserrat d'Alcalà,wikidata
 es:municipio:46172,lang,es,Monserrat,wikidata
+es:municipio:46172,alias:former_official,,Monserrat,ine
 es:municipio:46173,official,,Montaverner,ine
 es:municipio:46173,display,,Montaverner,derivado
 es:municipio:46173,lang,es,Montaberner,wikidata
@@ -20445,17 +20688,20 @@ es:municipio:46175,official,,Montitxelvo/Montichelvo,ine
 es:municipio:46175,display,,Montitxelvo/Montichelvo,derivado
 es:municipio:46175,parts,ca,Montitxelvo,fuentes
 es:municipio:46175,parts,es,Montichelvo,fuentes
+es:municipio:46175,alias:former_official,,Montichelvo,ine
 es:municipio:46176,official,,Montroi/Montroy,ine
 es:municipio:46176,display,,Montroi/Montroy,derivado
 es:municipio:46176,parts,ca,Montroi,fuentes
 es:municipio:46176,parts,es,Montroy,fuentes
 es:municipio:46176,lang,an,Mont-royo,wikidata
+es:municipio:46176,alias:former_official,,Montroy,ine
 es:municipio:46177,official,,Museros,ine
 es:municipio:46177,display,,Museros,derivado
 es:municipio:46178,official,,Nàquera/Náquera,ine
 es:municipio:46178,display,,Nàquera/Náquera,derivado
 es:municipio:46178,parts,ca,Nàquera,fuentes
 es:municipio:46178,parts,es,Náquera,fuentes
+es:municipio:46178,alias:former_official,,Náquera,ine
 es:municipio:46179,official,,Navarrés,ine
 es:municipio:46179,display,,Navarrés,derivado
 es:municipio:46180,official,,Novetlè,ine
@@ -20464,6 +20710,8 @@ es:municipio:46180,lang,ast,Novelé,wikidata
 es:municipio:46180,lang,en,Novelé,wikidata
 es:municipio:46180,lang,es,Novelé,wikidata
 es:municipio:46180,lang,oc,Novelé,wikidata
+es:municipio:46180,alias:former_official,,Novetlè/Novelé,ine
+es:municipio:46180,alias:former_official,,Novelé/Novetlè,ine
 es:municipio:46181,official,,Oliva,ine
 es:municipio:46181,display,,Oliva,derivado
 es:municipio:46182,official,,Olocau,ine
@@ -20488,6 +20736,7 @@ es:municipio:46188,display,,Palmera,derivado
 es:municipio:46189,official,,"Palomar, el",ine
 es:municipio:46189,display,,el Palomar,derivado
 es:municipio:46189,lang,es,Palomar,wikidata
+es:municipio:46189,alias:former_official,,Palomar,ine
 es:municipio:46190,official,,Paterna,ine
 es:municipio:46190,display,,Paterna,derivado
 es:municipio:46191,official,,Pedralba,ine
@@ -20510,6 +20759,7 @@ es:municipio:46197,display,,Polinyà de Xúquer,derivado
 es:municipio:46197,lang,es,Poliñá de Júcar,wikidata
 es:municipio:46198,official,,Potries,ine
 es:municipio:46198,display,,Potries,derivado
+es:municipio:46198,alias:former_official,,Potríes,ine
 es:municipio:46199,official,,"Pobla de Farnals, la",ine
 es:municipio:46199,display,,la Pobla de Farnals,derivado
 es:municipio:46199,lang,ast,Puebla de Farnals,wikidata
@@ -20537,6 +20787,7 @@ es:municipio:46204,display,,el Puig de Santa Maria,derivado
 es:municipio:46204,lang,an,Pueyo de Cebolla,wikidata
 es:municipio:46204,lang,eu,El Puig,wikidata
 es:municipio:46204,lang,oc,El Puig,wikidata
+es:municipio:46204,alias:former_official,,Puig,ine
 es:municipio:46205,official,,Puçol,ine
 es:municipio:46205,display,,Puçol,derivado
 es:municipio:46205,lang,an,Pozuel,wikidata
@@ -20546,6 +20797,7 @@ es:municipio:46206,display,,Quesa,derivado
 es:municipio:46207,official,,Rafelbunyol,ine
 es:municipio:46207,display,,Rafelbunyol,derivado
 es:municipio:46207,lang,es,Rafelbuñol,wikidata
+es:municipio:46207,alias:former_official,,Rafelbuñol/Rafelbunyol,ine
 es:municipio:46208,official,,Rafelcofer,ine
 es:municipio:46208,display,,Rafelcofer,derivado
 es:municipio:46209,official,,Rafelguaraf,ine
@@ -20561,9 +20813,11 @@ es:municipio:46211,display,,el Real de Gandia,derivado
 es:municipio:46211,lang,an,Real de Gandia,wikidata
 es:municipio:46211,lang,es,Real de Gandía,wikidata
 es:municipio:46211,lang,oc,Real de Gandía,wikidata
+es:municipio:46211,alias:former_official,,Real de Gandía,ine
 es:municipio:46212,official,,Real,ine
 es:municipio:46212,display,,Real,derivado
 es:municipio:46212,lang,an,Real de Montroi,wikidata
+es:municipio:46212,alias:former_official,,Real de Montroi,ine
 es:municipio:46213,official,,Requena,ine
 es:municipio:46213,display,,Requena,derivado
 es:municipio:46214,official,,Riba-roja de Túria,ine
@@ -20577,8 +20831,10 @@ es:municipio:46216,display,,Rocafort,derivado
 es:municipio:46217,official,,Rotglà i Corberà,ine
 es:municipio:46217,display,,Rotglà i Corberà,derivado
 es:municipio:46217,lang,es,Rotglá y Corbera,wikidata
+es:municipio:46217,alias:former_official,,Rotglà y Corberà,ine
 es:municipio:46218,official,,Ròtova,ine
 es:municipio:46218,display,,Ròtova,derivado
+es:municipio:46218,alias:former_official,,Rótova,ine
 es:municipio:46219,official,,Rugat,ine
 es:municipio:46219,display,,Rugat,derivado
 es:municipio:46220,official,,Sagunt/Sagunto,ine
@@ -20587,12 +20843,15 @@ es:municipio:46220,parts,ca,Sagunt,fuentes
 es:municipio:46220,parts,es,Sagunto,fuentes
 es:municipio:46220,lang,an,Murviedro,wikidata
 es:municipio:46220,lang,ast,Saguntu,wikidata
+es:municipio:46220,alias:former_official,,Sagunto/Sagunt,ine
 es:municipio:46221,official,,Salem,ine
 es:municipio:46221,display,,Salem,derivado
 es:municipio:46222,official,,Sant Joanet,ine
 es:municipio:46222,display,,Sant Joanet,derivado
 es:municipio:46222,lang,an,Sant Joan de l'Ènova,wikidata
 es:municipio:46222,lang,es,San Juan de Énova,wikidata
+es:municipio:46222,alias:former_official,,Sant Joan de l'Ènova,ine
+es:municipio:46222,alias:former_official,,San Juan de Énova,ine
 es:municipio:46223,official,,Sedaví,ine
 es:municipio:46223,display,,Sedaví,derivado
 es:municipio:46224,official,,Segart,ine
@@ -20672,6 +20931,7 @@ es:municipio:46249,display,,Utiel,derivado
 es:municipio:46250,official,,València,ine
 es:municipio:46250,display,,València,derivado
 es:municipio:46250,lang,eu,Valentzia,wikidata
+es:municipio:46250,alias:former_official,,Valencia,ine
 es:municipio:46251,official,,Vallada,ine
 es:municipio:46251,display,,Vallada,derivado
 es:municipio:46252,official,,Vallanca,ine
@@ -20684,6 +20944,7 @@ es:municipio:46255,official,,Vilallonga/Villalonga,ine
 es:municipio:46255,display,,Vilallonga/Villalonga,derivado
 es:municipio:46255,parts,ca,Vilallonga,fuentes
 es:municipio:46255,parts,es,Villalonga,fuentes
+es:municipio:46255,alias:former_official,,Villalonga,ine
 es:municipio:46256,official,,Vilamarxant,ine
 es:municipio:46256,display,,Vilamarxant,derivado
 es:municipio:46256,lang,an,Villamarchent,wikidata
@@ -20694,6 +20955,8 @@ es:municipio:46257,lang,an,Castellón d'Exativa,wikidata
 es:municipio:46257,lang,es,Castellón,wikidata
 es:municipio:46257,lang,eu,Castelló de la Ribera,wikidata
 es:municipio:46257,lang,oc,Castelló de la Ribera,wikidata
+es:municipio:46257,alias:former_official,,Villanueva de Castellón,ine
+es:municipio:46257,alias:former_official,,Castelló de la Ribera,ine
 es:municipio:46258,official,,Villar del Arzobispo,ine
 es:municipio:46258,display,,Villar del Arzobispo,derivado
 es:municipio:46258,lang,an,Lo Villar,wikidata
@@ -21205,6 +21468,7 @@ es:municipio:48002,lang,es,Abanto y Ciérvana,wikidata
 es:municipio:48002,lang,eu,Abanto,wikidata
 es:municipio:48002,lang,gl,Abanto y Ciérbana-Abanto Zierbena,wikidata
 es:municipio:48002,lang,oc,Abanto-Zierbena,wikidata
+es:municipio:48002,alias:former_official,,Abanto y Ciérvana/Abanto Zierbena,ine
 es:municipio:48003,official,,Amorebieta-Etxano,ine
 es:municipio:48003,display,,Amorebieta-Etxano,derivado
 es:municipio:48003,lang,an,Zornotza,wikidata
@@ -21226,6 +21490,7 @@ es:municipio:48008,official,,Artzentales,ine
 es:municipio:48008,display,,Artzentales,derivado
 es:municipio:48008,lang,es,Arcentales,wikidata
 es:municipio:48008,lang,oc,Arcentales,wikidata
+es:municipio:48008,alias:former_official,,Arcentales,ine
 es:municipio:48009,official,,Arrankudiaga-Zollo,ine
 es:municipio:48009,display,,Arrankudiaga-Zollo,derivado
 es:municipio:48009,lang,an,Arrankudiaga,wikidata
@@ -21236,6 +21501,7 @@ es:municipio:48009,lang,es,Arrancudiaga,wikidata
 es:municipio:48009,lang,eu,Arrankudiaga,wikidata
 es:municipio:48009,lang,gl,Arrankudiaga,wikidata
 es:municipio:48009,lang,oc,Arrankudiaga,wikidata
+es:municipio:48009,alias:former_official,,Arrankudiaga,ine
 es:municipio:48010,official,,Arrieta,ine
 es:municipio:48010,display,,Arrieta,derivado
 es:municipio:48011,official,,Arrigorriaga,ine
@@ -21277,6 +21543,7 @@ es:municipio:48022,lang,ca,Carranza,wikidata
 es:municipio:48022,lang,eu,Karrantza,wikidata
 es:municipio:48022,lang,gl,Karrantza,wikidata
 es:municipio:48022,lang,oc,Carranza,wikidata
+es:municipio:48022,alias:former_official,,Carranza,ine
 es:municipio:48023,official,,Artea,ine
 es:municipio:48023,display,,Artea,derivado
 es:municipio:48023,lang,an,Arteaga,wikidata
@@ -21298,6 +21565,8 @@ es:municipio:48028,display,,Ea,derivado
 es:municipio:48029,official,,Etxebarri,ine
 es:municipio:48029,display,,Etxebarri,derivado
 es:municipio:48029,lang,es,Echévarri,wikidata
+es:municipio:48029,alias:former_official,,"Etxebarri, Anteiglesia de San Esteban-Etxebarri Doneztebeko Elizatea",ine
+es:municipio:48029,alias:former_official,,"Etxebarri, Anteiglesia de San Esteban/Etxebarri Doneztebeko Elizatea",ine
 es:municipio:48030,official,,Etxebarria,ine
 es:municipio:48030,display,,Etxebarria,derivado
 es:municipio:48030,lang,es,Echevarría,wikidata
@@ -21324,6 +21593,7 @@ es:municipio:48038,lang,es,Gámiz-Fica,wikidata
 es:municipio:48039,official,,Garai,ine
 es:municipio:48039,display,,Garai,derivado
 es:municipio:48039,lang,es,Garay,wikidata
+es:municipio:48039,alias:former_official,,Garay,ine
 es:municipio:48040,official,,Gatika,ine
 es:municipio:48040,display,,Gatika,derivado
 es:municipio:48040,lang,es,Gatica,wikidata
@@ -21335,6 +21605,7 @@ es:municipio:48042,display,,Gordexola,derivado
 es:municipio:48042,lang,es,Gordejuela,wikidata
 es:municipio:48043,official,,Gorliz,ine
 es:municipio:48043,display,,Gorliz,derivado
+es:municipio:48043,alias:former_official,,Górliz,ine
 es:municipio:48044,official,,Getxo,ine
 es:municipio:48044,display,,Getxo,derivado
 es:municipio:48044,lang,es,Guecho,wikidata
@@ -21349,6 +21620,7 @@ es:municipio:48046,lang,oc,Guernica,wikidata
 es:municipio:48047,official,,Gizaburuaga,ine
 es:municipio:48047,display,,Gizaburuaga,derivado
 es:municipio:48047,lang,es,Guizaburuaga,wikidata
+es:municipio:48047,alias:former_official,,Guizaburuaga,ine
 es:municipio:48048,official,,Ibarrangelu,ine
 es:municipio:48048,display,,Ibarrangelu,derivado
 es:municipio:48048,lang,es,Ibarranguelua,wikidata
@@ -21432,6 +21704,8 @@ es:municipio:48074,parts,eu,Urduña,fuentes
 es:municipio:48074,parts,es,Orduña,fuentes
 es:municipio:48074,lang,en,Orduña-Urduña,wikidata
 es:municipio:48074,lang,gl,Orduña-Urduña,wikidata
+es:municipio:48074,alias:former_official,,Urduña-Orduña,ine
+es:municipio:48074,alias:former_official,,Orduña,ine
 es:municipio:48075,official,,Orozko,ine
 es:municipio:48075,display,,Orozko,derivado
 es:municipio:48075,lang,es,Orozco,wikidata
@@ -21467,6 +21741,7 @@ es:municipio:48085,display,,Sopela,derivado
 es:municipio:48085,lang,ast,Sopelana,wikidata
 es:municipio:48085,lang,es,Sopelana,wikidata
 es:municipio:48085,lang,gl,Sopelana,wikidata
+es:municipio:48085,alias:former_official,,Sopelana,ine
 es:municipio:48086,official,,Sopuerta,ine
 es:municipio:48086,display,,Sopuerta,derivado
 es:municipio:48087,official,,Trucios-Turtzioz,ine
@@ -21652,6 +21927,7 @@ es:municipio:49053,official,,Coreses,ine
 es:municipio:49053,display,,Coreses,derivado
 es:municipio:49054,official,,Corrales del Vino,ine
 es:municipio:49054,display,,Corrales del Vino,derivado
+es:municipio:49054,alias:former_official,,Corrales,ine
 es:municipio:49055,official,,Cotanes del Monte,ine
 es:municipio:49055,display,,Cotanes del Monte,derivado
 es:municipio:49056,official,,Cubillos,ine
@@ -21854,6 +22130,7 @@ es:municipio:49156,official,,Pinilla de Toro,ine
 es:municipio:49156,display,,Pinilla de Toro,derivado
 es:municipio:49157,official,,Pino del Oro,ine
 es:municipio:49157,display,,Pino del Oro,derivado
+es:municipio:49157,alias:former_official,,Pino,ine
 es:municipio:49158,official,,"Piñero, El",ine
 es:municipio:49158,display,,El Piñero,derivado
 es:municipio:49159,official,,Pobladura del Valle,ine
@@ -22415,6 +22692,7 @@ es:municipio:50130,lang,es,Jarque,wikidata
 es:municipio:50130,lang,eu,Jarque,wikidata
 es:municipio:50130,lang,gl,Jarque,wikidata
 es:municipio:50130,lang,oc,Jarque,wikidata
+es:municipio:50130,alias:former_official,,Jarque,ine
 es:municipio:50131,official,,Jaulín,ine
 es:municipio:50131,display,,Jaulín,derivado
 es:municipio:50131,lang,an,Exaulín,wikidata
