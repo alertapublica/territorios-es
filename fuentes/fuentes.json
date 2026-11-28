@@ -42,7 +42,7 @@
     "attribution": "Elaboración propia con datos extraídos del sitio web del INE: www.ine.es"
   },
   "mjusticia_censo_judicial": {
-    "url": "https://www.mjusticia.gob.es/es/JusticiaEspana/OrganizacionJusticia/Documents/Censo%20Judicial.xlsx",
+    "url": "https://www.mjusticia.gob.es/documents/d/asset-library-280377/08022024_censo-judicial",
     "page": "https://www.mjusticia.gob.es/es/servicio-justicia/organizacion-justicia/servicio-jueces/zona-descargas",
     "catalogue": "https://datos.gob.es/es/catalogo/e05228601-censo-judicial",
     "conditions": "https://datos.gob.es/avisolegal",
