@@ -274,7 +274,8 @@ changes registered since then: the new name becomes the official one and the pre
 as an alias (`former_official`, with the date of the resolution in `until`). Additions and
 removals of the year go to the report and come in with the next dictionary. The other names that
 stopped being official come from the pages of changes of each year (since that of 2001, which has the
-changes of 2000), as aliases of the same kind; if the INE gives no date, `until` has only the year.
+changes of 2000), as aliases of the same kind; if the INE does not give the date of the resolution, `until` has only the year (the pages
+before that of 2018 do not give it; those of 2015 to 2017 give the date of the annotation in the Registro).
 Earlier ones that are needed are added by hand in `fuentes/alias.csv`, with their source («Vich»,
 «Sanjenjo»: INE, alterations of the municipalities in the censuses). Afterwards:
 

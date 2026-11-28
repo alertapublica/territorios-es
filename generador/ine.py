@@ -154,9 +154,12 @@ def _article_after_comma(name: str) -> str:
 def parse_former_names(content: bytes, year: int) -> list[dict]:
     """Names that stopped being official during a year, from the page of its changes (the page of 2026 has
     those of 2025): [{code, name, until}]. until is the date of the resolution, or only the year in the pages
-    and rows without it. Every year has changes: a page without any is not the page expected."""
+    and rows without it: only those since 2018 say «Fecha resolución REL» (2015-2017, the date of the annotation
+    in the REL; 2012-2014, «Fecha»). Every year has changes: a page without any is not the page expected."""
     _, changes = parse_changes(content)
-    result = [{"code": c["code"], "name": _article_after_comma(c["previous"]), "until": c["date"] or str(year)}
+    resolution = re.search(r"fecha\s+(?:de\s+)?resoluci[oó]n", html.unescape(_html_text(content)), flags=re.I)
+    result = [{"code": c["code"], "name": _article_after_comma(c["previous"]),
+               "until": c["date"] if resolution and c["date"] else str(year)}
               for c in changes if c["kind"] in ("renamed", "corrected")]
     if not result:
         raise ValueError(f"INE: no name changes in {year}")

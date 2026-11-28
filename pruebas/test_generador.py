@@ -229,10 +229,17 @@ class Readers(unittest.TestCase):
                        ["Cáceres", "Acehúche", "10", "0041", "Acehuche"])
         self.assertEqual([(r["code"], r["name"], r["until"]) for r in ine.parse_former_names(content, 2006)], [
             ("07032", "Mahón", "2006"), ("12032", "Burriana", "2006"), ("24206", "Villadecanes", "2006"),
-            ("31002", "Abárzuza", "2011-03-15"), ("31901", "Barañain", "2016-03-01"),
+            ("31002", "Abárzuza", "2006"), ("31901", "Barañain", "2006"),
             ("03077", "Fondó de les Neus, el", "2006"),
             ("46037", "Alquería de la Condesa/Alqueria de la Comtessa, l'", "2006"),
-            ("31088", "Noáin (Valle de Elorz)/Noain (Elortzibar)", "2025-02-11"), ("10004", "Acehuche", "2006")])
+            ("31088", "Noáin (Valle de Elorz)/Noain (Elortzibar)", "2006"), ("10004", "Acehuche", "2006")])
+        # Only the pages since 2018 give the date of the resolution; before, of the annotation or unnamed.
+        resolution = page(["Cambio de denominación de los municipios"],
+                          ["Provincia", "Denominación nueva", "Código", "Denominación anterior", "Fecha resoluci&oacute;n REL"],
+                          ["Navarra", "Noáin", "31 088 2", "Noáin (Valle de Elorz)/Noain (Elortzibar)", "11/02/2025"],
+                          ["Navarra", "Burgui/Burgi", "31", "059", "4", "Burgui"])
+        self.assertEqual([(r["code"], r["until"]) for r in ine.parse_former_names(resolution, 2025)],
+                         [("31088", "2025-02-11"), ("31059", "2025")])
         self.assertRaises(ValueError, ine.parse_former_names, page(["Cambio de denominación"]), 2006)
 
     def test_ine_former_names_source(self):
@@ -746,7 +753,7 @@ class Build(unittest.TestCase):
         self.assertEqual(by_id["es:municipio:07026"]["aliases"], [former("Ibiza", "2006")])
         self.assertEqual(by_id["es:municipio:03139"]["aliases"], [former("Villajoyosa/la Vila Joiosa", "2022-05-04")])
         # The name it has now is left out, and a repeated one keeps its last date.
-        self.assertEqual(by_id["es:municipio:07040"]["aliases"], [former("Palma de Mallorca", "2012-01-10")])
+        self.assertEqual(by_id["es:municipio:07040"]["aliases"], [former("Palma de Mallorca", "2012")])
         # A hand alias may say its source.
         self.assertEqual(by_id["es:municipio:08298"]["aliases"],
                          [{"name": "Vich", "lang": "es", "kind": "former_official", "source": "ine"}])

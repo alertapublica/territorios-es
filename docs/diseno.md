@@ -267,7 +267,8 @@ nombre anotados desde entonces: el nombre nuevo pasa a ser el oficial y el anter
 alias (`former_official`, con la fecha de la resolución en `until`). Las altas y bajas del año van
 al informe y entran con el diccionario siguiente. De las páginas de cambios de cada año (desde la de
 2001, que trae los de 2000) salen los demás nombres que dejaron de ser oficiales, como alias del
-mismo tipo; si el INE no da la fecha, `until` lleva solo el año. Los anteriores a 2000 que hagan falta
+mismo tipo; si el INE no da la fecha de la resolución, `until` lleva solo el año (no la dan las
+páginas anteriores a la de 2018; las de 2015 a 2017 traen la de anotación en el Registro). Los anteriores a 2000 que hagan falta
 se añaden a mano en `fuentes/alias.csv`, con su fuente («Vich», «Sanjenjo»: alteraciones de los
 municipios en los censos, del INE). Después:
 
