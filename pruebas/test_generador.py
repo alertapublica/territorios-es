@@ -738,6 +738,18 @@ class Build(unittest.TestCase):
         self.assertIn("es:municipio:36038: dígito de control 1 en la página de cambios, 8 en el diccionario", changes)
         self.assertIn("36999 «Ningún» (antes «Ninguno») no está en el diccionario", changes)
         self.assertEqual({t["id"]: t for t in data["territories"]}["es:municipio:36008"]["names"]["official"], "Cangas")
+        # Two changes of one municipality in a year, the newest first (Benicàssim in the page of 2022): the last name wins.
+        inputs["ine_changes"]["changes"] = [
+            {"kind": "renamed", "code": "36038", "check": "8", "name": "Pontevedra B", "previous": "Pontevedra A",
+             "date": "2026-07-18"},
+            {"kind": "renamed", "code": "36038", "check": "8", "name": "Pontevedra A", "previous": "Pontevedra",
+             "date": "2026-03-30"}]
+        data, report, _ = build(inputs, ROOT / "fuentes", "2026-01-01")
+        names = {t["id"]: t for t in data["territories"]}["es:municipio:36038"]["names"]
+        self.assertEqual(names["official"], "Pontevedra B")
+        self.assertEqual([(a["name"], a["until"]) for a in names["aliases"] if a["kind"] == "former_official"],
+                         [("Pontevedra A", "2026-07-18"), ("Pontevedra", "2026-03-30")])
+        self.assertNotIn("INE: cambios del año", report.sections)
         inputs["ine_changes"]["since"] = "2027-01-01"
         _, report, _ = build(inputs, ROOT / "fuentes", "2026-01-01")
         self.assertIn("La página de cambios empieza el 2027-01-01 y el diccionario es del 2026-01-01: no se aplica",
