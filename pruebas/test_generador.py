@@ -750,6 +750,27 @@ class Build(unittest.TestCase):
         self.assertEqual([(a["name"], a["until"]) for a in names["aliases"] if a["kind"] == "former_official"],
                          [("Pontevedra A", "2026-07-18"), ("Pontevedra", "2026-03-30")])
         self.assertNotIn("INE: cambios del año", report.sections)
+        # The same with a shared date, or none: each change goes from the name it replaces.
+        for date in ("2026-03-30", None):
+            for change in inputs["ine_changes"]["changes"]:
+                change["date"] = date
+            data, report, _ = build(inputs, ROOT / "fuentes", "2026-01-01")
+            names = {t["id"]: t for t in data["territories"]}["es:municipio:36038"]["names"]
+            self.assertEqual(names["official"], "Pontevedra B", date)
+            self.assertNotIn("INE: cambios del año", report.sections)
+        # A name that comes back is one alias, with its last date.
+        inputs["ine_changes"]["changes"] = [
+            {"kind": "renamed", "code": "36038", "check": "8", "name": "Pontevedra C", "previous": "Pontevedra",
+             "date": "2026-09-01"},
+            {"kind": "renamed", "code": "36038", "check": "8", "name": "Pontevedra", "previous": "Pontevedra A",
+             "date": "2026-06-01"},
+            {"kind": "renamed", "code": "36038", "check": "8", "name": "Pontevedra A", "previous": "Pontevedra",
+             "date": "2026-03-01"}]
+        data, _, _ = build(inputs, ROOT / "fuentes", "2026-01-01")
+        names = {t["id"]: t for t in data["territories"]}["es:municipio:36038"]["names"]
+        self.assertEqual(names["official"], "Pontevedra C")
+        self.assertEqual([(a["name"], a["until"]) for a in names["aliases"] if a["kind"] == "former_official"],
+                         [("Pontevedra", "2026-09-01"), ("Pontevedra A", "2026-06-01")])
         inputs["ine_changes"]["since"] = "2027-01-01"
         _, report, _ = build(inputs, ROOT / "fuentes", "2026-01-01")
         self.assertIn("La página de cambios empieza el 2027-01-01 y el diccionario es del 2026-01-01: no se aplica",

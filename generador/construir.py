@@ -500,18 +500,21 @@ def build(inputs: dict, fuentes: Path, reference_date: str) -> tuple[dict, Repor
         province = code[:2]
         if province_ccaa.get(province) != ccaa:
             raise ValueError(f"{identity}: community {ccaa} does not match fuentes/provincias.csv")
-        # In date order: a municipality may change twice in a year, and the page puts the newest first.
-        replaced = []
-        for change in sorted(renames.pop(code, []), key=lambda c: c["date"] or ""):
+        # A municipality may change twice in a year (the page puts the newest first) and two changes may share
+        # a date or have none: each one goes from the name it replaces, the oldest first.
+        pending, replaced = sorted(renames.pop(code, []), key=lambda c: c["date"] or ""), []
+        for change in pending:
             if change["check"] != check:
                 changes_note(f"{identity}: dígito de control {change['check']} en la página de "
                              f"cambios, {check} en el diccionario")
-            if change["previous"] == official:
-                replaced.insert(0, (official, change["date"]))
-                report.add("INE: nombres nuevos", f"{identity}: «{official}» → «{change['name']}» "
-                                                  f"(REL, {change['date'] or 'sin fecha'})")
-                official = change["name"]
-            elif change["name"] != official:
+        while change := next((c for c in pending if c["previous"] == official), None):
+            pending.remove(change)
+            replaced.insert(0, (official, change["date"]))
+            report.add("INE: nombres nuevos", f"{identity}: «{official}» → «{change['name']}» "
+                                              f"(REL, {change['date'] or 'sin fecha'})")
+            official = change["name"]
+        for change in pending:
+            if change["name"] != official:
                 changes_note(f"{identity}: el cambio de «{change['previous']}» a "
                              f"«{change['name']}» no parte de «{official}»; no se aplica")
         display = display_name(official)
@@ -529,10 +532,11 @@ def build(inputs: dict, fuentes: Path, reference_date: str) -> tuple[dict, Repor
             names["lang"] = lang
         if aliases.get(identity):
             names["aliases"] = aliases[identity]
-        for former, until in replaced:
-            former_alias = {"name": display_name(former), "lang": None, "kind": "former_official", "source": "ine",
-                            "until": until}
-            names["aliases"] = [*names.get("aliases", []), former_alias]
+        for former, until in replaced:  # newest first: a name used twice keeps its last date
+            name = display_name(former)
+            if name != display and all(name != a["name"] for a in names.get("aliases", [])):
+                names["aliases"] = [*names.get("aliases", []), {
+                    "name": name, "lang": None, "kind": "former_official", "source": "ine", "until": until}]
         for row in former_names.get(code, []):
             name = display_name(row["name"])
             if name != display and all(name != a["name"] for a in names.get("aliases", [])):
