@@ -98,4 +98,5 @@ jobs:
           gh pr create --base main --head "$rama" --title "Datos: códigos postales" --body-file cuerpo.md \
             || echo "::warning::No se pudo abrir la PR. Ábrela a mano: https://github.com/$GITHUB_REPOSITORY/compare/$rama?expand=1"
           # La PR que abre Actions no lanza la CI (se queda esperando aprobación): se lanza aparte.
-          gh workflow run ci.yml --ref "$rama"
+          gh workflow run ci.yml --ref "$rama" \
+            || echo "::warning::No se pudo lanzar la CI. Lánzala a mano: gh workflow run ci.yml --ref $rama"
