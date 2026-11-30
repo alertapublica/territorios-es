@@ -5,7 +5,7 @@ name: Generar datos
 # ~20 minutos y unas 90 peticiones a terceros. Para probar un lector nuevo, una vez y a mano sobre
 # la rama: gh workflow run generar.yml --ref <rama> (deja el artefacto y el resumen, sube datos/ a esa
 # rama con un commit y vuelve a lanzar la CI, que un push de Actions no dispara).
-# En main, a mano o cada mes, además abre una PR con los datos y actualiza el issue del informe.
+# En main, a mano o cada mes, además abre una PR con los datos, le lanza la CI y actualiza el issue del informe.
 
 on:
   workflow_dispatch:
@@ -64,6 +64,7 @@ jobs:
       contents: write
       pull-requests: write
       issues: write
+      actions: write
     steps:
       - uses: actions/checkout@v7
       - uses: actions/download-artifact@v8
@@ -85,6 +86,8 @@ jobs:
           # La organización puede no permitir que Actions abra PR: entonces queda la rama y un aviso.
           gh pr create --base main --head "$rama" --title "Datos: regeneración desde las fuentes" --body-file informe.md \
             || echo "::warning::No se pudo abrir la PR. Ábrela a mano: https://github.com/$GITHUB_REPOSITORY/compare/$rama?expand=1"
+          # La PR que abre Actions no lanza la CI (se queda esperando aprobación): se lanza aparte, como en subir-a-la-rama.
+          gh workflow run ci.yml --ref "$rama"
       - name: Actualizar el issue del informe
         env:
           GH_TOKEN: ${{ github.token }}
