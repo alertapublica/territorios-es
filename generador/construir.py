@@ -469,7 +469,7 @@ def build(inputs: dict, fuentes: Path, reference_date: str) -> tuple[dict, Repor
     area_in_m2 = inputs.get("lau_area_unit", "m2") == "m2"
     # Changes registered in the REL since the dictionary (INE): new names are applied, the previous
     # one stays as an alias; municipalities created or dissolved wait for next year's dictionary.
-    renames: dict[str, dict] = {}
+    renames: dict[str, list[dict]] = {}
     def changes_note(message: str):
         report.add("INE: cambios del año", message)
 
@@ -482,7 +482,7 @@ def build(inputs: dict, fuentes: Path, reference_date: str) -> tuple[dict, Repor
     else:
         for change in ine_changes["changes"]:
             if change["kind"] in ("renamed", "corrected"):
-                renames[change["code"]] = change
+                renames.setdefault(change["code"], []).append(change)
             else:
                 verb = "creado" if change["kind"] == "created" else "desaparecido"
                 changes_note(f"{change['code']} «{change['name']}» {verb} el {change['date']} ({change['other']}); "
@@ -500,17 +500,21 @@ def build(inputs: dict, fuentes: Path, reference_date: str) -> tuple[dict, Repor
         province = code[:2]
         if province_ccaa.get(province) != ccaa:
             raise ValueError(f"{identity}: community {ccaa} does not match fuentes/provincias.csv")
-        former = None
-        change = renames.pop(code, None)
-        if change:
+        # A municipality may change twice in a year (the page puts the newest first) and two changes may share
+        # a date or have none: each one goes from the name it replaces, the oldest first.
+        pending, replaced = sorted(renames.pop(code, []), key=lambda c: c["date"] or ""), []
+        for change in pending:
             if change["check"] != check:
                 changes_note(f"{identity}: dígito de control {change['check']} en la página de "
                              f"cambios, {check} en el diccionario")
-            if change["previous"] == official:
-                former, official = official, change["name"]
-                report.add("INE: nombres nuevos", f"{identity}: «{former}» → «{official}» "
-                                                  f"(REL, {change['date'] or 'sin fecha'})")
-            elif change["name"] != official:
+        while change := next((c for c in pending if c["previous"] == official), None):
+            pending.remove(change)
+            replaced.insert(0, (official, change["date"]))
+            report.add("INE: nombres nuevos", f"{identity}: «{official}» → «{change['name']}» "
+                                              f"(REL, {change['date'] or 'sin fecha'})")
+            official = change["name"]
+        for change in pending:
+            if change["name"] != official:
                 changes_note(f"{identity}: el cambio de «{change['previous']}» a "
                              f"«{change['name']}» no parte de «{official}»; no se aplica")
         display = display_name(official)
@@ -528,10 +532,11 @@ def build(inputs: dict, fuentes: Path, reference_date: str) -> tuple[dict, Repor
             names["lang"] = lang
         if aliases.get(identity):
             names["aliases"] = aliases[identity]
-        if former:
-            former_alias = {"name": display_name(former), "lang": None, "kind": "former_official", "source": "ine",
-                            "until": change["date"]}
-            names["aliases"] = [*names.get("aliases", []), former_alias]
+        for former, until in replaced:  # newest first: a name used twice keeps its last date
+            name = display_name(former)
+            if name != display and all(name != a["name"] for a in names.get("aliases", [])):
+                names["aliases"] = [*names.get("aliases", []), {
+                    "name": name, "lang": None, "kind": "former_official", "source": "ine", "until": until}]
         for row in former_names.get(code, []):
             name = display_name(row["name"])
             if name != display and all(name != a["name"] for a in names.get("aliases", [])):
@@ -841,8 +846,9 @@ def build(inputs: dict, fuentes: Path, reference_date: str) -> tuple[dict, Repor
             report.add("IGN: capitales", f"{entity} «{label}» es capital de {code}, que no está en el INE")
     for code in sorted(set(by_ine) - ine_codes):
         report.add("Wikidata: código INE", f"{code} ({', '.join(sorted(by_ine[code]))}) no está en el INE")
-    for code, change in sorted(renames.items()):
-        changes_note(f"{code} «{change['name']}» (antes «{change['previous']}») no está en el diccionario")
+    for code, changes in sorted(renames.items()):
+        for change in changes:
+            changes_note(f"{code} «{change['name']}» (antes «{change['previous']}») no está en el diccionario")
     for code in sorted(set(island_of) - ine_codes):
         report.add("Islas", f"{code} está en la tabla de islas del INE ({island_of[code][0]}) pero no en el "
                             f"diccionario de municipios")
