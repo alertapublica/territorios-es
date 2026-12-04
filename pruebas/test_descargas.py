@@ -131,6 +131,18 @@ class Intermediates(unittest.TestCase):
             self.assertIs(descargas._opener("https://servicios.ine.es/x", False), descargas.urllib.request.urlopen)
         self.assertEqual(opened, [descargas.tls_context("www.ine.es")])
 
+    def test_fetch_opens_with_it(self):
+        contexts = []
+
+        def build_opener(*handlers):
+            contexts.extend(h._context for h in handlers if isinstance(h, descargas.urllib.request.HTTPSHandler))
+            return mock.Mock(open=mock.MagicMock(side_effect=descargas.urllib.error.URLError("sin red")))
+
+        with mock.patch.object(descargas.urllib.request, "build_opener", build_opener), \
+                mock.patch.object(descargas.time, "sleep"):
+            self.assertRaises(RuntimeError, descargas.fetch, "https://www.ine.es/x.xlsx", attempts=1)
+        self.assertEqual(contexts, [descargas.tls_context("www.ine.es")])
+
 
 class Redirecting(BaseHTTPRequestHandler):
     seen: list[tuple[str, str | None]] = []

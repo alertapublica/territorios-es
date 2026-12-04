@@ -185,7 +185,7 @@
     "total": "https://intranet.caib.es/opendatacataleg/api/3/action/datastore_search?resource_id=57ba3b17-a29f-4679-866b-c6641fb4e3d2&limit=0",
     "page_rows": 20000,
     "page": "https://intranet.caib.es/opendatacataleg/dataset/portals",
-    "note": "El CSV del recurso (files/dataset/portals/portals.csv) da 404 desde finales de noviembre de 2026; se lee su copia en el DataStore de CKAN, que lo cargó entero el 7-11 (las filas reconstruyen el fichero bajado el 11-11 con el mismo sha256). Por páginas: el volcado de una vez llega cortado, y cada página se cuenta antes de aceptarla.",
+    "note": "El CSV del recurso (files/dataset/portals/portals.csv) da 404 desde finales de noviembre de 2026; se lee su copia en el DataStore de CKAN, que lo cargó entero el 7-11 (las filas reconstruyen el fichero bajado el 11-11 con el mismo sha256). Por páginas: el volcado de una vez llega cortado, y cada página se cuenta antes de aceptarla. No usa la caché.",
     "publisher": "Govern de les Illes Balears (IDEIB, portals d'adreces)",
     "licence": "CC BY",
     "attribution": "Govern de les Illes Balears, IDEIB"

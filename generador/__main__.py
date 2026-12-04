@@ -382,20 +382,20 @@ def download_postal_codes(cache: Path | None, workers: int = 3) -> tuple[dict, d
     timings["Madrid"] = _minutes(time.monotonic() - begin)
 
     begin = time.monotonic()
-    # CKAN's DataStore, in pages: the total comes from the cache too, so a run that resumes reads the same rows.
+    # CKAN's DataStore, in pages, never from the cache: pages kept from an earlier run could belong to another
+    # edition of the table and be mixed with new ones. Reading it again takes 17 requests.
     c = config["ideib_portales"]
-    got = descargas.fetch(c["total"], cache=cache, cache_name="cp_ideib_total.json", validate=codigos_postales.ideib_total)
+    got = descargas.fetch(c["total"], validate=codigos_postales.ideib_total)
     total, size = codigos_postales.ideib_total(got.content), c["page_rows"]
     counts["ideib"], answers = Counter(), [_Seen(got)]
     for offset in range(0, total, size):
         def check(content, rows=min(size, total - offset)):
             codigos_postales.check_ideib_page(content, rows)
-        got = descargas.fetch(c["url"].format(rows=size, offset=offset), cache=cache,
-                              cache_name=f"cp_ideib_{size}_{offset}.csv", validate=check)
+        got = descargas.fetch(c["url"].format(rows=size, offset=offset), validate=check)
         counts["ideib"].update(codigos_postales.parse_ideib(got.content))
         answers.append(_Seen(got))
     records["ideib_portales"] = _joined(
-        f"{c['url'].format(rows=size, offset='…')} ({len(answers) - 1} páginas, {total} filas según {c['total']})",
+        f"{c['url'].format(rows=size, offset='…')} ({len(answers) - 1} páginas, {total} filas; DataStore del recurso de {c['page']})",
         answers, licence=c["licence"], attribution=c["attribution"])
     timings["IDEIB"] = _minutes(time.monotonic() - begin)
 
