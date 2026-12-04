@@ -5,6 +5,7 @@ A local server plays relay.php: it checks the signature the same way
 """
 import hashlib
 import hmac
+import ssl
 import threading
 import unittest
 import urllib.parse
@@ -93,6 +94,42 @@ class Direct(unittest.TestCase):
             with self.assertRaises(RuntimeError):
                 descargas.fetch(ICGC, data={"a": "b"})
         self.assertEqual(sent, [ICGC])
+
+
+class Intermediates(unittest.TestCase):
+    """www.ine.es sends its certificate without FNMT's intermediate: it is added for that host alone."""
+
+    def test_only_listed_hosts_get_a_context(self):
+        for host in ("servicios.ine.es", "ine.es", "www.ine.es.example.com", None):
+            self.assertIsNone(descargas.tls_context(host))
+        context = descargas.tls_context("www.ine.es")
+        self.assertEqual(context.verify_mode, ssl.CERT_REQUIRED)
+        self.assertTrue(context.check_hostname)
+        self.assertFalse(context.verify_flags & ssl.VERIFY_X509_PARTIAL_CHAIN)
+
+    def test_the_intermediate_is_fnmt_ac_componentes_informaticos(self):
+        path = descargas.CERTIFICATES / descargas.INTERMEDIATES["www.ine.es"]
+        der = ssl.PEM_cert_to_DER_cert(path.read_text())
+        self.assertEqual(hashlib.sha256(der).hexdigest().upper(),
+                         "F038421F07F20D63A20D3691E5A178AB8459EBE570C1647B7690554EF23876AB")
+        alone = ssl.SSLContext(ssl.PROTOCOL_TLS_CLIENT)
+        alone.load_verify_locations(cafile=path)
+        [cert] = alone.get_ca_certs()
+        self.assertIn((("organizationalUnitName", "AC Componentes Informáticos"),), cert["subject"])
+        self.assertIn((("organizationalUnitName", "AC RAIZ FNMT-RCM"),), cert["issuer"])
+
+    def test_ine_requests_use_it(self):
+        opened = []
+
+        class Handler(descargas.urllib.request.HTTPSHandler):
+            def __init__(self, context):
+                opened.append(context)
+                super().__init__(context=context)
+
+        with mock.patch.object(descargas.urllib.request, "HTTPSHandler", Handler):
+            descargas._opener("https://www.ine.es/x.xlsx", False)
+            self.assertIs(descargas._opener("https://servicios.ine.es/x", False), descargas.urllib.request.urlopen)
+        self.assertEqual(opened, [descargas.tls_context("www.ine.es")])
 
 
 class Redirecting(BaseHTTPRequestHandler):
