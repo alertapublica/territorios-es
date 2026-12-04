@@ -1,10 +1,12 @@
 """Downloads with retries and a pause between requests. Never disables TLS verification."""
 from __future__ import annotations
 
+import functools
 import hashlib
 import hmac
 import http.client
 import os
+import ssl
 import time
 import urllib.error
 import urllib.parse
@@ -33,6 +35,30 @@ def relay(url: str) -> tuple[str, dict[str, str]]:
     return base.rstrip("/") + "/?" + urllib.parse.urlencode({"url": url}), {"x-ts": ts, "x-firma": signature}
 
 
+# Hosts that send their certificate without the intermediate one. For requests to them the missing
+# intermediate, kept in generador/certificados/, is added to the system's store (a redirect elsewhere keeps
+# it): the chain must still end in a root of the system. www.ine.es sends only its own certificate since at
+# least 4-12-2026; on 28-11 it downloaded fine with the same runner store. The missing one is FNMT's «AC
+# Componentes Informáticos» (servicios.ine.es still sends it), at http://www.cert.fnmt.es/certs/ACCOMP.crt,
+# signed by «AC RAIZ FNMT-RCM» and valid until 24-6-2028.
+INTERMEDIATES = {"www.ine.es": "fnmt-ac-componentes-informaticos.pem"}
+CERTIFICATES = Path(__file__).resolve().parent / "certificados"
+
+
+@functools.lru_cache(maxsize=None)
+def tls_context(host: str | None) -> ssl.SSLContext | None:
+    """The TLS context for `host`: None (Python's default) unless it needs an intermediate. Python 3.13
+    and later would take that intermediate as a trust anchor (VERIFY_X509_PARTIAL_CHAIN): not here."""
+    name = INTERMEDIATES.get(host)
+    if name is None:
+        return None
+    context = ssl.create_default_context()
+    context.load_verify_locations(cafile=CERTIFICATES / name)
+    context.verify_flags &= ~ssl.VERIFY_X509_PARTIAL_CHAIN
+    context.set_alpn_protocols(["http/1.1"])  # as urllib does with its own context
+    return context
+
+
 class _NoRedirect(urllib.request.HTTPRedirectHandler):
     """For requests that carry a key in a header: urllib would resend it to wherever the server
     redirects, even another host or plain HTTP. The redirect becomes an error instead."""
@@ -42,6 +68,16 @@ class _NoRedirect(urllib.request.HTTPRedirectHandler):
 
 
 _NO_REDIRECT = urllib.request.build_opener(_NoRedirect)
+
+
+def _opener(target: str, keyed: bool):
+    """How to open `target`: with the host's TLS context, and without following redirects if the request
+    carries a key."""
+    context = tls_context(urllib.parse.urlsplit(target).hostname)
+    if context is None:
+        return _NO_REDIRECT.open if keyed else urllib.request.urlopen
+    return urllib.request.build_opener(urllib.request.HTTPSHandler(context=context),
+                                       *([_NoRedirect] if keyed else [])).open
 
 
 class Download:
@@ -77,7 +113,7 @@ def fetch(url: str, data: dict | None = None, accept: str | None = None, cache: 
         try:
             target, signed = relay(url) if body is None else (url, {})
             request = urllib.request.Request(target, data=body, headers={**headers, **signed})
-            with (_NO_REDIRECT.open if extra else urllib.request.urlopen)(request, timeout=180) as r:
+            with _opener(target, bool(extra))(request, timeout=180) as r:
                 content = r.read()
             time.sleep(PAUSE)
             if validate:

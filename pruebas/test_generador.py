@@ -995,6 +995,25 @@ class PostalCodes(unittest.TestCase):
         self.assertRaises(ValueError, codigos_postales.parse_ideib, b"ADRECA;CP\r\n")
         self.assertRaises(ValueError, codigos_postales.parse_ideib, ('"ADRECA_DET"\r\n"CARRER 1  07200 X"\r\n').encode())
 
+    def test_ideib_datastore(self):
+        # The pages of CKAN's dump: header without quotes, LF, and a page cut short with no error.
+        rows = ["ADRECA_DET",
+                "CARRER INVENTAT 30  07200 Felanitx Felanitx / INE_VIA:0702200036 / ID_VIAL:70220000357 / ID_PORTAL:70220060079",
+                "CARRER INVENTAT 13 C 07839 Vista Alegre Sant Josep / INE_VIA:-997 / ID_VIAL:70480000033 / ID_PORTAL:70480003622"]
+        page = ("\n".join(rows) + "\n").encode("utf-8")
+        self.assertEqual(codigos_postales.parse_ideib(page), {("07200", "07022"): 1, ("07839", "07048"): 1})
+        codigos_postales.check_ideib_page(page, 2)
+        self.assertRaisesRegex(ValueError, "1 portales; se esperaban 2", codigos_postales.check_ideib_page,
+                               ("\n".join(rows[:2]) + "\n").encode(), 2)
+        self.assertRaises(ValueError, codigos_postales.check_ideib_page, page[:-40], 2)
+        self.assertEqual(codigos_postales.ideib_total(b'{"success": true, "result": {"total": 308736, "records": []}}'), 308736)
+        for bad in (b"<html>", b'{"result": {}}', b'{"result": {"total": 0}}', b'{"result": {"total": "9"}}'):
+            self.assertRaises(ValueError, codigos_postales.ideib_total, bad)
+        c = json.loads((ROOT / "fuentes" / "fuentes.json").read_text(encoding="utf-8"))["ideib_portales"]
+        self.assertTrue(c["url"].format(rows=c["page_rows"], offset=300000).endswith(
+            "?fields=ADRECA_DET&sort=_id&limit=20000&offset=300000"))
+        self.assertIn("datastore_search?resource_id=", c["total"])
+
     def test_ine_streets(self):
         line = lambda municipality, code: (municipality + "0" * 37 + code + " CALLE INVENTADA").ljust(80) + "\r\n"
         tramos = (line("15030", "15001") + line("15030", "15001") + line("29067", "29620")).encode("cp1252")

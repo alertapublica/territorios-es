@@ -370,6 +370,25 @@ def check_ideib(content: bytes):
         raise ValueError("IDEIB: no es el CSV de portales")
 
 
+def ideib_total(content: bytes) -> int:
+    """Rows of the IDEIB's portals in CKAN's DataStore, from datastore_search with limit=0."""
+    try:
+        total = json.loads(content)["result"]["total"]
+    except (ValueError, KeyError, TypeError) as error:
+        raise ValueError(f"IDEIB: el DataStore no da el total de filas ({error})") from None
+    if not isinstance(total, int) or total <= 0:
+        raise ValueError(f"IDEIB: total de filas inválido {total!r}")
+    return total
+
+
+def check_ideib_page(content: bytes, rows: int):
+    """A page of the DataStore's dump must hold exactly `rows` portals: a dump cut short ends cleanly, with
+    no error from the server."""
+    got = sum(parse_ideib(content).values())
+    if got != rows:
+        raise ValueError(f"IDEIB: página con {got} portales; se esperaban {rows}")
+
+
 # Andalucía (CDAU) --------------------------------------------------------------------------------
 
 def parse_cdau(content: bytes) -> Counter:
