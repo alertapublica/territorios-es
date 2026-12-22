@@ -4,7 +4,7 @@ Generado por `python web/estado.py` a partir de `datos/`, `pruebas/datos/` y `fu
 
 | **12.834** | **9 de 9** | **8.132** | **26** | **14.054** |
 |:---:|:---:|:---:|:---:|:---:|
-| territorios | niveles con datos | municipios | fuentes · descarga 2026-11-28 | pares código postal–municipio |
+| territorios | niveles con datos | municipios | fuentes · descarga 2026-12-22 | pares código postal–municipio |
 
 **Índice**: [Territorios](#territorios) · [Cobertura](#cobertura) · [Por comunidad](#por-comunidad) · [Contraste](#contraste) · [Repositorio](#repositorio) · [Fuentes](#fuentes) · [Ficheros](#ficheros) · [Librería](#librería)
 
@@ -102,39 +102,39 @@ pie showData
 %%{init: {"themeVariables": {"pie1": "#4e8fd6", "pie2": "#f2a33a", "pie3": "#4cb08a", "pie4": "#d98cb8", "pie5": "#8cc8ef", "pie6": "#e6794a", "pie7": "#e8dc4a", "pie8": "#b0b0b0", "pieSectionTextColor": "#111111", "pieStrokeColor": "#ffffff", "pieOpacity": "1"}}}%%
 pie showData
   accTitle: Nombres por idioma de Wikidata (todos los territorios)
-  "castellano" : 1197
+  "castellano" : 1196
   "aragonés" : 1176
   "catalán" : 683
   "euskera" : 564
   "asturiano" : 558
-  "aranés" : 516
-  "gallego" : 431
-  "inglés" : 379
+  "aranés" : 517
+  "gallego" : 432
+  "inglés" : 381
 ```
 
 ## Por comunidad
 
 | Comunidad | Municipios | Población | Partidos | Zonas de aviso | Islas | Comarcas | Con código postal | Fuente que decide (municipios) |
 |---|---:|---:|---:|---:|---:|---:|---:|---|
-| Andalucía | 785 | 8.666.412 | 85 | 29 | — | — | 100 % | INE 785 |
-| Aragón | 731 | 1.358.812 | 16 | 9 | — | 33 | 100 % | INE 731 |
-| Principado de Asturias | 78 | 1.013.529 | 18 | 5 | — | — | 100 % | INE 78 |
-| Illes Balears | 67 | 1.237.480 | 6 | 7 | 4 | — | 100 % | IDEIB 67 |
-| Canarias | 88 | 2.249.976 | 19 | 13 | 7 | — | 100 % | INE 88 |
-| Cantabria | 102 | 593.964 | 8 | 4 | — | — | 100 % | INE 102 |
-| Castilla y León | 2.248 | 2.398.500 | 41 | 24 | — | 1 | 100 % | INE 2.248 |
-| Castilla-La Mancha | 919 | 2.119.234 | 31 | 17 | — | — | 100 % | INE 919 |
-| Cataluña | 947 | 8.146.265 | 49 | 16 | — | 43 | 100 % | ICGC 947 |
-| Comunitat Valenciana | 542 | 5.415.843 | 36 | 11 | — | — | 100 % | INE 542 |
-| Extremadura | 388 | 1.051.638 | 21 | 8 | — | — | 100 % | INE 388 |
-| Galicia | 313 | 2.713.169 | 45 | 16 | — | — | 100 % | INE 313 |
-| Comunidad de Madrid | 179 | 7.137.031 | 21 | 3 | — | — | 100 % | INE 178 · Ayto. de Madrid 1 |
-| Región de Murcia | 45 | 1.589.138 | 11 | 5 | — | — | 100 % | INE 45 |
-| Comunidad Foral de Navarra | 272 | 683.500 | 5 | 4 | — | — | 100 % | IDENA 272 |
-| País Vasco | 252 | 2.242.342 | 14 | 7 | — | 7 | 100 % | Eustat 252 |
-| La Rioja | 174 | 327.286 | 3 | 2 | — | — | 100 % | INE 174 |
-| Ceuta | 1 | 83.595 | 1 | 1 | — | — | 100 % | INE 1 |
-| Melilla | 1 | 86.780 | 1 | 1 | — | — | 100 % | INE 1 |
+| Andalucía | 785 | 8.739.966 | 85 | 29 | — | — | 100 % | INE 785 |
+| Aragón | 731 | 1.376.359 | 16 | 9 | — | 33 | 100 % | INE 731 |
+| Principado de Asturias | 78 | 1.021.412 | 18 | 5 | — | — | 100 % | INE 78 |
+| Illes Balears | 67 | 1.251.089 | 6 | 7 | 4 | — | 100 % | IDEIB 67 |
+| Canarias | 88 | 2.268.939 | 19 | 13 | 7 | — | 100 % | INE 88 |
+| Cantabria | 102 | 597.469 | 8 | 4 | — | — | 100 % | INE 102 |
+| Castilla y León | 2.248 | 2.415.542 | 41 | 24 | — | 1 | 100 % | INE 2.248 |
+| Castilla-La Mancha | 919 | 2.148.425 | 31 | 17 | — | — | 100 % | INE 919 |
+| Cataluña | 947 | 8.223.536 | 49 | 16 | — | 43 | 100 % | ICGC 947 |
+| Comunitat Valenciana | 542 | 5.525.049 | 36 | 11 | — | — | 100 % | INE 542 |
+| Extremadura | 388 | 1.053.984 | 21 | 8 | — | — | 100 % | INE 388 |
+| Galicia | 313 | 2.728.074 | 45 | 16 | — | — | 100 % | INE 313 |
+| Comunidad de Madrid | 179 | 7.168.732 | 21 | 3 | — | — | 100 % | INE 178 · Ayto. de Madrid 1 |
+| Región de Murcia | 45 | 1.608.332 | 11 | 5 | — | — | 100 % | INE 45 |
+| Comunidad Foral de Navarra | 272 | 689.934 | 5 | 4 | — | — | 100 % | IDENA 272 |
+| País Vasco | 252 | 2.253.356 | 14 | 7 | — | 7 | 100 % | Eustat 252 |
+| La Rioja | 174 | 330.095 | 3 | 2 | — | — | 100 % | INE 174 |
+| Ceuta | 1 | 84.207 | 1 | 1 | — | — | 100 % | INE 1 |
+| Melilla | 1 | 86.675 | 1 | 1 | — | — | 100 % | INE 1 |
 
 ## Contraste
 
@@ -168,14 +168,14 @@ En qué coinciden las fuentes y qué aporta cada una, contado sobre los datos pu
 | `derivado` | 9.027 | 28,0 % | `██████░░░░░░░░░░░░░░` | `display` 8.574 · `official` 431 · `parts` 22 |
 | `fuentes` | 8.618 | 26,8 % | `█████░░░░░░░░░░░░░░░` | `display` 4.078 · `official` 3.829 · `parts` 546 · `lang` 114 · `short` 28 · `alias` 23 |
 | `ine` | 8.437 | 26,2 % | `█████░░░░░░░░░░░░░░░` | `official` 8.143 · `alias` 294 |
-| `wikidata` | 5.753 | 17,9 % | `████░░░░░░░░░░░░░░░░` | `lang` 5.504 · `official` 249 |
+| `wikidata` | 5.756 | 17,9 % | `████░░░░░░░░░░░░░░░░` | `lang` 5.507 · `official` 249 |
 | `aemet` | 364 | 1,1 % | `█░░░░░░░░░░░░░░░░░░░` | `display` 182 · `official` 182 |
 
 **Códigos por fuente (`codigos.csv`)**
 
 | Fuente | Códigos | % |  | Por sistema |
 |---|---:|---:|---|---|
-| `wikidata` | 25.949 | 36,7 % | `███████░░░░░░░░░░░░░` | `wikidata` 8.456 · `osm:relation` 8.439 · `geonames` 8.308 · `iso3166-1:alpha2` 249 · `iso3166-1:alpha3` 249 · `iso3166-1:numeric` 248 |
+| `wikidata` | 25.950 | 36,7 % | `███████░░░░░░░░░░░░░` | `wikidata` 8.456 · `osm:relation` 8.439 · `geonames` 8.308 · `iso3166-1:alpha2` 249 · `iso3166-1:alpha3` 249 · `iso3166-1:numeric` 249 |
 | `ine` | 16.346 | 23,1 % | `█████░░░░░░░░░░░░░░░` | `ine:municipio` 8.132 · `ine:municipio:dc` 8.132 · `ine:provincia` 52 · `ine:autonomia` 19 · `ine:isla` 11 |
 | `eurostat` | 8.132 | 11,5 % | `██░░░░░░░░░░░░░░░░░░` | `lau` 8.132 |
 | `ign` | 8.132 | 11,5 % | `██░░░░░░░░░░░░░░░░░░` | `ign:bddae` 8.132 |
@@ -370,24 +370,24 @@ flowchart LR
 
 | Fuente | Organismo | Lector | Aporta | Descargada |
 |---|---|---|---|---|
-| `ine_municipios` | INE | `generador/ine.py` | códigos y nombres oficiales de los municipios | 2026-11-28 |
-| `ine_islas` | INE | `generador/ine.py` | islas y sus municipios | 2026-11-28 |
-| `ine_cambios` | INE | `generador/ine.py` | cambios de nombre del año | 2026-11-28 |
-| `ine_nombres_anteriores` | INE | `generador/ine.py` | nombres oficiales anteriores, desde 2000 | 2026-11-28 |
-| `ine_provincias` | INE | `generador/ine.py` | provincias y comunidades | 2026-11-28 |
-| `ine_poblacion` | INE | `generador/ine.py` | población oficial | 2026-11-28 |
-| `mjusticia_censo_judicial` | Justicia | `generador/justicia.py` | partido judicial de cada municipio y su sede | 2026-11-28 |
-| `aemet_municipios` | AEMET | `generador/aemet.py` | zona de aviso de cada municipio | 2026-11-28 |
-| `aemet_zonas` | AEMET | `generador/aemet.py` | nombre de cada zona de aviso | 2026-11-28 |
-| `idescat_comarcas` | Idescat | `generador/comarcas.py` | comarca de cada municipio de Cataluña | 2026-11-28 |
-| `aragon_comarcas` | Aragón | `generador/comarcas.py` | comarca de cada municipio de Aragón | 2026-11-28 |
+| `ine_municipios` | INE | `generador/ine.py` | códigos y nombres oficiales de los municipios | 2026-12-22 |
+| `ine_islas` | INE | `generador/ine.py` | islas y sus municipios | 2026-12-22 |
+| `ine_cambios` | INE | `generador/ine.py` | cambios de nombre del año | 2026-12-22 |
+| `ine_nombres_anteriores` | INE | `generador/ine.py` | nombres oficiales anteriores, desde 2000 | 2026-12-22 |
+| `ine_provincias` | INE | `generador/ine.py` | provincias y comunidades | 2026-12-22 |
+| `ine_poblacion` | INE | `generador/ine.py` | población oficial | 2026-12-22 |
+| `mjusticia_censo_judicial` | Justicia | `generador/justicia.py` | partido judicial de cada municipio y su sede | 2026-12-22 |
+| `aemet_municipios` | AEMET | `generador/aemet.py` | zona de aviso de cada municipio | 2026-12-22 |
+| `aemet_zonas` | AEMET | `generador/aemet.py` | nombre de cada zona de aviso | 2026-12-22 |
+| `idescat_comarcas` | Idescat | `generador/comarcas.py` | comarca de cada municipio de Cataluña | 2026-12-22 |
+| `aragon_comarcas` | Aragón | `generador/comarcas.py` | comarca de cada municipio de Aragón | 2026-12-22 |
 | `rel_comarcas` | REL | `fuentes/` | comarcas que son entidad local; cuadrillas de Álava y El Bierzo (exportación revisada a mano) | 2026-11-11 |
 | `rel_eatim` | REL | `fuentes/` | entidades locales menores, con su municipio y su tipo (exportación revisada a mano) | 2026-11-13 |
-| `eurostat_lau` | Eurostat | `generador/eurostat.py` | LAU, NUTS 3 y superficie | 2026-11-28 |
-| `wikidata` | Wikidata | `generador/wikidata.py` | nombres por idioma, enlaces e identificadores | 2026-11-28 |
-| `catastro` | Catastro | `generador/catastro.py` | código DGC de cada municipio | 2026-11-28 |
-| `ign_poblaciones` | IGN | `generador/ign.py` | capital de cada municipio, con coordenadas y altitud | 2026-11-28 |
-| `ign_limites` | IGN | `generador/ign.py` | código BDDAE y límites municipales | 2026-11-28 |
+| `eurostat_lau` | Eurostat | `generador/eurostat.py` | LAU, NUTS 3 y superficie | 2026-12-22 |
+| `wikidata` | Wikidata | `generador/wikidata.py` | nombres por idioma, enlaces e identificadores | 2026-12-22 |
+| `catastro` | Catastro | `generador/catastro.py` | código DGC de cada municipio | 2026-12-22 |
+| `ign_poblaciones` | IGN | `generador/ign.py` | capital de cada municipio, con coordenadas y altitud | 2026-12-22 |
+| `ign_limites` | IGN | `generador/ign.py` | código BDDAE y límites municipales | 2026-12-22 |
 | `madrid_direcciones` | Ayto. de Madrid | `generador/codigos_postales.py` | códigos postales del municipio de Madrid | 2026-11-11 |
 | `icgc_direcciones` | ICGC | `generador/codigos_postales.py` | códigos postales de Cataluña | 2026-11-11 |
 | `idena_direcciones` | IDENA | `generador/codigos_postales.py` | códigos postales de Navarra | 2026-11-11 |
@@ -407,19 +407,19 @@ flowchart LR
 |---|---:|---:|---|---|---|
 | [`codigos-postales-fuentes.csv`](../datos/codigos-postales-fuentes.csv) | 33.537 | 1,7 MB | Ayto. de Madrid, CDAU, Catastro, Eustat, ICGC, IDEIB, IDENA, INE | en datos/ | [explorar](https://lite.datasette.io/?url=https%3A%2F%2Falertapublica.github.io%2Fterritorios-es%2Fdatos%2Fterritorios-es.db#/territorios-es/codigos-postales-fuentes) |
 | [`codigos-postales.csv`](../datos/codigos-postales.csv) | 14.054 | 865 KB | Ayto. de Madrid, CDAU, Catastro, Eustat, ICGC, IDEIB, IDENA, INE | en datos/ | [explorar](https://lite.datasette.io/?url=https%3A%2F%2Falertapublica.github.io%2Fterritorios-es%2Fdatos%2Fterritorios-es.db#/territorios-es/codigos-postales) |
-| [`codigos.csv`](../datos/codigos.csv) | 70.759 | 3,0 MB | AEMET, Catastro, Eurostat, IGN, INE, Justicia, Wikidata | en datos/ | [explorar](https://lite.datasette.io/?url=https%3A%2F%2Falertapublica.github.io%2Fterritorios-es%2Fdatos%2Fterritorios-es.db#/territorios-es/codigos) |
+| [`codigos.csv`](../datos/codigos.csv) | 70.760 | 3,0 MB | AEMET, Catastro, Eurostat, IGN, INE, Justicia, Wikidata | en datos/ | [explorar](https://lite.datasette.io/?url=https%3A%2F%2Falertapublica.github.io%2Fterritorios-es%2Fdatos%2Fterritorios-es.db#/territorios-es/codigos) |
 | [`comarcas.csv`](../datos/comarcas.csv) | 84 | 15 KB | Aragón, Idescat, REL | en datos/ | [explorar](https://lite.datasette.io/?url=https%3A%2F%2Falertapublica.github.io%2Fterritorios-es%2Fdatos%2Fterritorios-es.db#/territorios-es/comarcas) |
 | [`comunidades.csv`](../datos/comunidades.csv) | 19 | 5 KB | INE, Wikidata | en datos/ | [explorar](https://lite.datasette.io/?url=https%3A%2F%2Falertapublica.github.io%2Fterritorios-es%2Fdatos%2Fterritorios-es.db#/territorios-es/comunidades) |
 | [`entidades-menores.csv`](../datos/entidades-menores.csv) | 3.674 | 677 KB | REL | en datos/ | [explorar](https://lite.datasette.io/?url=https%3A%2F%2Falertapublica.github.io%2Fterritorios-es%2Fdatos%2Fterritorios-es.db#/territorios-es/entidades-menores) |
 | [`islas.csv`](../datos/islas.csv) | 11 | 2 KB | INE, Wikidata | en datos/ | [explorar](https://lite.datasette.io/?url=https%3A%2F%2Falertapublica.github.io%2Fterritorios-es%2Fdatos%2Fterritorios-es.db#/territorios-es/islas) |
 | [`manifiesto.json`](../datos/manifiesto.json) |  | 24 KB |  | en datos/ |  |
 | [`municipios.csv`](../datos/municipios.csv) | 8.132 | 2,3 MB | AEMET, Aragón, Catastro, Eurostat, IGN, INE, Idescat, Justicia, REL, Wikidata | en datos/ | [explorar](https://lite.datasette.io/?url=https%3A%2F%2Falertapublica.github.io%2Fterritorios-es%2Fdatos%2Fterritorios-es.db#/territorios-es/municipios) |
-| [`nombres.csv`](../datos/nombres.csv) | 32.199 | 1,5 MB | AEMET, INE, Wikidata | en datos/ | [explorar](https://lite.datasette.io/?url=https%3A%2F%2Falertapublica.github.io%2Fterritorios-es%2Fdatos%2Fterritorios-es.db#/territorios-es/nombres) |
+| [`nombres.csv`](../datos/nombres.csv) | 32.202 | 1,5 MB | AEMET, INE, Wikidata | en datos/ | [explorar](https://lite.datasette.io/?url=https%3A%2F%2Falertapublica.github.io%2Fterritorios-es%2Fdatos%2Fterritorios-es.db#/territorios-es/nombres) |
 | [`paises.csv`](../datos/paises.csv) | 249 | 23 KB | Wikidata | en datos/ | [explorar](https://lite.datasette.io/?url=https%3A%2F%2Falertapublica.github.io%2Fterritorios-es%2Fdatos%2Fterritorios-es.db#/territorios-es/paises) |
 | [`partidos-judiciales.csv`](../datos/partidos-judiciales.csv) | 431 | 58 KB | Justicia | en datos/ | [explorar](https://lite.datasette.io/?url=https%3A%2F%2Falertapublica.github.io%2Fterritorios-es%2Fdatos%2Fterritorios-es.db#/territorios-es/partidos-judiciales) |
 | [`provincias.csv`](../datos/provincias.csv) | 52 | 8 KB | INE, Wikidata | en datos/ | [explorar](https://lite.datasette.io/?url=https%3A%2F%2Falertapublica.github.io%2Fterritorios-es%2Fdatos%2Fterritorios-es.db#/territorios-es/provincias) |
 | [`territorios.json`](../datos/territorios.json) | 12.834 | 6,5 MB |  | en datos/ |  |
-| [`wikipedia.csv`](../datos/wikipedia.csv) | 64.898 | 4,9 MB | Wikidata | en datos/ | [explorar](https://lite.datasette.io/?url=https%3A%2F%2Falertapublica.github.io%2Fterritorios-es%2Fdatos%2Fterritorios-es.db#/territorios-es/wikipedia) |
+| [`wikipedia.csv`](../datos/wikipedia.csv) | 64.900 | 4,9 MB | Wikidata | en datos/ | [explorar](https://lite.datasette.io/?url=https%3A%2F%2Falertapublica.github.io%2Fterritorios-es%2Fdatos%2Fterritorios-es.db#/territorios-es/wikipedia) |
 | [`zonas-aviso.csv`](../datos/zonas-aviso.csv) | 182 | 15 KB | AEMET | en datos/ | [explorar](https://lite.datasette.io/?url=https%3A%2F%2Falertapublica.github.io%2Fterritorios-es%2Fdatos%2Fterritorios-es.db#/territorios-es/zonas-aviso) |
 
 <details>

@@ -48,6 +48,7 @@ pais:AO,osm:relation,195267,wikidata
 pais:AO,geonames,3351879,wikidata
 pais:AQ,iso3166-1:alpha2,AQ,wikidata
 pais:AQ,iso3166-1:alpha3,ATA,wikidata
+pais:AQ,iso3166-1:numeric,010,wikidata
 pais:AQ,wikidata,Q51,wikidata
 pais:AQ,osm:relation,2186646,wikidata
 pais:AQ,geonames,6255152,wikidata
