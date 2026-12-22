@@ -7,7 +7,7 @@ pais:AI,AI,AIA,660,Q25228,,,Anguila,Anguilla,Anguila,Angila,Anguilla,Anguilla
 pais:AL,AL,ALB,008,Q222,,,Albania,Albània,Albania,Albania,Albania,Albania
 pais:AM,AM,ARM,051,Q399,,,Armenia,Armènia,Armenia,Armenia,Armenia,Armenia
 pais:AO,AO,AGO,024,Q916,,,Angola,Angola,Angola,Angola,Angòla,Angola
-pais:AQ,AQ,ATA,,Q51,,,Antártida,Antàrtida,Antártida,Antartika,Antartida,Antarctica
+pais:AQ,AQ,ATA,010,Q51,,,Antártida,Antàrtida,Antártida,Antartika,Antartida,Antarctica
 pais:AR,AR,ARG,032,Q414,,,Argentina,Argentina,Arxentina,Argentina,Argentina,Argentina
 pais:AS,AS,ASM,016,Q16641,,,Samoa Americana,Samoa Nord-americana,Samoa Americana,Amerikar Samoa,Samoa Americana,American Samoa
 pais:AT,AT,AUT,040,Q40,1,1,Austria,Àustria,Austria,Austria,Àustria,Austria
@@ -24,7 +24,7 @@ pais:BG,BG,BGR,100,Q219,1,1,Bulgaria,Bulgària,Bulgaria,Bulgaria,Bulgaria,Bulgar
 pais:BH,BH,BHR,048,Q398,,,Baréin,Bahrain,Bahrain,Bahrain,Bahrain,Bahrain
 pais:BI,BI,BDI,108,Q967,,,Burundi,Burundi,Burundi,Burundi,Burundi,Burundi
 pais:BJ,BJ,BEN,204,Q962,,,Benín,Benín,Benín,Benin,Benin,Benin
-pais:BL,BL,BLM,652,Q25362,,,San Bartolomé,Saint Barthélemy,Saint-Barthélemy,Saint Barthélemy,Sant Bartomieu,Saint Barthélemy
+pais:BL,BL,BLM,652,Q25362,,,San Bartolomé,Saint Barthélemy,Saint-Barthélemy,San Bartolome,Sant Bartomieu,Saint Barthélemy
 pais:BM,BM,BMU,060,Q23635,,,Bermudas,Bermudes,Bermudas,Bermuda,Bermudas,Bermuda
 pais:BN,BN,BRN,096,Q921,,,Brunéi,Brunei,Brunei,Brunei,Brunei,Brunei
 pais:BO,BO,BOL,068,Q750,,,Bolivia,Bolívia,Bolivia,Bolivia,Bolívia,Bolivia
@@ -100,7 +100,7 @@ pais:HR,HR,HRV,191,Q224,1,1,Croacia,Croàcia,Croacia,Kroazia,Croàcia,Croatia
 pais:HT,HT,HTI,332,Q790,,,Haití,Haití,Haití,Haiti,Haití,Haiti
 pais:HU,HU,HUN,348,Q28,1,1,Hungría,Hongria,Hungría,Hungaria,Ongria,Hungary
 pais:ID,ID,IDN,360,Q252,,,Indonesia,Indonèsia,Indonesia,Indonesia,Indonesia,Indonesia
-pais:IE,IE,IRL,372,Q27,1,1,Irlanda,Irlanda,Irlanda,Irlandako Errepublika,Irlanda,Ireland
+pais:IE,IE,IRL,372,Q27,1,1,Irlanda,Irlanda,Irlanda,Irlandako Errepublika,Irlanda,Republic of Ireland
 pais:IL,IL,ISR,376,Q801,,,Israel,Israel,Israel,Israel,Israèl,Israel
 pais:IM,IM,IMN,833,Q9676,,,Isla de Man,Illa de Man,Illa de Man,Man,Illa de Man,Isle of Man
 pais:IN,IN,IND,356,Q668,,,India,Índia,India,India,Índia,India
@@ -139,7 +139,7 @@ pais:MA,MA,MAR,504,Q1028,,,Marruecos,Marroc,Marrocos,Maroko,Marròc,Morocco
 pais:MC,MC,MCO,492,Q235,,,Mónaco,Mònaco,Mónaco,Monako,Mónegue,Monaco
 pais:MD,MD,MDA,498,Q217,,,Moldavia,Moldàvia,Moldova,Moldavia,Moldàvia,Moldova
 pais:ME,ME,MNE,499,Q236,,,Montenegro,Montenegro,Montenegro,Montenegro,Montenegro,Montenegro
-pais:MF,MF,MAF,663,Q126125,,,San Martín,Saint-Martin,San Martiño,Saint Martin,Collectivitat de Sant Martin,Saint-Martin
+pais:MF,MF,MAF,663,Q126125,,,San Martín,Saint-Martin,San Martiño,San Martin,Collectivitat de Sant Martin,Saint-Martin
 pais:MG,MG,MDG,450,Q1019,,,Madagascar,Madagascar,Madagascar,Madagaskar,Madagascar,Madagascar
 pais:MH,MH,MHL,584,Q709,,,Islas Marshall,Illes Marshall,Illas Marshall,Marshall Uharteak,Illas Marshall,Marshall Islands
 pais:MK,MK,MKD,807,Q221,,,Macedonia del Norte,Macedònia del Nord,Macedonia do Norte,Ipar Mazedonia,Macedònia del Nòrd,North Macedonia

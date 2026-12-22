@@ -253,7 +253,7 @@ pais:BL,display,,San Bartolomé,fuentes
 pais:BL,lang,es,San Bartolomé,wikidata
 pais:BL,lang,ca,Saint Barthélemy,wikidata
 pais:BL,lang,gl,Saint-Barthélemy,wikidata
-pais:BL,lang,eu,Saint Barthélemy,wikidata
+pais:BL,lang,eu,San Bartolome,wikidata
 pais:BL,lang,oc,Sant Bartomieu,wikidata
 pais:BL,lang,en,Saint Barthélemy,wikidata
 pais:BL,lang,ast,Saint-Barthélemy,wikidata
@@ -1011,7 +1011,7 @@ pais:IE,lang,ca,Irlanda,wikidata
 pais:IE,lang,gl,Irlanda,wikidata
 pais:IE,lang,eu,Irlandako Errepublika,wikidata
 pais:IE,lang,oc,Irlanda,wikidata
-pais:IE,lang,en,Ireland,wikidata
+pais:IE,lang,en,Republic of Ireland,wikidata
 pais:IE,lang,ast,Irlanda,wikidata
 pais:IE,lang,an,Irlanda,wikidata
 pais:IL,official,,Israel,wikidata
@@ -1396,7 +1396,7 @@ pais:MF,display,,San Martín,fuentes
 pais:MF,lang,es,San Martín,wikidata
 pais:MF,lang,ca,Saint-Martin,wikidata
 pais:MF,lang,gl,San Martiño,wikidata
-pais:MF,lang,eu,Saint Martin,wikidata
+pais:MF,lang,eu,San Martin,wikidata
 pais:MF,lang,oc,Collectivitat de Sant Martin,wikidata
 pais:MF,lang,en,Saint-Martin,wikidata
 pais:MF,lang,ast,San Martín,wikidata
@@ -4167,6 +4167,7 @@ es:municipio:04052,official,,Huércal de Almería,ine
 es:municipio:04052,display,,Huércal de Almería,derivado
 es:municipio:04053,official,,Huércal-Overa,ine
 es:municipio:04053,display,,Huércal-Overa,derivado
+es:municipio:04053,lang,oc,Huercal d'Obera,wikidata
 es:municipio:04054,official,,Íllar,ine
 es:municipio:04054,display,,Íllar,derivado
 es:municipio:04054,alias:former_official,,Illar,ine
@@ -5237,6 +5238,7 @@ es:municipio:07039,display,,Muro,derivado
 es:municipio:07040,official,,Palma,ine
 es:municipio:07040,display,,Palma,derivado
 es:municipio:07040,lang,an,Palma de Mallorca,wikidata
+es:municipio:07040,lang,en,Palma de Mallorca,wikidata
 es:municipio:07040,lang,es,Palma de Mallorca,wikidata
 es:municipio:07040,lang,eu,Palma Mallorcakoa,wikidata
 es:municipio:07040,alias:former_official,,Palma de Mallorca,ine
@@ -5626,7 +5628,7 @@ es:municipio:08133,official,,Montmaneu,ine
 es:municipio:08133,display,,Montmaneu,derivado
 es:municipio:08134,official,,Figaró-Montmany,ine
 es:municipio:08134,display,,Figaró-Montmany,derivado
-es:municipio:08134,lang,ca,el Figaró-Montmany,wikidata
+es:municipio:08134,lang,ca,el Figueró i Montmany,wikidata
 es:municipio:08135,official,,Montmeló,ine
 es:municipio:08135,display,,Montmeló,derivado
 es:municipio:08136,official,,Montornès del Vallès,ine
@@ -16231,6 +16233,7 @@ es:municipio:35015,display,,Pájara,derivado
 es:municipio:35016,official,,"Palmas de Gran Canaria, Las",ine
 es:municipio:35016,display,,Las Palmas de Gran Canaria,derivado
 es:municipio:35016,lang,ast,Les Palmes de Gran Canaria,wikidata
+es:municipio:35016,lang,en,Las Palmas,wikidata
 es:municipio:35016,lang,eu,Las Palmas Kanaria Handikoa,wikidata
 es:municipio:35016,lang,gl,As Palmas de Gran Canaria,wikidata
 es:municipio:35017,official,,Puerto del Rosario,ine
@@ -17513,7 +17516,7 @@ es:municipio:39100,official,,Villafufre,ine
 es:municipio:39100,display,,Villafufre,derivado
 es:municipio:39101,official,,Valle de Villaverde,ine
 es:municipio:39101,display,,Valle de Villaverde,derivado
-es:municipio:39101,lang,eu,Villaverde Turtzioz,wikidata
+es:municipio:39101,lang,eu,Villaverdeko Harana,wikidata
 es:municipio:39101,alias:former_official,,Villaverde de Trucíos,ine
 es:municipio:39102,official,,Voto,ine
 es:municipio:39102,display,,Voto,derivado
@@ -18985,7 +18988,6 @@ es:municipio:43178,display,,Vinyols i els Arcs,derivado
 es:municipio:43178,lang,es,Viñols y Archs,wikidata
 es:municipio:43901,official,,Deltebre,ine
 es:municipio:43901,display,,Deltebre,derivado
-es:municipio:43901,lang,es,Deltebro,wikidata
 es:municipio:43902,official,,Sant Jaume d'Enveja,ine
 es:municipio:43902,display,,Sant Jaume d'Enveja,derivado
 es:municipio:43902,lang,es,San Jaime de Enveija,wikidata
@@ -21388,6 +21390,7 @@ es:municipio:47196,official,,Villabaruz de Campos,ine
 es:municipio:47196,display,,Villabaruz de Campos,derivado
 es:municipio:47197,official,,Villabrágima,ine
 es:municipio:47197,display,,Villabrágima,derivado
+es:municipio:47197,lang,gl,concello de Villabrágima,wikidata
 es:municipio:47198,official,,Villacarralón,ine
 es:municipio:47198,display,,Villacarralón,derivado
 es:municipio:47199,official,,Villacid de Campos,ine
