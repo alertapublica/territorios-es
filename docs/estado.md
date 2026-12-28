@@ -224,7 +224,7 @@ flowchart TB
   wf_limites_yml{{"Límites de la versión"}}
   wf_pages_yml{{"Web de datos"}}
   wf_generar_yml -.-> descargas
-  wf_codigos_postales_yml -.-> readers
+  wf_codigos_postales_yml -.-> datos
   wf_limites_yml -.-> limites
   wf_pages_yml -.-> web
   wf_ci_yml -.-> tests

@@ -1,7 +1,7 @@
 name: Códigos postales
 
 # Abre la PR con los códigos postales y le lanza la CI. Los datos llegan ya generados, en una rama
-# datos/codigos-postales-AAAA-MM-DD: los recopila `python -m generador --codigos-postales` en un runner
+# datos/codigos-postales-AAAA-MM-DD-N: los recopila `python -m generador --codigos-postales` en un runner
 # propio, desde un repositorio privado, el 10 de enero y el 10 de julio (después de la tirada mensual) o a
 # mano. No se descarga aquí porque el servidor de direcciones del Catastro, unas 7.700 descargas, no
 # responde a las máquinas de GitHub (visto el 28-12-2026), y un repositorio público no debe usar un runner

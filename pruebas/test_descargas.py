@@ -5,10 +5,13 @@ A local server plays relay.php: it checks the signature the same way
 """
 import hashlib
 import hmac
+import os
+import tempfile
 import threading
 import unittest
 import urllib.parse
 from http.server import BaseHTTPRequestHandler, HTTPServer
+from pathlib import Path
 from unittest import mock
 
 from generador import descargas
@@ -121,6 +124,18 @@ class KeyInHeader(unittest.TestCase):
         self.addCleanup(self.server.shutdown)
         Redirecting.seen = []
         self.base = f"http://127.0.0.1:{self.server.server_port}"
+
+    def test_the_cache_keeps_the_date_of_the_download_and_no_half_files(self):
+        with tempfile.TemporaryDirectory() as folder:
+            cache = Path(folder)
+            descargas.fetch(self.base + "/x", cache=cache, cache_name="x")
+            self.assertEqual([p.name for p in cache.iterdir()], ["x"])
+            os.utime(cache / "x", (1_700_000_000, 1_700_000_000))  # 2023-11-14
+            again = descargas.fetch(self.base + "/x", cache=cache, cache_name="x")
+            self.assertEqual((again.content, again.retrieved), (b"data", "2023-11-14"))
+            (cache / "y.part").write_bytes(b"da")  # cut off while writing
+            self.assertEqual(descargas.fetch(self.base + "/y", cache=cache, cache_name="y").content, b"data")
+        self.assertEqual([path for path, _ in Redirecting.seen], ["/x", "/y"])
 
     def test_a_request_with_a_key_does_not_follow_redirects(self):
         with self.assertRaises(RuntimeError) as caught:

@@ -45,11 +45,11 @@ _NO_REDIRECT = urllib.request.build_opener(_NoRedirect)
 
 
 class Download:
-    def __init__(self, url: str, content: bytes):
+    def __init__(self, url: str, content: bytes, retrieved: date | None = None):
         self.url = url
         self.content = content
         self.sha256 = hashlib.sha256(content).hexdigest()
-        self.retrieved = date.today().isoformat()
+        self.retrieved = (retrieved or date.today()).isoformat()
 
     def record(self, **extra) -> dict:
         return {"url": self.url, "sha256": self.sha256, "bytes": len(self.content),
@@ -64,7 +64,8 @@ def fetch(url: str, data: dict | None = None, accept: str | None = None, cache: 
     go with the request (an API key, for example) and are never written anywhere; such a request does
     not follow redirects."""
     if cache and cache_name and (cache / cache_name).exists():
-        return Download(url, (cache / cache_name).read_bytes())
+        file = cache / cache_name
+        return Download(url, file.read_bytes(), date.fromtimestamp(file.stat().st_mtime))
     body = urllib.parse.urlencode(data).encode() if data else None
     extra = headers or {}
     headers = {**extra, "User-Agent": USER_AGENT}
@@ -88,7 +89,9 @@ def fetch(url: str, data: dict | None = None, accept: str | None = None, cache: 
                     continue
             if cache and cache_name:
                 cache.mkdir(parents=True, exist_ok=True)
-                (cache / cache_name).write_bytes(content)
+                part = cache / f"{cache_name}.part"  # a run cut off here must not leave half a file as good
+                part.write_bytes(content)
+                part.replace(cache / cache_name)
             return Download(url, content)
         except urllib.error.HTTPError as e:
             error = e
