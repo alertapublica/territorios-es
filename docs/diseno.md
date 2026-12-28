@@ -207,7 +207,7 @@ Campos de nombre de cada territorio:
 | `parts` | `{"es": "Alicante", "ca": "Alacant"}` | Solo en los nombres oficiales bilingües. El idioma de cada parte sale de una lista revisada a mano y contrastada con Wikidata. |
 | `lang` | `{"en": "Catalonia", "eu": "Katalunia"}` | Nombre habitual en cada idioma. En las comunidades, lista revisada a mano; en provincias, islas y municipios, Wikidata, sin la aclaración final entre paréntesis («Neda (A Coruña)») y solo si difiere del oficial sin contar tildes, mayúsculas ni puntuación (para buscar son el mismo nombre). |
 | `short` | «Baleares», «Navarra» | Comunidades; lista revisada a mano, por idioma. |
-| `aliases` | «Orense», «Lérida», «La Coruña», «Guipúzcoa» | Lista revisada a mano, con su idioma y su tipo (exónimo, histórico, abreviatura). |
+| `aliases` | «Orense», «Lérida», «La Coruña», «Guipúzcoa» | Lista revisada a mano, con su idioma y su tipo (exónimo, histórico, abreviatura). También en países: «Ireland», el nombre en inglés de la tabla de países de la Oficina de Publicaciones de la UE; Wikidata usa «Republic of Ireland». |
 | `slug` | `a-coruna` | Derivado |
 
 En `fuentes/nombres-comunidades.csv`, cada nombre `revisado` lleva su fuente en `source`: `ine` (nombre

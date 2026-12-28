@@ -436,7 +436,7 @@ flowchart LR
 | `comarcas-municipios.csv` | 89 | municipalities of Álava's cuadrillas and El Bierzo |
 | `entidades-menores.csv` | 3,674 | minor local entities: Registro number, municipality, type, name, seat and registration date |
 | `zonas-aviso.csv` | 4 | zone of the municipalities missing from AEMET's list |
-| `alias.csv` | 26 | aliases |
+| `alias.csv` | 27 | aliases |
 | `partes-bilingues.csv` | 273 | parts of bilingual names |
 | `descartes-wikidata.csv` | 7 | discarded Wikidata labels |
 | `paises-ue.csv` | 30 | EU and EEA countries |
