@@ -136,7 +136,7 @@ El código va con licencia MIT ([LICENSE](LICENSE)). Cada dato conserva la licen
 
 | Fuente | Datos | Licencia |
 |---|---|---|
-| INE | códigos y nombres oficiales de municipios e islas, cambios de nombre del año y población oficial de provincias y municipios | CC BY 4.0: «Elaboración propia con datos extraídos del sitio web del INE: www.ine.es» (fecha de cada fichero en el manifiesto) |
+| INE | códigos y nombres oficiales de municipios e islas, cambios de nombre desde 2000 y población oficial de provincias y municipios | CC BY 4.0: «Elaboración propia con datos extraídos del sitio web del INE: www.ine.es» (fecha de cada fichero en el manifiesto) |
 | Eurostat | LAU, NUTS 3 de cada municipio y superficie | CC BY 4.0 |
 | Ministerio de Justicia (Censo Judicial) | partido judicial de cada municipio y su sede | condiciones generales de reutilización de datos.gob.es: «Fuente: Ministerio de Justicia, Censo Judicial» (fecha de actualización en el manifiesto) |
 | AEMET | zona de aviso (Meteoalerta) de cada municipio y nombre de cada zona | nota legal de AEMET: «Fuente: AEMET» |
