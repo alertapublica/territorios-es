@@ -535,7 +535,7 @@ def collect(lang: str, datos: Path, html: bool = False, history: dict | None = N
             "  datos --> lib", "  geo --> lib", "  datos --> web", "  lib --> users", "  web --> users",
             "  construir --> fixture --> tests", "  lib --> tests"]
     code += [f'  wf_{_node(name)}{{{{"{title}"}}}}' for name, title in WORKFLOWS.items()]
-    code += ["  wf_generar_yml -.-> descargas", "  wf_codigos_postales_yml -.-> readers", "  wf_limites_yml -.-> limites",
+    code += ["  wf_generar_yml -.-> descargas", "  wf_codigos_postales_yml -.-> datos", "  wf_limites_yml -.-> limites",
              "  wf_pages_yml -.-> web", "  wf_ci_yml -.-> tests",
              "  class datos,geo,fixture done", "  class ext,hand,users box", *[f"  {s}" for s in STYLE]]
     workflows = []

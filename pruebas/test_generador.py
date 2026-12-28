@@ -1140,13 +1140,13 @@ class PostalCodes(unittest.TestCase):
             path.write_text(codigos_postales.table(good), encoding="utf-8")
             self.assertEqual(codigos_postales.check(path), [])
             self.assertEqual(codigos_postales.orphans(path, {"territories": [{"id": "es:municipio:08019"}]}),
-                             ["es:municipio:01059: relanzar codigos-postales.yml",
-                              "es:municipio:02001: relanzar codigos-postales.yml",
-                              "es:municipio:28079: relanzar codigos-postales.yml",
-                              "es:municipio:28903: relanzar codigos-postales.yml",
-                              "es:municipio:29067: relanzar codigos-postales.yml",
-                              "es:municipio:29901: relanzar codigos-postales.yml",
-                              "es:municipio:31201: relanzar codigos-postales.yml"])
+                             ["es:municipio:01059: relanzar los códigos postales",
+                              "es:municipio:02001: relanzar los códigos postales",
+                              "es:municipio:28079: relanzar los códigos postales",
+                              "es:municipio:28903: relanzar los códigos postales",
+                              "es:municipio:29067: relanzar los códigos postales",
+                              "es:municipio:29901: relanzar los códigos postales",
+                              "es:municipio:31201: relanzar los códigos postales"])
             path.write_text(codigos_postales.table(rows), encoding="utf-8")
             self.assertEqual(codigos_postales.check(path), [f"{codigos_postales.FILE} no está en forma canónica"])
             # A code of two units keeps its order (set by build); one of a single unit goes by count.

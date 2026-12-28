@@ -21,7 +21,7 @@ Each pair carries the count of its own source, in its own unit: counts in differ
 added up.
 
 Catastro licence (DGC, July 2016): public and commercial use of transformed information only, citing
-the DGC and the access date. The originals stay in the Actions cache and are never committed; the
+the DGC and the access date. The originals stay in the cache of the run and are never committed; the
 tests use invented files with the same shape.
 """
 from __future__ import annotations
@@ -656,7 +656,7 @@ def orphans(path: Path, data: dict) -> list[str]:
     INE dictionary): they are fixed by running the postal-code workflow again."""
     rows = read_table(path) or []
     known = {t["id"] for t in data["territories"]}
-    return sorted({f"{identity}: relanzar codigos-postales.yml" for _, identity, *_ in rows if identity not in known})
+    return sorted({f"{identity}: relanzar los códigos postales" for _, identity, *_ in rows if identity not in known})
 
 
 def write(folder: Path, rows: list[list], observations: list[list], records: dict):

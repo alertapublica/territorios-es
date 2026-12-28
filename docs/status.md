@@ -224,7 +224,7 @@ flowchart TB
   wf_limites_yml{{"Límites de la versión"}}
   wf_pages_yml{{"Web de datos"}}
   wf_generar_yml -.-> descargas
-  wf_codigos_postales_yml -.-> readers
+  wf_codigos_postales_yml -.-> datos
   wf_limites_yml -.-> limites
   wf_pages_yml -.-> web
   wf_ci_yml -.-> tests
@@ -242,7 +242,7 @@ flowchart TB
 |---|---|---|
 | [CI](../.github/workflows/ci.yml) | push, PR, manual | Python and JS tests, test data up to date, datos/ coherence, installable packages and this map |
 | [Generar datos](../.github/workflows/generar.yml) | manual, scheduled (`17 5 3 * *`) | downloads the sources and rebuilds datos/ and this map; on main opens a PR and updates the report issue |
-| [Códigos postales](../.github/workflows/codigos-postales.yml) | manual, scheduled (`41 4 10 1,7 *`) | collects the postal codes from every source, rebuilds this map and opens a PR |
+| [Códigos postales](../.github/workflows/codigos-postales.yml) | push | opens the PR with the postal codes collected from every source and starts its CI |
 | [Límites de la versión](../.github/workflows/limites.yml) | on release | attaches limites-municipios.geojson.gz to each release |
 | [Web de datos](../.github/workflows/pages.yml) | after CI, manual | publishes the website and this status page on GitHub Pages when CI passes on main |
 
