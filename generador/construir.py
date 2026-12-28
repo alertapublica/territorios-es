@@ -220,6 +220,11 @@ def build(inputs: dict, fuentes: Path, reference_date: str) -> tuple[dict, Repor
         for lang, title in sorted((item or {}).get("articles", {}).items()):
             articles.append([identity, lang, title])
 
+    aliases: dict[str, list[dict]] = {}
+    for row in hand["aliases"]:
+        aliases.setdefault(row["id"], []).append({"name": row["alias"], "lang": row["lang"], "kind": row["kind"],
+                                                  **({"source": row["source"]} if row["source"] else {})})
+
     # Countries -----------------------------------------------------------------------------------
     by_alpha2: dict[str, list[str]] = {}
     for qid, item in country_items.items():
@@ -255,6 +260,8 @@ def build(inputs: dict, fuentes: Path, reference_date: str) -> tuple[dict, Repor
         _attach_wikidata(record, item, claim(qid, identity), report)
         if labels:
             record["names"]["lang"] = labels
+        if aliases.get(identity):
+            record["names"]["aliases"] = aliases[identity]
         record["slug"] = slugify(official)
         if code in eu:
             record["eu"] = eu[code]["eu"] == "1"
@@ -275,11 +282,6 @@ def build(inputs: dict, fuentes: Path, reference_date: str) -> tuple[dict, Repor
             by_iso.setdefault(code, []).append(qid)
         for code in item["codes"].get("ine", ()):
             by_ine.setdefault(code, []).append(qid)
-
-    aliases: dict[str, list[dict]] = {}
-    for row in hand["aliases"]:
-        aliases.setdefault(row["id"], []).append({"name": row["alias"], "lang": row["lang"], "kind": row["kind"],
-                                                  **({"source": row["source"]} if row["source"] else {})})
 
     # Autonomous communities ----------------------------------------------------------------------
     community_names: dict[str, dict] = {}

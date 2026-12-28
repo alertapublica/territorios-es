@@ -12,13 +12,13 @@ import urllib.request
 from datetime import date
 from pathlib import Path
 
-USER_AGENT = "territorios-es/0.4 (+https://github.com/alertapublica/territorios-es)"
+USER_AGENT = "territorios-es/0.5 (+https://github.com/alertapublica/territorios-es)"
 PAUSE = 2.0
 
 # Hosts that drop connections from GitHub Actions' IPs: read through a relay with a Spanish IP, signed
 # with RELAY_CLAVE and located at RELAY_URL (repository secrets). Each host must also be in the relay's
 # list of allowed hosts. Without the secrets they are read directly.
-VIA_RELAY = {"datacloud.icgc.cat"}
+VIA_RELAY = {"datacloud.icgc.cat", "ovc.catastro.meh.es"}
 
 
 def relay(url: str) -> tuple[str, dict[str, str]]:

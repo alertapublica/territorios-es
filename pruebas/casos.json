@@ -137,6 +137,7 @@
   ],
   "search": [
     ["Orense", null, null, [["es:provincia:32", "lang"], ["es:municipio:32054", "lang"]]],
+    ["Ireland", null, null, [["pais:IE", "alias"]]],
     ["Ourense", null, null, [["es:provincia:32", "official"], ["es:municipio:32054", "official"]]],
     ["Ourense", null, ["municipality"], [["es:municipio:32054", "official"]]],
     ["Ourense", "es:provincia:32", null, [["es:municipio:32054", "official"]]],

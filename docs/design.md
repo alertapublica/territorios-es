@@ -58,7 +58,7 @@ The similar projects that already exist, in Spain and in the EU, are reviewed in
 
 - **Everything can be regenerated.** Each data file states the URL it comes from, its SHA-256 hash
   and the reference date. The generator runs in GitHub Actions, not locally. Servers that do not
-  answer GitHub's IPs (today, the ICGC) are read through a relay with a Spanish IP (`VIA_RELAY` in
+  answer GitHub's IPs (today, the ICGC and the municipality service of the Catastro) are read through a relay with a Spanish IP (`VIA_RELAY` in
   `generador/descargas.py`, secrets `RELAY_URL` and `RELAY_CLAVE`); the URL recorded is always the
   source's.
 - **The literal text of the source is kept.** The forms we derive ourselves ("A Coruña", the
@@ -212,7 +212,7 @@ Name fields of each territory:
 | `parts` | `{"es": "Alicante", "ca": "Alacant"}` | Only in bilingual official names. The language of each part comes from a hand-reviewed list cross-checked with Wikidata. |
 | `lang` | `{"en": "Catalonia", "eu": "Katalunia"}` | Usual name in each language. For autonomous communities, a hand-reviewed list; for provinces, islands and municipalities, Wikidata, without a final qualifier in brackets («Neda (A Coruña)») and only if it differs from the official one leaving aside accents, capitals and punctuation (for searching they are the same name). |
 | `short` | «Baleares», «Navarra» | Autonomous communities; hand-reviewed list, per language. |
-| `aliases` | «Orense», «Lérida», «La Coruña», «Guipúzcoa» | Hand-reviewed list, with its language and its type (exonym, historical, abbreviation). |
+| `aliases` | «Orense», «Lérida», «La Coruña», «Guipúzcoa» | Hand-reviewed list, with its language and its type (exonym, historical, abbreviation). Countries too: «Ireland», the English name in the country table of the Publications Office of the EU; Wikidata uses «Republic of Ireland». |
 | `slug` | `a-coruna` | Derived |
 
 In `fuentes/nombres-comunidades.csv`, each `revisado` (reviewed) name carries its source in `source`: `ine`

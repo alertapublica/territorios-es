@@ -58,6 +58,7 @@ pais:HU,lang,es,Hungría,wikidata
 pais:IE,official,,Irlanda,wikidata
 pais:IE,display,,Irlanda,fuentes
 pais:IE,lang,es,Irlanda,wikidata
+pais:IE,alias:official_other,en,Ireland,fuentes
 pais:IS,official,,Islandia,wikidata
 pais:IS,display,,Islandia,fuentes
 pais:IS,lang,es,Islandia,wikidata
