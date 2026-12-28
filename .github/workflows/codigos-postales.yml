@@ -1,102 +1,39 @@
 name: Códigos postales
 
-# Recopila los códigos postales que publican las administraciones (Ayuntamiento de Madrid, ICGC,
-# IDENA, Eustat, IDEIB, callejero del INE, CDAU y Catastro), regenera datos/codigos-postales.csv y
-# datos/codigos-postales-fuentes.csv y escribe su informe. Va aparte de generar.yml porque el Catastro
-# son unas 7.700 descargas a un servidor lento y tarda horas; los datos cambian poco, así que basta
-# con dos veces al año, después de la tirada mensual de enero y de julio. Lee el cruce DGC→INE del
-# datos/territorios.json publicado. Si falla alguna descarga no escribe nada y se queda la tabla
-# anterior. Sobre una rama deja el artefacto y el resumen y no publica; en main, además, abre una PR y le lanza la CI.
+# Abre la PR con los códigos postales y le lanza la CI. Los datos llegan ya generados, en una rama
+# datos/codigos-postales-AAAA-MM-DD: los recopila `python -m generador --codigos-postales` en un runner
+# propio, desde un repositorio privado, el 10 de enero y el 10 de julio (después de la tirada mensual) o a
+# mano. No se descarga aquí porque el servidor de direcciones del Catastro, unas 7.700 descargas, no
+# responde a las máquinas de GitHub (visto el 28-12-2026), y un repositorio público no debe usar un runner
+# propio. Si falla alguna descarga no llega nada y se queda la tabla anterior.
 
 on:
-  workflow_dispatch:
-  schedule:
-    - cron: "41 4 10 1,7 *"
+  push:
+    branches: ["datos/codigos-postales-*"]
 
 permissions:
   contents: read
 
-concurrency:
-  group: codigos-postales-${{ github.ref }}
-  cancel-in-progress: false
-
 jobs:
-  generar:
-    runs-on: ubuntu-latest
-    timeout-minutes: 270
-    steps:
-      - uses: actions/checkout@v7
-      - uses: actions/setup-python@v7
-        with:
-          python-version: "3.12"
-      # Los originales del Catastro solo viven en esta caché, nunca en el repo. GitHub la borra a los 7
-      # días sin uso: sirve para reanudar una tirada que falla, no de una tirada a la siguiente.
-      - name: Recuperar las descargas
-        uses: actions/cache/restore@v6
-        with:
-          path: .cache
-          key: codigos-postales-${{ github.run_id }}-${{ github.run_attempt }}
-          restore-keys: codigos-postales-
-      - name: Descargar y generar
-        timeout-minutes: 240
-        env:
-          PYTHONUNBUFFERED: "1"
-          # Relay con IP española para los hosts de VIA_RELAY (generador/descargas.py); sin clave, directa.
-          RELAY_CLAVE: ${{ secrets.RELAY_CLAVE }}
-          RELAY_URL: ${{ secrets.RELAY_URL }}
-        run: python -m generador --codigos-postales --informe informe.md --cache .cache
-      - name: Guardar las descargas
-        if: always()
-        uses: actions/cache/save@v6
-        with:
-          path: .cache
-          key: codigos-postales-${{ github.run_id }}-${{ github.run_attempt }}
-      - name: Resumen
-        if: always()
-        run: if [ -f informe.md ]; then cat informe.md >> "$GITHUB_STEP_SUMMARY"; fi
-      - name: Comprobar coherencia
-        run: python -m generador --check
-      - uses: actions/upload-artifact@v7
-        if: always()
-        with:
-          name: codigos-postales
-          path: |
-            datos/codigos-postales.csv
-            datos/codigos-postales-fuentes.csv
-            datos/manifiesto.json
-            informe.md
-          if-no-files-found: ignore
-
-  publicar:
-    needs: generar
-    if: github.ref == 'refs/heads/main'
+  abrir-pr:
     runs-on: ubuntu-latest
     permissions:
-      contents: write
+      contents: read
       pull-requests: write
       actions: write
     steps:
       - uses: actions/checkout@v7
-      - uses: actions/download-artifact@v8
-        with:
-          name: codigos-postales
       - name: Abrir PR con la tabla
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          python3 web/estado.py  # el mapa de estado, con los datos nuevos
-          git add datos docs/estado.md docs/status.md
-          if git diff --cached --quiet; then echo "Sin cambios en los códigos postales"; exit 0; fi
-          rama="datos/codigos-postales-$(date +%Y-%m-%d)"
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git switch -c "$rama"
-          git commit -q -m "datos: códigos postales desde las fuentes"
-          git push -q origin "$rama"
-          # La organización puede no permitir que Actions abra PR: entonces queda la rama y un aviso.
-          head -c 60000 informe.md > cuerpo.md  # GitHub no admite cuerpos de más de 65.536 caracteres
-          gh pr create --base main --head "$rama" --title "Datos: códigos postales" --body-file cuerpo.md \
-            || echo "::warning::No se pudo abrir la PR. Ábrela a mano: https://github.com/$GITHUB_REPOSITORY/compare/$rama?expand=1"
+          rama="$GITHUB_REF_NAME"
+          if [ -z "$(gh pr list --head "$rama" --state open --json number --jq '.[].number')" ]; then
+            git log -1 --format=%b > cuerpo.md  # el resumen del informe
+            # La organización puede no permitir que Actions abra PR: entonces queda la rama y un aviso.
+            gh pr create --base main --head "$rama" --title "Datos: códigos postales" --body-file cuerpo.md \
+              || echo "::warning::No se pudo abrir la PR. Ábrela a mano: https://github.com/$GITHUB_REPOSITORY/compare/$rama?expand=1"
+          fi
           # La PR que abre Actions no lanza la CI (se queda esperando aprobación): se lanza aparte.
           gh workflow run ci.yml --ref "$rama" \
             || echo "::warning::No se pudo lanzar la CI. Lánzala a mano: gh workflow run ci.yml --ref $rama"

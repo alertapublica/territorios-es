@@ -369,7 +369,7 @@ evidencias. Cada proyecto conserva solo lo suyo (por ejemplo, la cobertura de un
   - Catastro: su licencia (julio de 2016) permite el uso público y comercial solo de la
     información transformada y prohíbe difundir la original o presentarla como «información
     catastral». Publicamos el cruce de códigos con nuestros identificadores, citando la fuente; las
-    respuestas originales se quedan en la caché de Actions y nunca entran en el repo (las pruebas
+    respuestas originales se quedan en la caché de quien genera y nunca entran en el repo (las pruebas
     usan respuestas inventadas con la misma forma);
   - códigos postales: cada fuente con su licencia y su atribución (tabla del README): Ayuntamiento
     de Madrid, ICGC, IDENA, Eustat, INE y CDAU, CC BY 4.0; IDEIB, CC BY; Catastro, la licencia de la

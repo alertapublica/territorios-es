@@ -242,7 +242,7 @@ flowchart TB
 |---|---|---|
 | [CI](../.github/workflows/ci.yml) | push, PR, a mano | pruebas de Python y JS, datos de prueba al día, coherencia de datos/, paquetes instalables y este mapa |
 | [Generar datos](../.github/workflows/generar.yml) | a mano, programado (`17 5 3 * *`) | descarga las fuentes y regenera datos/ y este mapa; en main abre una PR y actualiza el issue del informe |
-| [Códigos postales](../.github/workflows/codigos-postales.yml) | a mano, programado (`41 4 10 1,7 *`) | recopila los códigos postales de todas las fuentes, regenera este mapa y abre una PR |
+| [Códigos postales](../.github/workflows/codigos-postales.yml) | push | abre la PR con los códigos postales recopilados de todas las fuentes y le lanza la CI |
 | [Límites de la versión](../.github/workflows/limites.yml) | al publicar una versión | adjunta limites-municipios.geojson.gz a cada versión |
 | [Web de datos](../.github/workflows/pages.yml) | al acabar la CI, a mano | publica la web y esta página de estado en GitHub Pages cuando la CI pasa en main |
 

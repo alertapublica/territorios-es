@@ -376,7 +376,7 @@ evidence. Each project keeps only what is its own (for example, the coverage of 
   - Catastro: its licence (July 2016) allows public and commercial use only of transformed
     information and forbids spreading the original or presenting it as "información catastral".
     We publish the crosswalk of codes with our identifiers, citing the source; the original answers
-    stay in the Actions cache and never enter the repository (tests use invented answers of the
+    stay in the cache of the machine that builds and never enter the repository (tests use invented answers of the
     same shape);
   - postal codes: each source with its licence and attribution (table in the README): Madrid city
     council, ICGC, IDENA, Eustat, INE and CDAU, CC BY 4.0; IDEIB, CC BY; Catastro, the DGC licence,

@@ -288,7 +288,7 @@
       "workflows": {
         "ci.yml": "pruebas de Python y JS, datos de prueba al día, coherencia de datos/, paquetes instalables y este mapa",
         "generar.yml": "descarga las fuentes y regenera datos/ y este mapa; en main abre una PR y actualiza el issue del informe",
-        "codigos-postales.yml": "recopila los códigos postales de todas las fuentes, regenera este mapa y abre una PR",
+        "codigos-postales.yml": "abre la PR con los códigos postales recopilados de todas las fuentes y le lanza la CI",
         "limites.yml": "adjunta limites-municipios.geojson.gz a cada versión",
         "pages.yml": "publica la web y esta página de estado en GitHub Pages cuando la CI pasa en main"
       },
@@ -627,7 +627,7 @@
       "workflows": {
         "ci.yml": "Python and JS tests, test data up to date, datos/ coherence, installable packages and this map",
         "generar.yml": "downloads the sources and rebuilds datos/ and this map; on main opens a PR and updates the report issue",
-        "codigos-postales.yml": "collects the postal codes from every source, rebuilds this map and opens a PR",
+        "codigos-postales.yml": "opens the PR with the postal codes collected from every source and starts its CI",
         "limites.yml": "attaches limites-municipios.geojson.gz to each release",
         "pages.yml": "publishes the website and this status page on GitHub Pages when CI passes on main"
       },
@@ -966,7 +966,7 @@
       "workflows": {
         "ci.yml": "proves de Python i JS, dades de prova al dia, coherència de datos/, paquets instal·lables i aquest mapa",
         "generar.yml": "baixa les fonts i regenera datos/ i aquest mapa; a main obre una PR i actualitza l'issue de l'informe",
-        "codigos-postales.yml": "recull els codis postals de totes les fonts, regenera aquest mapa i obre una PR",
+        "codigos-postales.yml": "obre la PR amb els codis postals recollits de totes les fonts i en llança la CI",
         "limites.yml": "adjunta limites-municipios.geojson.gz a cada versió",
         "pages.yml": "publica la web i aquesta pàgina d'estat a GitHub Pages quan la CI passa a main"
       },
@@ -1305,7 +1305,7 @@
       "workflows": {
         "ci.yml": "probas de Python e JS, datos de proba ao día, coherencia de datos/, paquetes instalables e este mapa",
         "generar.yml": "descarga as fontes e rexenera datos/ e este mapa; en main abre unha PR e actualiza o issue do informe",
-        "codigos-postales.yml": "recompila os códigos postais de todas as fontes, rexenera este mapa e abre unha PR",
+        "codigos-postales.yml": "abre a PR cos códigos postais recompilados de todas as fontes e lánzalle a CI",
         "limites.yml": "anexa limites-municipios.geojson.gz a cada versión",
         "pages.yml": "publica a web e esta páxina de estado en GitHub Pages cando a CI pasa en main"
       },
@@ -1644,7 +1644,7 @@
       "workflows": {
         "ci.yml": "Python eta JS probak, proba-datuak eguneratuta, datos/-en koherentzia, pakete instalagarriak eta mapa hau",
         "generar.yml": "iturriak deskargatu eta datos/ eta mapa hau birsortzen ditu; main-en PR bat ireki eta txostenaren issuea eguneratzen du",
-        "codigos-postales.yml": "iturri guztietako posta-kodeak bildu, mapa hau birsortu eta PR bat irekitzen du",
+        "codigos-postales.yml": "iturri guztietatik bildutako posta-kodeen PRa irekitzen du eta haren CIa abiarazten du",
         "limites.yml": "limites-municipios.geojson.gz bertsio bakoitzari eransten dio",
         "pages.yml": "webgunea eta egoera-orri hau GitHub Pagesen argitaratzen ditu main-en CIa gainditzen denean"
       },
@@ -1983,7 +1983,7 @@
       "workflows": {
         "ci.yml": "pròves de Python e JS, dades de pròva a jorn, coeréncia de datos/, paquets installables e aguest mapa",
         "generar.yml": "descarga es hònts e regenère datos/ e aguest mapa; en main dobrís ua PR e actualize er issue deth rapòrt",
-        "codigos-postales.yml": "recuelh es còdis postaus de totes es hònts, regenère aguest mapa e dobrís ua PR",
+        "codigos-postales.yml": "dobrís era PR damb es còdis postaus recuelhudi de totes es hònts e lance era sua CI",
         "limites.yml": "junh limites-municipios.geojson.gz a cada version",
         "pages.yml": "publique era web e aguesta pagina d'estat en GitHub Pages quan era CI passe en main"
       },
